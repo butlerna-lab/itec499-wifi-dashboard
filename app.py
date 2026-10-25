@@ -276,7 +276,7 @@ with left_chart, st.container(border=True):
             color="measure",
             color_discrete_map={
                 "average_speed": "#7371fc",
-                "average_reliability": "#f2cf66",
+                "average_reliability": "#F6DE95",
             },
             barmode="group",
             range_y=[0, 5],
@@ -285,7 +285,7 @@ with left_chart, st.container(border=True):
                 "average_rating": "Average rating (1–5)",
                 "measure": "Measure",
             },
-        ),
+        ).update_xaxes(title_text=None),
         width="stretch",
         theme=None,
     )

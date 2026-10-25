@@ -270,3 +270,10 @@ repository creation onward.
 
 - Changed average reliability bars to yellow (`#f2cf66`).
 - Verification: Python syntax checked; values and speed bars unchanged.
+
+## October 25, 2026 - Softer reliability bars and simpler location axis
+
+- Softened average reliability bars to pale yellow (`#F6DE95`).
+- Removed the Campus location axis title beneath the grouped bar chart;
+  retained location tick labels and all chart data.
+- Verification: Python syntax checked.
