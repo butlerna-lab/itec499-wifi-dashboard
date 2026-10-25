@@ -208,3 +208,9 @@ repository creation onward.
 - Moved time-of-day category labels to the top; axis titles remain hidden.
 - Verification: Streamlit AppTest rendered the dashboard and confirmed the
   heatmap axis placement and color-scale endpoints.
+
+## October 25, 2026 - Whole-number satisfaction legend
+
+- Set the average satisfaction color legend ticks to 1, 2, 3, 4, and 5.
+- Kept underlying averages and heatmap cell precision unchanged.
+- Verification: Python syntax checked.

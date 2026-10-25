@@ -125,6 +125,9 @@ def render_chart(figure, **kwargs):
         ),
         coloraxis_colorbar=dict(
             tickfont=dict(color=light, size=12),
+            tickmode="array",
+            tickvals=[1, 2, 3, 4, 5],
+            tickformat=".0f",
             title=dict(font=dict(color=light, size=13)),
             outlinewidth=1,
             outlinecolor="#a594f9",
