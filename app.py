@@ -12,7 +12,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 DATA_PATH = PROJECT_ROOT / "data" / "wifi_survey_synthetic.csv"
 
 CHART_COLORS = ["#e5d9f2", "#f5efff", "#cdc1ff", "#a594f9", "#7371fc"]
-RATING_COLORS = ["#211741", "#352451", "#483465", "#594478", "#69518a"]
+RATING_COLORS = ["#211741", "#493078", "#7371fc", "#a594f9", "#e5d9f2"]
 
 st.set_page_config(
     page_title="Campus Wi-Fi Reliability Analytics",
@@ -148,8 +148,7 @@ def render_chart(figure, **kwargs):
             trace.update(textfont=dict(color=light, size=13), textposition="outside",
                          marker_line_color=background, marker_line_width=3)
         elif trace.type == "heatmap":
-            # Dark purple cell fills keep white values readable.
-            trace.update(textfont=dict(color=light, size=13), xgap=3, ygap=3)
+            trace.update(textfont=dict(color=light, size=13, shadow="0 1px 3px #211741, 0 0 3px #211741"), xgap=3, ygap=3)
     st.plotly_chart(figure, **kwargs)
 
 try:
@@ -325,7 +324,7 @@ with device_chart, st.container(border=True):
 
 with time_chart, st.container(border=True):
     st.subheader("Satisfaction by location and time period")
-    st.caption("Each cell shows the average rating (1-5). Blank cells have no valid ratings.")
+    st.caption("Each cell shows the average rating (1-5). Lighter purple indicates higher satisfaction; deeper purple indicates lower satisfaction. Blank cells have no valid ratings.")
     satisfaction_grid = filtered.pivot_table(
         index="location",
         columns="time_period",

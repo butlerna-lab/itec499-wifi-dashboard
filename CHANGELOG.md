@@ -144,3 +144,11 @@ repository creation onward.
 - Explicitly bound pie colors to device categories to apply the color map.
 - Verification: Streamlit AppTest confirmed the leading yellow slice and
   successful rendering after a device filter selection.
+
+## October 25, 2026 - Contrasting satisfaction heatmap purples
+
+- Expanded the satisfaction heatmap scale from deep purple for low ratings to
+  light lavender for high ratings, preserving the fixed 1-5 rating scale.
+- Explained the color direction in the caption and added a dark shadow to
+  white cell labels for readability against lighter fills.
+- Verification: Streamlit AppTest rendered all four charts without exceptions.
