@@ -187,3 +187,11 @@ repository creation onward.
   average sentiment. Location dropdown and main dashboard filters retained.
 - Verification: Streamlit AppTest compared displayed modes against Pandas
   counts for all locations and one selected location, including tied results.
+
+## October 25, 2026 - Show only the selected comment location
+
+- Removed the all-locations option from the comments dropdown and restricted
+  comment summaries to its selected campus location.
+- Preserved existing comment cards, frequency summaries, ties, and main filters.
+- Verification: Streamlit AppTest selected every location and confirmed that
+  only that location's summary appeared, without rendering errors.

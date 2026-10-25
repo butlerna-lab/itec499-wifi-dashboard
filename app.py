@@ -359,17 +359,15 @@ with time_chart, st.container(border=True):
 with st.container(border=True):
     st.subheader("Student comments by campus location")
     st.caption(
-        "The most frequently submitted comment is shown for each location, with ties included. "
+        "The most frequently submitted comment is shown for the chosen location, with ties included. "
         "Dashboard filters still apply; blank comments are omitted. This is a frequency summary, not an average sentiment."
     )
     comment_location = st.selectbox(
         "Comment location",
-        options=["All selected locations"] + sorted(filtered["location"].dropna().unique().tolist()),
+        options=sorted(filtered["location"].dropna().unique().tolist()),
         key="comment_location",
     )
-    comment_rows = filtered
-    if comment_location != "All selected locations":
-        comment_rows = comment_rows.loc[comment_rows["location"].eq(comment_location)]
+    comment_rows = filtered.loc[filtered["location"].eq(comment_location)]
     comment_text = comment_rows["comments"].astype("string").fillna("").str.strip()
     comments = comment_rows.loc[comment_text.ne(""), ["location"]].copy()
     comments["comment"] = comment_text.loc[comments.index]
