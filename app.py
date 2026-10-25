@@ -371,7 +371,7 @@ with st.container(border=True):
     comment_text = comment_rows["comments"].astype("string").fillna("").str.strip()
     comments = comment_rows.loc[comment_text.ne(""), ["location"]].copy()
     comments["comment"] = comment_text.loc[comments.index]
-    st.caption(f"{len(comments):,} nonblank comments for this selection.")
+    st.caption(f"{len(comments):,} comments for this selection.")
     if comments.empty:
         st.info("No comments are available for the selected filters.")
     else:
@@ -384,7 +384,7 @@ with st.container(border=True):
                 for comment in leaders:
                     st.text(comment)
                 st.caption(
-                    f"{highest_count:,} of {len(location_comments):,} nonblank comments "
+                    f"{highest_count:,} of {len(location_comments):,} comments "
                     f"({highest_count / len(location_comments):.1%}) for each comment shown."
                     + (" Tied for most common." if len(leaders) > 1 else "")
                 )

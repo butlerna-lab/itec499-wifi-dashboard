@@ -195,3 +195,8 @@ repository creation onward.
 - Preserved existing comment cards, frequency summaries, ties, and main filters.
 - Verification: Streamlit AppTest selected every location and confirmed that
   only that location's summary appeared, without rendering errors.
+
+## October 25, 2026 - Simplify comment counts
+
+- Removed "nonblank" from comment count and frequency labels.
+- Blank comments remain excluded; calculations unchanged. Syntax verified.
