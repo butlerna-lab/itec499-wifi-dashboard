@@ -347,6 +347,29 @@ with time_chart, st.container(border=True):
             theme=None,
         )
 
+with st.container(border=True):
+    st.subheader("Student comments by campus location")
+    st.caption(
+        "Survey comments follow the campus location, device type, and time period filters. "
+        "With no location selected, all locations are shown. Blank comments are omitted."
+    )
+    comment_text = filtered["comments"].astype("string").fillna("").str.strip()
+    comments = filtered.loc[comment_text.ne(""), ["location"]].copy()
+    comments["comment"] = comment_text.loc[comments.index]
+    st.caption(f"{len(comments):,} nonblank comments across the selected responses.")
+    if comments.empty:
+        st.info("No comments are available for the selected filters.")
+    else:
+        for location in sorted(filtered["location"].dropna().unique()):
+            location_comments = comments.loc[comments["location"].eq(location), "comment"]
+            with st.expander(f"{location} ({len(location_comments):,} comments)", expanded=True):
+                if location_comments.empty:
+                    st.info("No comments are available for this location and filter selection.")
+                else:
+                    with st.container(height=260):
+                        for number, comment in enumerate(location_comments, start=1):
+                            st.text(f"{number}. {comment}")
+
 with st.expander("Preview survey fields (comments are not shown)"):
     st.dataframe(
         filtered.drop(columns=["comments"], errors="ignore"),

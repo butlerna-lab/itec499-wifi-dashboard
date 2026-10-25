@@ -85,3 +85,12 @@ repository creation onward.
 - Added a caption below the device-share heading explaining that slices show
   percentages of survey responses and reflect the selected filters.
 - Verification: Python syntax checked; chart calculations unchanged.
+
+## October 25, 2026 - Filtered student comments
+
+- Added scrollable comment lists grouped by campus location below the charts.
+  Lists follow location, device, and time filters; blank comments are omitted.
+  Kept repeated submitted comments and rendered comment content as plain text.
+- Added comment counts and empty-selection messages; source CSV unchanged.
+- Verification: Streamlit AppTest matched displayed comment lists to source
+  rows with no filters, a location filter, and combined location/device/time filters.
