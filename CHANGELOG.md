@@ -123,3 +123,9 @@ repository creation onward.
 - Removed numbering and location prefixes from each displayed comment.
 - Kept the location dropdown and main dashboard filters unchanged.
 - Verification: Python syntax checked; comments still render as plain text.
+
+## October 25, 2026 - Yellow section borders
+
+- Applied yellow borders to section panels, hero, graphs, metric cards,
+  comments/preview expanders, and the data preview frame.
+- Verification: Python syntax checked.

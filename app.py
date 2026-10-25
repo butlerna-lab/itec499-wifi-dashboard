@@ -43,7 +43,7 @@ st.markdown(
     [data-testid="stCaptionContainer"] {color: #ffffff;}
     .dashboard-hero {
         background: linear-gradient(110deg, #393056, #48396b);
-        border: 1px solid #a594f9; border-left: 7px solid #f2cf66; border-radius: 22px;
+        border: 1px solid #f2cf66; border-left: 7px solid #f2cf66; border-radius: 22px;
         padding: 30px 32px; margin-bottom: 16px;
         box-shadow: 0 8px 24px #7371fc12;
     }
@@ -52,19 +52,19 @@ st.markdown(
     .dashboard-hero p {margin: 0; color: #ffffff;}
     .dashboard-hero .badge {display: inline-block; background: #393056; border-radius: 20px; padding: 5px 12px; margin-top: 18px; font-size: .8rem;}
     [data-testid="stVerticalBlockBorderWrapper"] > div {
-        border-color: #cdc1ff !important; border-radius: 18px !important;
+        border-color: #f2cf66 !important; border-radius: 18px !important;
         background: #393056; box-shadow: 0 4px 18px #7371fc0a;
     }
     [data-baseweb="select"] > div {background-color: #393056; border-color: #a594f9; border-radius: 10px; color: #ffffff;}
     [data-baseweb="tag"] {background-color: #393056; color: #ffffff;}
     [data-baseweb="select"]:focus-within > div {border-color: #c59a24; box-shadow: 0 0 0 2px #fff1b8;}
     [data-testid="stWidgetLabel"] p {color: #ffffff; font-weight: 600;}
-    [data-testid="stExpander"] {background: #393056; border-radius: 16px; border-color: #cdc1ff;}
-    [data-testid="stDataFrame"] {border: 1px solid #cdc1ff; border-radius: 10px;}
+    [data-testid="stExpander"] {background: #393056; border-radius: 16px; border-color: #f2cf66;}
+    [data-testid="stDataFrame"] {border: 1px solid #f2cf66; border-radius: 10px;}
     [data-testid="stAlert"] {border-radius: 12px;}
     [data-testid="stPlotlyChart"] {
         background: #292344;
-        border: 2px solid #a594f9;
+        border: 2px solid #f2cf66;
         border-radius: 16px;
         padding: 8px;
         overflow: hidden;
@@ -194,7 +194,7 @@ st.markdown(
     <style>
     [data-testid="stMetric"] {
         background-color: #393056;
-        border: 1px solid #e5d9f2;
+        border: 1px solid #f2cf66;
         border-top: 5px solid #f2cf66;
         border-radius: 12px;
         padding: 16px;
@@ -205,7 +205,7 @@ st.markdown(
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(2) [data-testid="stMetric"] {
         background-color: #393056;
-        border-top-color: #7371fc;
+        border-top-color: #f2cf66;
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(3) [data-testid="stMetric"] {
         background-color: #393056;
@@ -213,7 +213,7 @@ st.markdown(
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(4) [data-testid="stMetric"] {
         background-color: #393056;
-        border-top-color: #7371fc;
+        border-top-color: #f2cf66;
     }
     </style>
     """,
