@@ -173,3 +173,8 @@ repository creation onward.
   for reduced-motion preferences. Lowered their visibility on small screens.
 - Preserved data, titles, subtitles, chart logic, and filter behavior.
 - Verification: dashboard render check passed with all four charts.
+
+## October 25, 2026 - Remove filters heading
+
+- Removed the Filters heading above the top dropdowns; controls unchanged.
+- Verification: Python syntax checked.

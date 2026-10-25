@@ -163,7 +163,6 @@ except (FileNotFoundError, ValueError) as error:
     st.stop()
 
 with st.container(border=True):
-    st.subheader("Filters")
     location_filter, device_filter, time_filter = st.columns(3)
     with location_filter:
         selected_locations = st.multiselect(
