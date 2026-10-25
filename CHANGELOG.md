@@ -239,3 +239,10 @@ repository creation onward.
 - Set dropdown field backgrounds to 50% opacity using an RGBA background;
   text, controls, and borders retain their full opacity.
 - Verification: checked the dropdown CSS rule and alpha value.
+
+## October 25, 2026 - Simplified chart hover text
+
+- Removed field-name prefixes and extra trace-title boxes from graph tooltips.
+- Tooltips retain referenced locations, times, devices, and numeric values.
+- Verification: Streamlit AppTest rendered all charts and checked their hover
+  templates for suppressed extra titles and removed response prefixes.
