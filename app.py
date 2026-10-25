@@ -303,6 +303,7 @@ device_counts = (
 )
 with device_chart, st.container(border=True):
     st.subheader("Share of responses by device type")
+    st.caption("Each slice shows the percentage of survey responses for a device type. Percentages reflect the currently selected filters.")
     render_chart(
         px.pie(
             device_counts,

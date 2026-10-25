@@ -79,3 +79,9 @@ repository creation onward.
 - Added a brief caption below the chart heading explaining the location
   comparison, student-reported averages, and interpretation of the 1-5 scale.
 - Verification: Python syntax checked; chart data and calculations unchanged.
+
+## October 25, 2026 - Device response share description
+
+- Added a caption below the device-share heading explaining that slices show
+  percentages of survey responses and reflect the selected filters.
+- Verification: Python syntax checked; chart calculations unchanged.
