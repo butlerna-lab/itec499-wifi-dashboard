@@ -200,3 +200,11 @@ repository creation onward.
 
 - Removed "nonblank" from comment count and frequency labels.
 - Blank comments remain excluded; calculations unchanged. Syntax verified.
+
+## October 25, 2026 - Stronger satisfaction contrast and top time labels
+
+- Changed the satisfaction heatmap to near-black purple for low ratings and
+  pale lavender for high ratings, keeping the fixed 1-5 rating scale and data.
+- Moved time-of-day category labels to the top; axis titles remain hidden.
+- Verification: Streamlit AppTest rendered the dashboard and confirmed the
+  heatmap axis placement and color-scale endpoints.
