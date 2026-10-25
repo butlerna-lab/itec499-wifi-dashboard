@@ -254,3 +254,8 @@ repository creation onward.
 - Preserved simplified tooltip wording, values, and chart calculations.
 - Verification: Streamlit AppTest checked tooltip borders and bold category
   formatting across all four charts without errors.
+
+## October 25, 2026 - Smaller hover label font
+
+- Reduced tooltip font size from 15 to 13 pixels, preserving existing styling.
+- Verification: Python syntax checked.

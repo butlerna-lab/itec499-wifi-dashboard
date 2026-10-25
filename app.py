@@ -136,7 +136,7 @@ def render_chart(figure, **kwargs):
         hoverlabel=dict(
             bgcolor="#211741",
             bordercolor="#f2cf66",
-            font=dict(family="Space Mono, monospace", color=light, size=15),
+            font=dict(family="Space Mono, monospace", color=light, size=13),
             align="left",
             namelength=-1,
         ),
