@@ -328,14 +328,9 @@ with device_chart, st.container(border=True):
             values="responses",
             hole=0.5,
             color_discrete_map={
-                device: RATING_COLORS[
-                    round(
-                        sorted(device_counts["responses"].unique()).index(count)
-                        * (len(RATING_COLORS) - 1)
-                        / max(len(device_counts["responses"].unique()) - 1, 1)
-                    )
-                ]
-                for device, count in device_counts[["device_type", "responses"]].itertuples(index=False, name=None)
+                "Tablet": "#330A52",
+                "Phone": "#B665F4",
+                "Laptop": "#EFDAFE",
             },
             labels={"device_type": "Device type", "responses": "Responses"},
         ).update_traces(textinfo="percent+label"),

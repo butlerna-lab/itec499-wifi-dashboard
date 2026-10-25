@@ -259,3 +259,9 @@ repository creation onward.
 
 - Reduced tooltip font size from 15 to 13 pixels, preserving existing styling.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Exact device slice colors
+
+- Set Tablet to `#330A52`, Phone to `#B665F4`, and Laptop to `#EFDAFE`.
+- Colors stay assigned to device types as filters change.
+- Verification: Python syntax checked.
