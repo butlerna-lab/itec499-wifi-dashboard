@@ -129,3 +129,9 @@ repository creation onward.
 - Applied yellow borders to section panels, hero, graphs, metric cards,
   comments/preview expanders, and the data preview frame.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Remove graph grid lines
+
+- Disabled horizontal/vertical axis grid lines and zero lines across graphs.
+- Preserved axis labels, tick labels, and graph borders.
+- Verification: Python syntax checked; shared chart styling covers both axes.

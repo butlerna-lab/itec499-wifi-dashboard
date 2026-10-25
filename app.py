@@ -130,12 +130,12 @@ def render_chart(figure, **kwargs):
     )
     figure.update_xaxes(
         tickfont=dict(color=light, size=12), title_font=dict(color=light),
-        showline=True, mirror=True, linecolor="#a594f9", gridcolor="#49405f",
+        showline=True, mirror=True, linecolor="#a594f9", showgrid=False, zeroline=False,
         zerolinecolor="#49405f",
     )
     figure.update_yaxes(
         tickfont=dict(color=light, size=12), title_font=dict(color=light),
-        showline=True, mirror=True, linecolor="#a594f9", gridcolor="#49405f",
+        showline=True, mirror=True, linecolor="#a594f9", showgrid=False, zeroline=False,
         zerolinecolor="#49405f",
     )
     figure.update_annotations(font_color=light)
