@@ -154,7 +154,8 @@ def render_chart(figure, **kwargs):
             trace.update(line=dict(color="#a594f9", width=2), fillcolor="#cdc1ff")
         elif trace.type == "pie":
             trace.update(textfont=dict(color=light, size=13), textposition="outside",
-                         marker_line_color=background, marker_line_width=3)
+                         marker_line_color="#f2cf66", marker_line_width=3,
+                         hovertemplate="<b>%{label}</b><br>Responses: %{value:,}<br>Share: %{percent:.1%}<extra></extra>")
         elif trace.type == "heatmap":
             trace.update(textfont=dict(color=light, size=13, shadow="0 1px 3px #211741, 0 0 3px #211741"), xgap=3, ygap=3)
     st.plotly_chart(figure, **kwargs)
@@ -318,13 +319,17 @@ with device_chart, st.container(border=True):
             values="responses",
             hole=0.5,
             color_discrete_map={
-                device: "#f2cf66" if count == device_counts["responses"].max() else CHART_COLORS[index % len(CHART_COLORS)]
-                for index, (device, count) in enumerate(
-                    device_counts[["device_type", "responses"]].itertuples(index=False, name=None)
-                )
+                device: RATING_COLORS[
+                    round(
+                        sorted(device_counts["responses"].unique()).index(count)
+                        * (len(RATING_COLORS) - 1)
+                        / max(len(device_counts["responses"].unique()) - 1, 1)
+                    )
+                ]
+                for device, count in device_counts[["device_type", "responses"]].itertuples(index=False, name=None)
             },
             labels={"device_type": "Device type", "responses": "Responses"},
-        ).update_traces(textinfo="percent+label", textfont_color="#ffffff", marker_line_color="#f5efff", marker_line_width=2),
+        ).update_traces(textinfo="percent+label"),
         width="stretch",
         theme=None,
     )

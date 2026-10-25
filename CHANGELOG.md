@@ -214,3 +214,12 @@ repository creation onward.
 - Set the average satisfaction color legend ticks to 1, 2, 3, 4, and 5.
 - Kept underlying averages and heatmap cell precision unchanged.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Heatmap palette and interactive device wheel
+
+- Replaced the yellow leading device fill with the heatmap purple palette:
+  larger shares use lighter purple, smaller shares deeper purple, ties match.
+- Added yellow outlines around the donut slices, including inner/outer edges.
+- Added explicit hover tooltips with device, response count, and percentage.
+- Verification: Streamlit AppTest checked palette endpoints, yellow borders,
+  tooltip configuration, and successful rendering with a device filter.
