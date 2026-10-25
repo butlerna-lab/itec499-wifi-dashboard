@@ -223,3 +223,8 @@ repository creation onward.
 - Added explicit hover tooltips with device, response count, and percentage.
 - Verification: Streamlit AppTest checked palette endpoints, yellow borders,
   tooltip configuration, and successful rendering with a device filter.
+
+## October 25, 2026 - Thinner device wheel outline
+
+- Reduced the yellow donut slice outline from 3 pixels to 0.5 pixels.
+- Verification: Python syntax checked; chart values and interactions unchanged.
