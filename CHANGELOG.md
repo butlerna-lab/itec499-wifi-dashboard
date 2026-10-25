@@ -94,3 +94,9 @@ repository creation onward.
 - Added comment counts and empty-selection messages; source CSV unchanged.
 - Verification: Streamlit AppTest matched displayed comment lists to source
   rows with no filters, a location filter, and combined location/device/time filters.
+
+## October 25, 2026 - Deep purple dashboard backdrop
+
+- Set dashboard and top header backgrounds to the requested `#211741`.
+- Kept pale content panels and made the footer text light for contrast.
+- Verification: Python syntax checked.

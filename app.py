@@ -35,8 +35,8 @@ st.markdown(
         font-weight: 400;
         letter-spacing: 0.02em;
     }
-    .stApp {background: linear-gradient(135deg, #f5efff 0%, #e5d9f2 100%); color: #292344;}
-    [data-testid="stHeader"] {background: #f5efff;}
+    .stApp {background: #211741; color: #292344;}
+    [data-testid="stHeader"] {background: #211741;}
     .block-container {max-width: 1440px; padding-top: 2rem; padding-bottom: 3rem;}
     h1, h2, h3 {color: #292344; letter-spacing: -0.025em;}
     h3 {font-size: 1.15rem !important;}
@@ -377,7 +377,9 @@ with st.expander("Preview survey fields (comments are not shown)"):
         hide_index=True,
     )
 
-st.caption(
-    "Interpret results as voluntary student reports. A small or nonrepresentative "
-    "sample cannot establish technical network performance or prove causation."
+st.markdown(
+    '<p style="color: #e5d9f2; font-size: 0.85rem;">'
+    'Interpret results as voluntary student reports. A small or nonrepresentative '
+    'sample cannot establish technical network performance or prove causation.</p>',
+    unsafe_allow_html=True,
 )
