@@ -85,6 +85,11 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+st.markdown(
+    "<style>" + (PROJECT_ROOT / "assets" / "arcade.css").read_text(encoding="utf-8") + "</style>",
+    unsafe_allow_html=True,
+)
+
 pio.templates["campus"] = go.layout.Template(
     layout=go.Layout(
         paper_bgcolor="#f5efff",

@@ -152,3 +152,15 @@ repository creation onward.
 - Explained the color direction in the caption and added a dark shadow to
   white cell labels for readability against lighter fills.
 - Verification: Streamlit AppTest rendered all four charts without exceptions.
+
+## October 25, 2026 - Retro game dashboard redesign
+
+- Added a dedicated arcade stylesheet: purple starfield backdrop, pixel mascot,
+  stepped-looking hard borders and shadows, HUD metric cards, arcade controls,
+  screen frames, and comment cards. Kept white text and yellow/lavender accents.
+- Preserved every existing title, subtitle, caption, dataset, chart calculation,
+  chart color, and filter behavior. No new game scores or simulated data.
+- Included mobile styling and visible keyboard focus without animation.
+- Verification: compared Python ASTs to confirm the only application-code
+  addition loads CSS; Streamlit AppTest rendered four charts, four metrics,
+  all 750 comments, and combined filters without exceptions.
