@@ -228,3 +228,8 @@ repository creation onward.
 
 - Reduced the yellow donut slice outline from 3 pixels to 0.5 pixels.
 - Verification: Python syntax checked; chart values and interactions unchanged.
+
+## October 25, 2026 - Remove device wheel outline
+
+- Removed the donut slice border; retained purple fills and hover details.
+- Verification: Python syntax checked.

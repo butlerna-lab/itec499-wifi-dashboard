@@ -154,7 +154,7 @@ def render_chart(figure, **kwargs):
             trace.update(line=dict(color="#a594f9", width=2), fillcolor="#cdc1ff")
         elif trace.type == "pie":
             trace.update(textfont=dict(color=light, size=13), textposition="outside",
-                         marker_line_color="#f2cf66", marker_line_width=0.5,
+                         marker_line_width=0,
                          hovertemplate="<b>%{label}</b><br>Responses: %{value:,}<br>Share: %{percent:.1%}<extra></extra>")
         elif trace.type == "heatmap":
             trace.update(textfont=dict(color=light, size=13, shadow="0 1px 3px #211741, 0 0 3px #211741"), xgap=3, ygap=3)
