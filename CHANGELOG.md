@@ -265,3 +265,8 @@ repository creation onward.
 - Set Tablet to `#330A52`, Phone to `#B665F4`, and Laptop to `#EFDAFE`.
 - Colors stay assigned to device types as filters change.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Yellow reliability bars
+
+- Changed average reliability bars to yellow (`#f2cf66`).
+- Verification: Python syntax checked; values and speed bars unchanged.

@@ -276,7 +276,7 @@ with left_chart, st.container(border=True):
             color="measure",
             color_discrete_map={
                 "average_speed": "#7371fc",
-                "average_reliability": "#cdc1ff",
+                "average_reliability": "#f2cf66",
             },
             barmode="group",
             range_y=[0, 5],
