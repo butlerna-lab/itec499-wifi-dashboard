@@ -284,3 +284,10 @@ repository creation onward.
   white retro text, and spacing to separate them from comment summaries.
 - Escaped location text for safe HTML rendering; filters and data unchanged.
 - Verification: Streamlit AppTest rendered the location bubble without errors.
+
+## October 25, 2026 - Disable graph hover labels
+
+- Disabled hover labels across every graph through shared chart rendering.
+- Preserved chart data, visible labels, legends, and filtering.
+- Verification: Streamlit AppTest checked all four charts and each trace for
+  disabled hover behavior.

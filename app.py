@@ -168,6 +168,8 @@ def render_chart(figure, **kwargs):
         elif trace.type == "heatmap":
             trace.update(textfont=dict(color=light, size=13, shadow="0 1px 3px #211741, 0 0 3px #211741"), xgap=3, ygap=3,
                          hovertemplate="<b>%{y}</b><br>%{x}<br>%{z:.2f} / 5<extra></extra>")
+    figure.update_traces(hovertemplate=None, hoverinfo="skip")
+    figure.update_layout(hovermode=False)
     st.plotly_chart(figure, **kwargs)
 
 try:
