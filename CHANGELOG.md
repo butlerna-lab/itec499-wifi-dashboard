@@ -73,3 +73,9 @@ repository creation onward.
   duplicate IDs, unknown categories, or text inconsistencies.
 - Verified cleaning policies and overwrite protection with two unittest cases;
   completed the full-data cleaning run and confirmed source preservation.
+
+## October 25, 2026 - Speed and reliability chart description
+
+- Added a brief caption below the chart heading explaining the location
+  comparison, student-reported averages, and interpretation of the 1-5 scale.
+- Verification: Python syntax checked; chart data and calculations unchanged.

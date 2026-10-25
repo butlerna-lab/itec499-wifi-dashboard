@@ -251,6 +251,7 @@ location_summary = (
 )
 with left_chart, st.container(border=True):
     st.subheader("Speed and reliability by location")
+    st.caption("Compare average student-reported speed and reliability ratings across campus locations. Higher ratings indicate a better experience on a 1-5 scale.")
     render_chart(
         px.bar(
             location_summary,
