@@ -291,3 +291,9 @@ repository creation onward.
 - Preserved chart data, visible labels, legends, and filtering.
 - Verification: Streamlit AppTest checked all four charts and each trace for
   disabled hover behavior.
+
+## October 25, 2026 - Concise bar chart description
+
+- Replaced the speed/reliability caption with a brief explanation of the
+  average student ratings represented by the bars and their 1-5 scale.
+- Verification: Python syntax checked; chart data unchanged.
