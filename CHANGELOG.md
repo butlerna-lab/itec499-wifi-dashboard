@@ -100,3 +100,11 @@ repository creation onward.
 - Set dashboard and top header backgrounds to the requested `#211741`.
 - Kept pale content panels and made the footer text light for contrast.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - White text throughout the dashboard
+
+- Applied white headings, captions, metric values, controls, comments, footer,
+  and chart labels. Added a dark Streamlit theme for native widgets and tables.
+- Darkened pale panels, metric cards, badges, and heatmap cells so white text
+  remains readable; retained lavender chart fills and yellow border accents.
+- Verification: Streamlit AppTest rendered all four charts without exceptions.

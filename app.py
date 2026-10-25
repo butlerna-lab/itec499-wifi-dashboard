@@ -12,7 +12,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 DATA_PATH = PROJECT_ROOT / "data" / "wifi_survey_synthetic.csv"
 
 CHART_COLORS = ["#e5d9f2", "#f5efff", "#cdc1ff", "#a594f9", "#7371fc"]
-RATING_COLORS = ["#f5efff", "#e5d9f2", "#cdc1ff", "#a594f9", "#7371fc"]
+RATING_COLORS = ["#211741", "#352451", "#483465", "#594478", "#69518a"]
 
 st.set_page_config(
     page_title="Campus Wi-Fi Reliability Analytics",
@@ -35,31 +35,31 @@ st.markdown(
         font-weight: 400;
         letter-spacing: 0.02em;
     }
-    .stApp {background: #211741; color: #292344;}
+    .stApp {background: #211741; color: #ffffff;}
     [data-testid="stHeader"] {background: #211741;}
     .block-container {max-width: 1440px; padding-top: 2rem; padding-bottom: 3rem;}
-    h1, h2, h3 {color: #292344; letter-spacing: -0.025em;}
+    h1, h2, h3 {color: #ffffff; letter-spacing: -0.025em;}
     h3 {font-size: 1.15rem !important;}
-    [data-testid="stCaptionContainer"] {color: #514867;}
+    [data-testid="stCaptionContainer"] {color: #ffffff;}
     .dashboard-hero {
-        background: linear-gradient(110deg, #e5d9f2, #cdc1ff);
+        background: linear-gradient(110deg, #393056, #48396b);
         border: 1px solid #a594f9; border-left: 7px solid #f2cf66; border-radius: 22px;
         padding: 30px 32px; margin-bottom: 16px;
         box-shadow: 0 8px 24px #7371fc12;
     }
     .dashboard-hero .eyebrow {font-size: .75rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase;}
     .dashboard-hero h1 {font-size: clamp(1.8rem, 3vw, 2.7rem); line-height: 1.15; margin: 12px 0; padding: 0;}
-    .dashboard-hero p {margin: 0; color: #514867;}
-    .dashboard-hero .badge {display: inline-block; background: #fff1b8; border-radius: 20px; padding: 5px 12px; margin-top: 18px; font-size: .8rem;}
+    .dashboard-hero p {margin: 0; color: #ffffff;}
+    .dashboard-hero .badge {display: inline-block; background: #393056; border-radius: 20px; padding: 5px 12px; margin-top: 18px; font-size: .8rem;}
     [data-testid="stVerticalBlockBorderWrapper"] > div {
         border-color: #cdc1ff !important; border-radius: 18px !important;
-        background: #f5efff; box-shadow: 0 4px 18px #7371fc0a;
+        background: #393056; box-shadow: 0 4px 18px #7371fc0a;
     }
-    [data-baseweb="select"] > div {background-color: #f5efff; border-color: #a594f9; border-radius: 10px; color: #292344;}
-    [data-baseweb="tag"] {background-color: #fff1b8; color: #292344;}
+    [data-baseweb="select"] > div {background-color: #393056; border-color: #a594f9; border-radius: 10px; color: #ffffff;}
+    [data-baseweb="tag"] {background-color: #393056; color: #ffffff;}
     [data-baseweb="select"]:focus-within > div {border-color: #c59a24; box-shadow: 0 0 0 2px #fff1b8;}
-    [data-testid="stWidgetLabel"] p {color: #292344; font-weight: 600;}
-    [data-testid="stExpander"] {background: #f5efff; border-radius: 16px; border-color: #cdc1ff;}
+    [data-testid="stWidgetLabel"] p {color: #ffffff; font-weight: 600;}
+    [data-testid="stExpander"] {background: #393056; border-radius: 16px; border-color: #cdc1ff;}
     [data-testid="stDataFrame"] {border: 1px solid #cdc1ff; border-radius: 10px;}
     [data-testid="stAlert"] {border-radius: 12px;}
     [data-testid="stPlotlyChart"] {
@@ -89,13 +89,13 @@ pio.templates["campus"] = go.layout.Template(
     layout=go.Layout(
         paper_bgcolor="#f5efff",
         plot_bgcolor="#f5efff",
-        font=dict(family="Space Mono, monospace", color="#292344", size=13),
+        font=dict(family="Space Mono, monospace", color="#ffffff", size=13),
         colorway=CHART_COLORS,
         xaxis=dict(gridcolor="#e5d9f2", zerolinecolor="#cdc1ff", automargin=True),
         yaxis=dict(gridcolor="#e5d9f2", zerolinecolor="#cdc1ff", automargin=True),
         margin=dict(l=30, r=24, t=30, b=40),
         legend=dict(title_text="", bgcolor="#f5efff"),
-        hoverlabel=dict(bgcolor="#f5efff", font_color="#292344"),
+        hoverlabel=dict(bgcolor="#f5efff", font_color="#ffffff"),
     )
 )
 px.defaults.template = "campus"
@@ -148,8 +148,8 @@ def render_chart(figure, **kwargs):
             trace.update(textfont=dict(color=light, size=13), textposition="outside",
                          marker_line_color=background, marker_line_width=3)
         elif trace.type == "heatmap":
-            # Cell fills are pale, so keep cell values dark for contrast.
-            trace.update(textfont=dict(color="#292344", size=13), xgap=3, ygap=3)
+            # Dark purple cell fills keep white values readable.
+            trace.update(textfont=dict(color=light, size=13), xgap=3, ygap=3)
     st.plotly_chart(figure, **kwargs)
 
 try:
@@ -193,7 +193,7 @@ st.markdown(
     """
     <style>
     [data-testid="stMetric"] {
-        background-color: #f5efff;
+        background-color: #393056;
         border: 1px solid #e5d9f2;
         border-top: 5px solid #f2cf66;
         border-radius: 12px;
@@ -201,18 +201,18 @@ st.markdown(
     }
     [data-testid="stMetric"] [data-testid="stMetricLabel"],
     [data-testid="stMetric"] [data-testid="stMetricValue"] {
-        color: #292344;
+        color: #ffffff;
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(2) [data-testid="stMetric"] {
-        background-color: #e5d9f2;
+        background-color: #393056;
         border-top-color: #7371fc;
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(3) [data-testid="stMetric"] {
-        background-color: #cdc1ff;
+        background-color: #393056;
         border-top-color: #f2cf66;
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(4) [data-testid="stMetric"] {
-        background-color: #a594f9;
+        background-color: #393056;
         border-top-color: #7371fc;
     }
     </style>
@@ -312,7 +312,7 @@ with device_chart, st.container(border=True):
             hole=0.5,
             color_discrete_map=dict(zip(sorted(survey["device_type"].dropna().unique()), CHART_COLORS)),
             labels={"device_type": "Device type", "responses": "Responses"},
-        ).update_traces(textinfo="percent+label", textfont_color="#292344", marker_line_color="#f5efff", marker_line_width=2),
+        ).update_traces(textinfo="percent+label", textfont_color="#ffffff", marker_line_color="#f5efff", marker_line_width=2),
         width="stretch",
         theme=None,
     )
@@ -378,7 +378,7 @@ with st.expander("Preview survey fields (comments are not shown)"):
     )
 
 st.markdown(
-    '<p style="color: #e5d9f2; font-size: 0.85rem;">'
+    '<p style="color: #ffffff; font-size: 0.85rem;">'
     'Interpret results as voluntary student reports. A small or nonrepresentative '
     'sample cannot establish technical network performance or prove causation.</p>',
     unsafe_allow_html=True,
