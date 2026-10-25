@@ -277,3 +277,10 @@ repository creation onward.
 - Removed the Campus location axis title beneath the grouped bar chart;
   retained location tick labels and all chart data.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Comment location bubbles
+
+- Wrapped location headings in small purple pill badges with yellow outlines,
+  white retro text, and spacing to separate them from comment summaries.
+- Escaped location text for safe HTML rendering; filters and data unchanged.
+- Verification: Streamlit AppTest rendered the location bubble without errors.

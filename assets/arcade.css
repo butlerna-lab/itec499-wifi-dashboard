@@ -171,3 +171,18 @@
     .stApp::before {background-size: 850px auto; opacity: .6;}
     .stApp::after {opacity: .6;}
 }
+
+/* A location badge separates each comment summary from its heading. */
+.comment-location-bubble {
+    display: inline-block;
+    padding: 7px 16px;
+    margin: 2px 0 12px;
+    border: 1px solid #f2cf66;
+    border-radius: 999px;
+    background: #493078;
+    color: #ffffff;
+    font-family: 'DotGothic16', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: .04em;
+    box-shadow: 2px 3px 0 #211741;
+}

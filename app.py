@@ -1,4 +1,5 @@
 from pathlib import Path
+from html import escape
 
 import plotly.express as px
 import plotly.graph_objects as go
@@ -392,7 +393,10 @@ with st.container(border=True):
             highest_count = int(counts.max())
             leaders = sorted(counts[counts.eq(highest_count)].index)
             with st.container(border=True):
-                st.text(location)
+                st.markdown(
+                    f'<span class="comment-location-bubble">{escape(str(location))}</span>',
+                    unsafe_allow_html=True,
+                )
                 for comment in leaders:
                     st.text(comment)
                 st.caption(
