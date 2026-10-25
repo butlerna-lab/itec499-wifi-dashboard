@@ -90,7 +90,7 @@
     text-shadow: 2px 2px #7371fc;
 }
 [data-baseweb="select"] > div {
-    background: #211741 !important;
+    background: rgba(33, 23, 65, 0.5) !important;
     border: 2px solid #a594f9 !important;
     border-radius: 0 !important;
     box-shadow: 3px 3px 0 #100b24;

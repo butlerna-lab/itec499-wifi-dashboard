@@ -233,3 +233,9 @@ repository creation onward.
 
 - Removed the donut slice border; retained purple fills and hover details.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Semi-transparent dropdown backgrounds
+
+- Set dropdown field backgrounds to 50% opacity using an RGBA background;
+  text, controls, and borders retain their full opacity.
+- Verification: checked the dropdown CSS rule and alpha value.
