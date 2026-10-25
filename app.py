@@ -350,25 +350,27 @@ with time_chart, st.container(border=True):
 with st.container(border=True):
     st.subheader("Student comments by campus location")
     st.caption(
-        "Survey comments follow the campus location, device type, and time period filters. "
-        "With no location selected, all locations are shown. Blank comments are omitted."
+        "Use one location dropdown to browse comments in a single list. "
+        "The dashboard filters still apply, and blank comments are omitted."
     )
-    comment_text = filtered["comments"].astype("string").fillna("").str.strip()
-    comments = filtered.loc[comment_text.ne(""), ["location"]].copy()
+    comment_location = st.selectbox(
+        "Comment location",
+        options=["All selected locations"] + sorted(filtered["location"].dropna().unique().tolist()),
+        key="comment_location",
+    )
+    comment_rows = filtered
+    if comment_location != "All selected locations":
+        comment_rows = comment_rows.loc[comment_rows["location"].eq(comment_location)]
+    comment_text = comment_rows["comments"].astype("string").fillna("").str.strip()
+    comments = comment_rows.loc[comment_text.ne(""), ["location"]].copy()
     comments["comment"] = comment_text.loc[comments.index]
-    st.caption(f"{len(comments):,} nonblank comments across the selected responses.")
+    st.caption(f"{len(comments):,} nonblank comments for this selection.")
     if comments.empty:
         st.info("No comments are available for the selected filters.")
     else:
-        for location in sorted(filtered["location"].dropna().unique()):
-            location_comments = comments.loc[comments["location"].eq(location), "comment"]
-            with st.expander(f"{location} ({len(location_comments):,} comments)", expanded=True):
-                if location_comments.empty:
-                    st.info("No comments are available for this location and filter selection.")
-                else:
-                    with st.container(height=260):
-                        for number, comment in enumerate(location_comments, start=1):
-                            st.text(f"{number}. {comment}")
+        with st.container(height=320):
+            for number, (_, response) in enumerate(comments.iterrows(), start=1):
+                st.text(f"{number}. [{response['location']}] {response['comment']}")
 
 with st.expander("Preview survey fields (comments are not shown)"):
     st.dataframe(

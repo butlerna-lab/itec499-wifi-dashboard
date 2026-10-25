@@ -108,3 +108,12 @@ repository creation onward.
 - Darkened pale panels, metric cards, badges, and heatmap cells so white text
   remains readable; retained lavender chart fills and yellow border accents.
 - Verification: Streamlit AppTest rendered all four charts without exceptions.
+
+## October 25, 2026 - Unified comment location filter
+
+- Replaced separate location comment panels with one dropdown and one scrollable
+  list. Includes all currently selected locations or a single location.
+- Main location/device/time filters still constrain comments; each comment
+  identifies its location and blanks remain omitted.
+- Verification: Streamlit AppTest checked all 750 nonblank comments, single
+  location selection, and changing the main location filter without errors.
