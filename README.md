@@ -113,3 +113,21 @@ future changes. The current dashboard is `app.py`; `wifi sat.capstone` is a
 legacy signal-data script that does not support the supplied survey schema.
 Git snapshots begin with the repository's initial commit; earlier changes are
 documented rather than represented as fabricated historical commits.
+
+## Clean and audit survey data
+
+From the project folder, run:
+
+```powershell
+.\.venv\Scripts\python.exe -m utils.clean_survey wifi_survey_synthetic.csv
+.\.venv\Scripts\python.exe -m unittest discover -s tests
+```
+
+If your source is named `wifi_survey_synthetic(1).csv`, pass that exact quoted
+path instead. This workspace contained only the version without `(1)`.
+Outputs are `data/wifi_survey_cleaned.csv` and
+`reports/data_quality_report.json`; a readable summary is in
+`reports/data_quality_report.md`. Use `--output` and `--report` with new paths
+for another run: existing outputs and the original source are never overwritten.
+Missing ratings are never imputed. See the report for validation vocabulary,
+exclusion rules, missing-field counts, and source hashes.

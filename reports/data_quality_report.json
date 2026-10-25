@@ -1,0 +1,122 @@
+{
+  "source": "C:\\Users\\butle\\Desktop\\Wifi.sat.499\\wifi_survey_synthetic.csv",
+  "source_sha256": "592a9f62c655f1e9722e1d3130c3c85fc316d8372fa62a0e329dde82cd1e2288",
+  "input_rows": 1000,
+  "input_columns": 11,
+  "expected_shape": [
+    1000,
+    11
+  ],
+  "expected_shape_matches": true,
+  "category_policy": "Provisional explicit vocabulary from starter dataset; confirm against survey codebook before using new categories.",
+  "valid_categories": {
+    "location": [
+      "Main",
+      "Cuvilly",
+      "Paden",
+      "Trinity Center",
+      "Kerby"
+    ],
+    "device_type": [
+      "Laptop",
+      "Phone",
+      "Tablet"
+    ],
+    "issue_frequency": [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Always"
+    ],
+    "issue_type": [
+      "None",
+      "Dropped connection",
+      "Slow connection",
+      "Weak signal",
+      "Unable to connect"
+    ],
+    "time_period": [
+      "Morning",
+      "Afternoon",
+      "Evening"
+    ],
+    "student_year": [
+      "First year",
+      "Sophomore",
+      "Junior",
+      "Senior",
+      "Graduate"
+    ]
+  },
+  "policies": [
+    "Only blank/whitespace-only fields count as missing; literal None is a valid issue_type.",
+    "Trim surrounding whitespace; normalize category case and internal whitespace to explicit vocabulary.",
+    "Preserve comment content except surrounding whitespace; do not infer missing text.",
+    "Ratings must be whole numbers 1-5; invalid ratings become missing, never imputed.",
+    "Unknown categories become missing, not guessed.",
+    "Exclude missing/invalid positive integer response IDs and ALL rows sharing a numeric ID.",
+    "Retain otherwise valid rows with missing fields; comments are optional."
+  ],
+  "missing_before": {
+    "response_id": 0,
+    "location": 0,
+    "device_type": 0,
+    "speed_rating": 0,
+    "reliability_rating": 0,
+    "satisfaction_rating": 0,
+    "issue_frequency": 0,
+    "issue_type": 0,
+    "time_period": 0,
+    "student_year": 0,
+    "comments": 250
+  },
+  "text_changes": {
+    "response_id": [],
+    "location": [],
+    "device_type": [],
+    "speed_rating": [],
+    "reliability_rating": [],
+    "satisfaction_rating": [],
+    "issue_frequency": [],
+    "issue_type": [],
+    "time_period": [],
+    "student_year": [],
+    "comments": []
+  },
+  "invalid_ratings": {
+    "speed_rating": [],
+    "reliability_rating": [],
+    "satisfaction_rating": []
+  },
+  "unknown_categories": {
+    "location": [],
+    "device_type": [],
+    "issue_frequency": [],
+    "issue_type": [],
+    "time_period": [],
+    "student_year": []
+  },
+  "exclusions": [],
+  "duplicate_response_ids": [],
+  "duplicate_id_records": [],
+  "exact_duplicate_rows": 0,
+  "output_rows": 1000,
+  "excluded_rows": 0,
+  "missing_after": {
+    "response_id": 0,
+    "location": 0,
+    "device_type": 0,
+    "speed_rating": 0,
+    "reliability_rating": 0,
+    "satisfaction_rating": 0,
+    "issue_frequency": 0,
+    "issue_type": 0,
+    "time_period": 0,
+    "student_year": 0,
+    "comments": 250
+  },
+  "cleaned_csv": "C:\\Users\\butle\\Desktop\\Wifi.sat.499\\data\\wifi_survey_cleaned.csv",
+  "source_unchanged": true,
+  "cleaned_sha256": "a3ee2308f680b00066229ebe6f5f9e4728778d6a61e29de54d6164978d112364"
+}

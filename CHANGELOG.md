@@ -59,3 +59,17 @@ The initial Git commit preserves the complete current implementation.
 Add a dated entry here for each dashboard change, recording what changed and
 how it was verified. Git commits provide the actual restorable snapshots from
 repository creation onward.
+
+## October 25, 2026 - Reproducible survey cleaning
+
+- Added a Pandas cleaning CLI with schema/shape checks, missingness reporting,
+  duplicate-ID exclusions, whole-number rating validation, explicit category
+  validation, and auditable text normalization. No missing ratings imputed.
+- Preserved the original; produced a cleaned CSV, JSON audit, and readable report.
+  The requested `(1)` filename was absent, so the available supplied CSV was used
+  and identified by its exact path and hash.
+- Inspected 1,000 rows and 11 columns; retained all rows, excluded none. Found
+  250 optional blank comments, no other missing fields, and no invalid ratings,
+  duplicate IDs, unknown categories, or text inconsistencies.
+- Verified cleaning policies and overwrite protection with two unittest cases;
+  completed the full-data cleaning run and confirmed source preservation.
