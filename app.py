@@ -133,7 +133,13 @@ def render_chart(figure, **kwargs):
             outlinecolor="#a594f9",
             thickness=14,
         ),
-        hoverlabel=dict(bgcolor=background, font=dict(color=light, size=13)),
+        hoverlabel=dict(
+            bgcolor="#211741",
+            bordercolor="#f2cf66",
+            font=dict(family="Space Mono, monospace", color=light, size=15),
+            align="left",
+            namelength=-1,
+        ),
         height=420,
     )
     figure.update_xaxes(
@@ -150,17 +156,17 @@ def render_chart(figure, **kwargs):
     for trace in figure.data:
         if trace.type == "bar":
             trace.update(marker_line_color="#e5d9f2", marker_line_width=1,
-                         hovertemplate="%{x}<br>%{y:.2f} / 5<extra></extra>")
+                         hovertemplate="<b>%{x}</b><br>%{y:.2f} / 5<extra></extra>")
         elif trace.type == "box":
             trace.update(line=dict(color="#a594f9", width=2), fillcolor="#cdc1ff",
-                         hovertemplate="%{x}<br>%{y} / 5<extra></extra>")
+                         hovertemplate="<b>%{x}</b><br>%{y} / 5<extra></extra>")
         elif trace.type == "pie":
             trace.update(textfont=dict(color=light, size=13), textposition="outside",
                          marker_line_width=0,
-                         hovertemplate="%{label}<br>%{value:,}<br>%{percent:.1%}<extra></extra>")
+                         hovertemplate="<b>%{label}</b><br>%{value:,}<br>%{percent:.1%}<extra></extra>")
         elif trace.type == "heatmap":
             trace.update(textfont=dict(color=light, size=13, shadow="0 1px 3px #211741, 0 0 3px #211741"), xgap=3, ygap=3,
-                         hovertemplate="%{y}<br>%{x}<br>%{z:.2f} / 5<extra></extra>")
+                         hovertemplate="<b>%{y}</b><br>%{x}<br>%{z:.2f} / 5<extra></extra>")
     st.plotly_chart(figure, **kwargs)
 
 try:

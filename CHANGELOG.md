@@ -246,3 +246,11 @@ repository creation onward.
 - Tooltips retain referenced locations, times, devices, and numeric values.
 - Verification: Streamlit AppTest rendered all charts and checked their hover
   templates for suppressed extra titles and removed response prefixes.
+
+## October 25, 2026 - Arcade hover label styling
+
+- Styled graph tooltips with deep purple backgrounds, yellow outlines, larger
+  white Space Mono text, and bold referenced categories.
+- Preserved simplified tooltip wording, values, and chart calculations.
+- Verification: Streamlit AppTest checked tooltip borders and bold category
+  formatting across all four charts without errors.
