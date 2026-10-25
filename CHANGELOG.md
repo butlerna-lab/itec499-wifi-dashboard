@@ -178,3 +178,12 @@ repository creation onward.
 
 - Removed the Filters heading above the top dropdowns; controls unchanged.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Condensed location comment summaries
+
+- Replaced full comment lists with the most frequent exact comment for each
+  location under current filters, including all ties and frequency/percentage.
+- Uses original submitted text; excludes blank comments without inventing an
+  average sentiment. Location dropdown and main dashboard filters retained.
+- Verification: Streamlit AppTest compared displayed modes against Pandas
+  counts for all locations and one selected location, including tied results.

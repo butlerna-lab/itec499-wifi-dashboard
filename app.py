@@ -359,8 +359,8 @@ with time_chart, st.container(border=True):
 with st.container(border=True):
     st.subheader("Student comments by campus location")
     st.caption(
-        "Use one location dropdown to browse comments in a single list. "
-        "The dashboard filters still apply, and blank comments are omitted."
+        "The most frequently submitted comment is shown for each location, with ties included. "
+        "Dashboard filters still apply; blank comments are omitted. This is a frequency summary, not an average sentiment."
     )
     comment_location = st.selectbox(
         "Comment location",
@@ -377,9 +377,19 @@ with st.container(border=True):
     if comments.empty:
         st.info("No comments are available for the selected filters.")
     else:
-        with st.container(height=320):
-            for comment in comments["comment"]:
-                st.text(comment)
+        for location, location_comments in comments.groupby("location", sort=True):
+            counts = location_comments["comment"].value_counts()
+            highest_count = int(counts.max())
+            leaders = sorted(counts[counts.eq(highest_count)].index)
+            with st.container(border=True):
+                st.text(location)
+                for comment in leaders:
+                    st.text(comment)
+                st.caption(
+                    f"{highest_count:,} of {len(location_comments):,} nonblank comments "
+                    f"({highest_count / len(location_comments):.1%}) for each comment shown."
+                    + (" Tied for most common." if len(leaders) > 1 else "")
+                )
 
 with st.expander("Preview survey fields (comments are not shown)"):
     st.dataframe(
