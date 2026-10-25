@@ -1,0 +1,1001 @@
+response_id,location,device_type,speed_rating,reliability_rating,satisfaction_rating,issue_frequency,issue_type,time_period,student_year,comments
+1,Kerby,Laptop,2,3,2,Sometimes,Slow connection,Morning,First year,Video calls lag
+2,Cuvilly,Laptop,3,4,3,Rarely,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+3,Main,Laptop,5,4,4,Never,None,Afternoon,First year,Connection works well
+4,Cuvilly,Laptop,3,2,2,Often,Dropped connection,Morning,Junior,Need to reconnect often
+5,Main,Phone,4,3,4,Often,Unable to connect,Afternoon,Senior,Login sometimes fails
+6,Main,Laptop,5,5,5,Never,None,Morning,Junior,No major issues
+7,Paden,Phone,3,3,3,Rarely,Weak signal,Morning,First year,Poor coverage in study areas
+8,Cuvilly,Tablet,2,2,2,Often,Weak signal,Afternoon,First year,Signal is weak in some areas
+9,Kerby,Laptop,3,2,2,Often,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+10,Main,Laptop,4,3,3,Sometimes,Unable to connect,Morning,Junior,Sometimes cannot join the network
+11,Main,Phone,3,4,4,Rarely,Weak signal,Afternoon,Senior,Signal is weak in some areas
+12,Cuvilly,Laptop,2,2,2,Sometimes,Slow connection,Afternoon,First year,Slow during busy hours
+13,Cuvilly,Laptop,5,5,5,Rarely,Weak signal,Evening,Sophomore,
+14,Kerby,Laptop,3,3,3,Sometimes,Weak signal,Evening,Senior,Poor coverage in study areas
+15,Trinity Center,Phone,4,4,4,Never,None,Evening,Senior,
+16,Kerby,Phone,3,3,3,Often,Slow connection,Afternoon,First year,Pages load slowly
+17,Trinity Center,Phone,2,2,3,Often,Dropped connection,Afternoon,First year,Need to reconnect often
+18,Trinity Center,Phone,5,4,4,Rarely,Slow connection,Afternoon,First year,Slow during busy hours
+19,Cuvilly,Laptop,1,1,1,Always,Slow connection,Morning,Graduate,Slow during busy hours
+20,Main,Laptop,3,4,4,Never,None,Afternoon,Sophomore,Connection works well
+21,Main,Laptop,3,3,2,Sometimes,Slow connection,Afternoon,Junior,Slow during busy hours
+22,Main,Laptop,3,3,3,Sometimes,Weak signal,Morning,First year,Signal is weak in some areas
+23,Cuvilly,Phone,3,3,2,Sometimes,Weak signal,Afternoon,First year,Signal is weak in some areas
+24,Main,Phone,2,3,1,Often,Dropped connection,Afternoon,First year,
+25,Main,Laptop,4,5,5,Never,None,Afternoon,Senior,Connection works well
+26,Trinity Center,Phone,5,5,5,Never,None,Morning,Graduate,
+27,Kerby,Laptop,2,3,2,Rarely,Dropped connection,Afternoon,Senior,
+28,Trinity Center,Phone,4,3,4,Sometimes,Weak signal,Afternoon,Sophomore,
+29,Cuvilly,Laptop,3,4,3,Often,Weak signal,Morning,Junior,
+30,Cuvilly,Tablet,3,3,3,Sometimes,Unable to connect,Evening,Senior,Sometimes cannot join the network
+31,Main,Laptop,3,2,1,Always,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+32,Trinity Center,Laptop,4,2,2,Often,Weak signal,Morning,Sophomore,Poor coverage in study areas
+33,Paden,Phone,4,5,4,Never,None,Afternoon,Sophomore,
+34,Paden,Phone,3,4,4,Often,Dropped connection,Afternoon,Junior,Connection drops during class
+35,Main,Phone,5,5,5,Never,None,Morning,Sophomore,
+36,Trinity Center,Phone,4,4,4,Sometimes,Dropped connection,Afternoon,Sophomore,Connection drops during class
+37,Main,Phone,2,4,2,Rarely,Dropped connection,Morning,Sophomore,
+38,Kerby,Laptop,4,3,3,Rarely,Unable to connect,Morning,Senior,
+39,Paden,Phone,4,3,3,Sometimes,Dropped connection,Morning,Sophomore,Connection drops during class
+40,Main,Laptop,3,3,2,Sometimes,Unable to connect,Evening,First year,Login sometimes fails
+41,Cuvilly,Phone,1,3,3,Rarely,Dropped connection,Evening,Senior,Need to reconnect often
+42,Main,Laptop,4,3,2,Sometimes,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+43,Main,Tablet,3,3,2,Rarely,Unable to connect,Morning,Sophomore,Login sometimes fails
+44,Paden,Phone,3,4,4,Rarely,Slow connection,Evening,Graduate,Slow during busy hours
+45,Cuvilly,Laptop,2,3,4,Always,Unable to connect,Afternoon,Junior,Login sometimes fails
+46,Cuvilly,Phone,2,2,2,Often,Unable to connect,Morning,Senior,
+47,Main,Phone,5,5,5,Rarely,Weak signal,Morning,Sophomore,Signal is weak in some areas
+48,Cuvilly,Laptop,4,3,3,Often,Slow connection,Morning,Senior,Slow during busy hours
+49,Cuvilly,Laptop,2,2,3,Always,Unable to connect,Morning,Senior,
+50,Paden,Phone,2,1,2,Often,Slow connection,Evening,First year,Video calls lag
+51,Cuvilly,Phone,1,4,3,Never,None,Afternoon,Senior,No major issues
+52,Paden,Tablet,3,5,4,Never,None,Afternoon,Junior,
+53,Trinity Center,Laptop,4,4,4,Rarely,Dropped connection,Afternoon,Senior,
+54,Trinity Center,Laptop,3,4,4,Sometimes,Weak signal,Afternoon,Senior,Poor coverage in study areas
+55,Kerby,Phone,4,2,3,Sometimes,Weak signal,Afternoon,First year,Signal is weak in some areas
+56,Main,Laptop,3,3,3,Rarely,Dropped connection,Morning,Senior,
+57,Main,Laptop,4,2,3,Often,Slow connection,Afternoon,First year,Video calls lag
+58,Main,Tablet,3,4,3,Rarely,Weak signal,Afternoon,Senior,Poor coverage in study areas
+59,Paden,Laptop,2,2,2,Often,Dropped connection,Evening,Senior,
+60,Kerby,Phone,2,1,2,Always,Slow connection,Afternoon,Junior,Slow during busy hours
+61,Paden,Phone,3,4,3,Sometimes,Weak signal,Evening,Sophomore,Poor coverage in study areas
+62,Main,Phone,3,4,3,Rarely,Weak signal,Afternoon,First year,
+63,Main,Laptop,3,5,3,Rarely,Unable to connect,Afternoon,Senior,
+64,Paden,Laptop,4,4,4,Sometimes,Weak signal,Afternoon,Junior,Signal is weak in some areas
+65,Kerby,Phone,4,5,4,Never,None,Afternoon,Senior,No major issues
+66,Kerby,Phone,3,3,3,Often,Weak signal,Morning,Senior,Poor coverage in study areas
+67,Paden,Laptop,3,2,2,Rarely,Slow connection,Afternoon,Sophomore,Slow during busy hours
+68,Paden,Laptop,4,3,4,Sometimes,Slow connection,Evening,Graduate,Video calls lag
+69,Cuvilly,Laptop,3,2,3,Often,Dropped connection,Morning,Sophomore,Need to reconnect often
+70,Trinity Center,Laptop,2,4,3,Rarely,Unable to connect,Morning,Junior,Login sometimes fails
+71,Kerby,Laptop,3,2,3,Often,Slow connection,Afternoon,Junior,Pages load slowly
+72,Cuvilly,Laptop,4,3,4,Sometimes,Weak signal,Morning,Junior,
+73,Main,Phone,2,4,3,Rarely,Slow connection,Morning,Sophomore,Slow during busy hours
+74,Paden,Laptop,2,3,1,Sometimes,Unable to connect,Afternoon,First year,Login sometimes fails
+75,Trinity Center,Phone,4,4,4,Sometimes,Weak signal,Evening,Senior,
+76,Paden,Laptop,3,3,3,Rarely,Weak signal,Evening,Sophomore,Poor coverage in study areas
+77,Kerby,Laptop,2,3,3,Rarely,Dropped connection,Morning,Senior,Connection drops during class
+78,Kerby,Phone,3,4,4,Rarely,Weak signal,Morning,Junior,
+79,Trinity Center,Laptop,5,4,5,Never,None,Morning,Junior,Connection works well
+80,Main,Tablet,3,4,4,Never,None,Morning,Junior,
+81,Paden,Laptop,4,5,5,Never,None,Morning,Junior,No major issues
+82,Kerby,Laptop,2,1,2,Often,Unable to connect,Afternoon,Senior,Sometimes cannot join the network
+83,Main,Laptop,5,5,5,Never,None,Morning,Sophomore,Connection works well
+84,Trinity Center,Phone,4,5,5,Never,None,Morning,Junior,No major issues
+85,Cuvilly,Laptop,2,3,2,Rarely,Unable to connect,Evening,Senior,Sometimes cannot join the network
+86,Kerby,Laptop,4,5,5,Never,None,Afternoon,Sophomore,No major issues
+87,Cuvilly,Phone,3,3,2,Often,Unable to connect,Morning,Senior,Login sometimes fails
+88,Cuvilly,Tablet,3,3,3,Rarely,Slow connection,Afternoon,Senior,Pages load slowly
+89,Main,Laptop,3,2,4,Often,Weak signal,Evening,First year,Signal is weak in some areas
+90,Paden,Phone,4,3,3,Sometimes,Weak signal,Afternoon,First year,
+91,Trinity Center,Phone,3,4,4,Never,None,Morning,Sophomore,
+92,Kerby,Phone,3,3,4,Rarely,Dropped connection,Morning,Sophomore,Need to reconnect often
+93,Main,Phone,4,4,4,Rarely,Weak signal,Morning,Graduate,Poor coverage in study areas
+94,Trinity Center,Laptop,3,2,3,Often,Weak signal,Afternoon,Junior,Poor coverage in study areas
+95,Trinity Center,Laptop,3,5,4,Never,None,Evening,Graduate,
+96,Kerby,Laptop,3,4,4,Never,None,Afternoon,Junior,No major issues
+97,Trinity Center,Laptop,3,4,2,Rarely,Dropped connection,Evening,Junior,
+98,Cuvilly,Phone,3,3,3,Sometimes,Dropped connection,Morning,Junior,Connection drops during class
+99,Trinity Center,Laptop,4,5,4,Never,None,Afternoon,Senior,No major issues
+100,Paden,Laptop,4,2,2,Often,Dropped connection,Evening,Senior,
+101,Main,Laptop,2,2,1,Often,Dropped connection,Afternoon,Senior,Connection drops during class
+102,Trinity Center,Phone,4,3,3,Often,Dropped connection,Evening,Junior,Connection drops during class
+103,Main,Tablet,3,3,3,Sometimes,Dropped connection,Afternoon,First year,Connection drops during class
+104,Main,Laptop,5,4,4,Rarely,Dropped connection,Afternoon,Sophomore,Connection drops during class
+105,Main,Laptop,2,2,3,Often,Weak signal,Morning,Junior,Poor coverage in study areas
+106,Kerby,Laptop,4,3,3,Often,Slow connection,Morning,First year,Video calls lag
+107,Trinity Center,Phone,5,5,5,Never,None,Morning,First year,Connection works well
+108,Trinity Center,Laptop,3,3,2,Sometimes,Slow connection,Evening,Senior,Video calls lag
+109,Paden,Tablet,3,2,2,Often,Dropped connection,Morning,Senior,Connection drops during class
+110,Paden,Laptop,2,3,2,Sometimes,Dropped connection,Evening,First year,
+111,Trinity Center,Phone,3,4,4,Rarely,Weak signal,Morning,Senior,
+112,Trinity Center,Laptop,3,3,3,Often,Weak signal,Evening,Senior,Signal is weak in some areas
+113,Kerby,Laptop,3,2,4,Always,Slow connection,Evening,First year,Slow during busy hours
+114,Cuvilly,Laptop,2,2,2,Often,Unable to connect,Afternoon,First year,Login sometimes fails
+115,Cuvilly,Phone,1,2,1,Often,Dropped connection,Afternoon,First year,
+116,Main,Phone,2,2,3,Often,Slow connection,Afternoon,Senior,Pages load slowly
+117,Cuvilly,Laptop,2,1,1,Always,Unable to connect,Afternoon,Graduate,Sometimes cannot join the network
+118,Paden,Laptop,3,4,4,Often,Slow connection,Afternoon,Junior,Slow during busy hours
+119,Cuvilly,Phone,2,3,3,Rarely,Slow connection,Evening,Junior,Slow during busy hours
+120,Main,Laptop,3,4,3,Sometimes,Weak signal,Afternoon,First year,Poor coverage in study areas
+121,Main,Phone,3,3,3,Sometimes,Slow connection,Afternoon,Sophomore,Slow during busy hours
+122,Main,Laptop,5,5,4,Never,None,Morning,First year,
+123,Main,Tablet,3,4,3,Rarely,Slow connection,Morning,First year,Slow during busy hours
+124,Paden,Laptop,5,5,4,Never,None,Morning,Senior,
+125,Cuvilly,Phone,2,2,3,Sometimes,Slow connection,Evening,Senior,Slow during busy hours
+126,Paden,Laptop,2,1,1,Always,Dropped connection,Morning,First year,Need to reconnect often
+127,Trinity Center,Laptop,4,4,3,Sometimes,Weak signal,Evening,Sophomore,Signal is weak in some areas
+128,Paden,Laptop,1,2,1,Often,Unable to connect,Evening,Sophomore,
+129,Kerby,Laptop,4,3,3,Sometimes,Dropped connection,Afternoon,First year,
+130,Cuvilly,Phone,5,4,3,Never,None,Afternoon,First year,
+131,Trinity Center,Phone,5,5,5,Never,None,Evening,First year,
+132,Main,Phone,4,4,5,Rarely,Slow connection,Morning,Junior,Pages load slowly
+133,Paden,Phone,5,4,5,Never,None,Afternoon,Senior,
+134,Cuvilly,Laptop,2,2,1,Always,Unable to connect,Evening,Junior,Login sometimes fails
+135,Cuvilly,Phone,3,4,4,Never,None,Evening,Sophomore,
+136,Paden,Phone,2,2,2,Often,Dropped connection,Afternoon,Graduate,Connection drops during class
+137,Paden,Phone,5,4,4,Rarely,Unable to connect,Evening,Graduate,Sometimes cannot join the network
+138,Paden,Laptop,3,3,2,Always,Dropped connection,Evening,Junior,Need to reconnect often
+139,Trinity Center,Phone,1,2,1,Often,Dropped connection,Morning,Junior,Need to reconnect often
+140,Cuvilly,Laptop,3,3,2,Rarely,Dropped connection,Morning,Junior,Need to reconnect often
+141,Paden,Laptop,3,3,4,Often,Dropped connection,Morning,Sophomore,Connection drops during class
+142,Trinity Center,Laptop,4,4,5,Rarely,Dropped connection,Evening,First year,Need to reconnect often
+143,Cuvilly,Laptop,3,4,4,Sometimes,Unable to connect,Afternoon,First year,Login sometimes fails
+144,Trinity Center,Phone,4,5,4,Never,None,Morning,Sophomore,No major issues
+145,Trinity Center,Laptop,4,4,4,Sometimes,Weak signal,Afternoon,Junior,
+146,Main,Laptop,4,5,5,Never,None,Morning,First year,Connection works well
+147,Paden,Laptop,3,2,3,Sometimes,Slow connection,Evening,Senior,Pages load slowly
+148,Paden,Phone,1,1,2,Always,Dropped connection,Afternoon,First year,
+149,Paden,Phone,1,1,1,Always,Unable to connect,Afternoon,Junior,Login sometimes fails
+150,Trinity Center,Laptop,5,5,5,Rarely,Weak signal,Afternoon,First year,Poor coverage in study areas
+151,Main,Laptop,2,2,2,Often,Dropped connection,Afternoon,Sophomore,Connection drops during class
+152,Cuvilly,Laptop,1,1,2,Always,Dropped connection,Evening,Junior,Need to reconnect often
+153,Kerby,Tablet,4,4,3,Rarely,Unable to connect,Morning,First year,Sometimes cannot join the network
+154,Trinity Center,Laptop,5,5,5,Rarely,Dropped connection,Afternoon,First year,Connection drops during class
+155,Cuvilly,Laptop,3,3,3,Often,Unable to connect,Evening,Junior,Sometimes cannot join the network
+156,Paden,Phone,2,2,4,Rarely,Unable to connect,Afternoon,Senior,Sometimes cannot join the network
+157,Main,Laptop,4,2,3,Always,Slow connection,Afternoon,Graduate,Slow during busy hours
+158,Main,Phone,4,3,3,Often,Weak signal,Morning,Graduate,Signal is weak in some areas
+159,Kerby,Laptop,3,4,4,Rarely,Dropped connection,Morning,Junior,Connection drops during class
+160,Paden,Laptop,3,3,3,Sometimes,Unable to connect,Afternoon,Senior,Login sometimes fails
+161,Kerby,Tablet,3,4,4,Never,None,Morning,First year,Connection works well
+162,Paden,Phone,3,3,1,Sometimes,Slow connection,Evening,First year,Pages load slowly
+163,Trinity Center,Laptop,4,4,5,Never,None,Morning,Junior,
+164,Paden,Phone,4,3,4,Rarely,Unable to connect,Evening,Graduate,Login sometimes fails
+165,Paden,Phone,4,4,3,Rarely,Slow connection,Morning,First year,Slow during busy hours
+166,Main,Laptop,3,3,3,Rarely,Weak signal,Afternoon,Junior,Signal is weak in some areas
+167,Paden,Phone,4,4,4,Rarely,Dropped connection,Morning,Junior,
+168,Cuvilly,Laptop,4,4,4,Rarely,Slow connection,Morning,Senior,Pages load slowly
+169,Trinity Center,Phone,5,4,3,Sometimes,Unable to connect,Evening,First year,Login sometimes fails
+170,Cuvilly,Phone,3,4,4,Rarely,Slow connection,Afternoon,Senior,Pages load slowly
+171,Paden,Tablet,2,3,3,Sometimes,Dropped connection,Afternoon,Junior,Connection drops during class
+172,Trinity Center,Tablet,4,5,5,Never,None,Afternoon,Junior,Connection works well
+173,Trinity Center,Laptop,5,5,5,Rarely,Unable to connect,Morning,Sophomore,Login sometimes fails
+174,Cuvilly,Phone,3,3,3,Rarely,Unable to connect,Evening,Junior,Login sometimes fails
+175,Main,Phone,4,3,3,Sometimes,Weak signal,Morning,Junior,Signal is weak in some areas
+176,Cuvilly,Laptop,1,2,2,Often,Dropped connection,Afternoon,Senior,Need to reconnect often
+177,Paden,Laptop,3,3,2,Always,Unable to connect,Morning,Junior,Sometimes cannot join the network
+178,Main,Laptop,5,4,5,Sometimes,Unable to connect,Afternoon,Senior,
+179,Paden,Phone,1,1,1,Always,Weak signal,Afternoon,Senior,Signal is weak in some areas
+180,Cuvilly,Laptop,4,3,4,Rarely,Unable to connect,Afternoon,Senior,Login sometimes fails
+181,Main,Laptop,4,5,5,Never,None,Evening,Sophomore,No major issues
+182,Cuvilly,Laptop,4,4,4,Rarely,Dropped connection,Afternoon,Sophomore,
+183,Trinity Center,Phone,3,3,3,Often,Slow connection,Evening,Junior,Video calls lag
+184,Paden,Phone,1,3,3,Sometimes,Weak signal,Afternoon,Senior,
+185,Cuvilly,Laptop,3,1,3,Always,Weak signal,Evening,Junior,Signal is weak in some areas
+186,Main,Tablet,5,5,5,Never,None,Morning,Sophomore,
+187,Trinity Center,Laptop,5,3,3,Sometimes,Dropped connection,Morning,First year,Connection drops during class
+188,Cuvilly,Phone,3,1,2,Often,Weak signal,Evening,First year,
+189,Trinity Center,Laptop,3,4,3,Never,None,Afternoon,Sophomore,No major issues
+190,Paden,Laptop,3,2,2,Always,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+191,Trinity Center,Laptop,5,4,4,Often,Weak signal,Afternoon,First year,Signal is weak in some areas
+192,Trinity Center,Tablet,3,3,3,Often,Slow connection,Evening,Senior,Pages load slowly
+193,Kerby,Laptop,4,4,4,Sometimes,Weak signal,Evening,First year,
+194,Trinity Center,Laptop,4,5,5,Never,None,Afternoon,Sophomore,No major issues
+195,Cuvilly,Phone,2,2,3,Always,Weak signal,Afternoon,Graduate,
+196,Trinity Center,Laptop,3,4,4,Rarely,Dropped connection,Afternoon,Junior,Need to reconnect often
+197,Cuvilly,Phone,3,4,2,Never,None,Morning,First year,No major issues
+198,Cuvilly,Laptop,2,3,3,Sometimes,Slow connection,Evening,First year,Pages load slowly
+199,Cuvilly,Laptop,1,2,1,Often,Weak signal,Evening,Sophomore,Signal is weak in some areas
+200,Cuvilly,Phone,4,5,5,Never,None,Evening,Junior,
+201,Trinity Center,Phone,4,3,4,Sometimes,Weak signal,Morning,First year,
+202,Kerby,Phone,3,3,2,Sometimes,Dropped connection,Afternoon,Sophomore,
+203,Paden,Laptop,2,3,1,Sometimes,Dropped connection,Morning,Senior,
+204,Trinity Center,Laptop,4,5,5,Never,None,Morning,First year,No major issues
+205,Main,Tablet,5,5,3,Never,None,Afternoon,Junior,
+206,Trinity Center,Laptop,4,4,5,Rarely,Slow connection,Afternoon,First year,Slow during busy hours
+207,Trinity Center,Phone,5,5,5,Never,None,Morning,Sophomore,Connection works well
+208,Kerby,Laptop,2,3,3,Rarely,Slow connection,Afternoon,Senior,Video calls lag
+209,Main,Laptop,5,5,5,Sometimes,Slow connection,Evening,Sophomore,Slow during busy hours
+210,Cuvilly,Laptop,2,3,3,Often,Slow connection,Morning,Graduate,Pages load slowly
+211,Paden,Laptop,2,1,1,Always,Slow connection,Afternoon,Junior,Pages load slowly
+212,Kerby,Laptop,3,5,4,Never,None,Evening,Senior,
+213,Kerby,Phone,4,4,4,Rarely,Unable to connect,Morning,Sophomore,
+214,Paden,Laptop,1,2,1,Always,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+215,Cuvilly,Laptop,2,3,2,Rarely,Dropped connection,Afternoon,Junior,Need to reconnect often
+216,Paden,Phone,2,1,1,Always,Weak signal,Afternoon,Senior,
+217,Paden,Laptop,4,4,4,Never,None,Evening,Sophomore,
+218,Trinity Center,Laptop,4,4,3,Sometimes,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+219,Main,Laptop,3,4,3,Sometimes,Slow connection,Afternoon,Junior,Video calls lag
+220,Trinity Center,Phone,4,5,5,Never,None,Morning,Graduate,
+221,Main,Laptop,4,2,3,Sometimes,Slow connection,Morning,Graduate,Pages load slowly
+222,Kerby,Laptop,3,3,3,Often,Dropped connection,Afternoon,Senior,Need to reconnect often
+223,Main,Phone,3,3,2,Sometimes,Weak signal,Evening,Graduate,Signal is weak in some areas
+224,Kerby,Phone,5,5,4,Rarely,Unable to connect,Morning,Sophomore,Login sometimes fails
+225,Cuvilly,Laptop,3,3,4,Sometimes,Dropped connection,Morning,Sophomore,Connection drops during class
+226,Kerby,Phone,4,2,3,Often,Unable to connect,Morning,Graduate,
+227,Main,Laptop,4,5,5,Never,None,Afternoon,Graduate,No major issues
+228,Cuvilly,Phone,2,3,3,Sometimes,Slow connection,Afternoon,First year,Pages load slowly
+229,Main,Laptop,3,4,4,Never,None,Morning,Junior,No major issues
+230,Cuvilly,Laptop,4,4,3,Never,None,Evening,Sophomore,No major issues
+231,Cuvilly,Laptop,3,4,4,Rarely,Slow connection,Morning,Sophomore,Slow during busy hours
+232,Cuvilly,Laptop,3,1,2,Always,Unable to connect,Morning,Junior,
+233,Cuvilly,Laptop,3,3,3,Sometimes,Slow connection,Afternoon,First year,Video calls lag
+234,Main,Laptop,5,5,5,Never,None,Morning,Junior,No major issues
+235,Kerby,Laptop,3,3,3,Sometimes,Dropped connection,Evening,First year,Need to reconnect often
+236,Paden,Laptop,2,2,2,Often,Weak signal,Afternoon,Junior,Signal is weak in some areas
+237,Kerby,Tablet,5,3,3,Often,Unable to connect,Evening,Graduate,Login sometimes fails
+238,Trinity Center,Laptop,4,3,2,Sometimes,Slow connection,Evening,First year,Pages load slowly
+239,Kerby,Laptop,3,4,4,Sometimes,Slow connection,Evening,Senior,Video calls lag
+240,Paden,Phone,3,4,4,Never,None,Afternoon,Sophomore,No major issues
+241,Paden,Phone,4,4,4,Rarely,Weak signal,Morning,Sophomore,Poor coverage in study areas
+242,Paden,Laptop,1,3,2,Rarely,Weak signal,Afternoon,Junior,Poor coverage in study areas
+243,Cuvilly,Tablet,5,4,4,Rarely,Weak signal,Evening,Senior,Poor coverage in study areas
+244,Trinity Center,Laptop,3,2,4,Often,Slow connection,Evening,Senior,Video calls lag
+245,Paden,Laptop,3,4,3,Sometimes,Unable to connect,Afternoon,Sophomore,Login sometimes fails
+246,Trinity Center,Laptop,2,3,4,Sometimes,Slow connection,Afternoon,Junior,Video calls lag
+247,Trinity Center,Laptop,2,3,3,Sometimes,Slow connection,Morning,Graduate,Pages load slowly
+248,Trinity Center,Phone,3,3,4,Rarely,Slow connection,Afternoon,Sophomore,Pages load slowly
+249,Main,Laptop,3,4,3,Rarely,Slow connection,Morning,Sophomore,Slow during busy hours
+250,Kerby,Phone,2,3,3,Often,Weak signal,Evening,Junior,Signal is weak in some areas
+251,Main,Tablet,2,1,2,Always,Dropped connection,Afternoon,First year,Connection drops during class
+252,Paden,Laptop,3,4,3,Rarely,Slow connection,Morning,First year,Slow during busy hours
+253,Cuvilly,Laptop,2,3,3,Often,Weak signal,Morning,First year,Poor coverage in study areas
+254,Main,Phone,4,4,5,Sometimes,Dropped connection,Afternoon,Senior,Connection drops during class
+255,Main,Phone,4,4,3,Sometimes,Weak signal,Afternoon,Junior,Signal is weak in some areas
+256,Cuvilly,Phone,3,3,2,Sometimes,Slow connection,Morning,Junior,Slow during busy hours
+257,Kerby,Laptop,3,2,3,Always,Dropped connection,Afternoon,Senior,Need to reconnect often
+258,Main,Laptop,5,4,5,Rarely,Dropped connection,Evening,Sophomore,
+259,Cuvilly,Tablet,3,3,4,Sometimes,Dropped connection,Evening,Senior,Connection drops during class
+260,Paden,Phone,3,3,5,Sometimes,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+261,Cuvilly,Laptop,1,2,1,Often,Slow connection,Afternoon,Senior,Video calls lag
+262,Main,Laptop,5,3,5,Sometimes,Unable to connect,Morning,Senior,Login sometimes fails
+263,Kerby,Phone,5,5,5,Rarely,Unable to connect,Afternoon,Junior,Login sometimes fails
+264,Paden,Laptop,3,3,4,Sometimes,Slow connection,Evening,Graduate,Slow during busy hours
+265,Main,Laptop,2,2,1,Sometimes,Unable to connect,Afternoon,Senior,
+266,Main,Laptop,4,3,4,Sometimes,Unable to connect,Morning,First year,Login sometimes fails
+267,Paden,Phone,3,2,3,Always,Dropped connection,Morning,Sophomore,
+268,Trinity Center,Laptop,4,4,4,Rarely,Dropped connection,Morning,First year,Connection drops during class
+269,Kerby,Phone,3,4,4,Never,None,Evening,First year,
+270,Paden,Phone,3,3,3,Sometimes,Slow connection,Evening,Junior,Pages load slowly
+271,Paden,Phone,3,4,3,Never,None,Evening,Junior,
+272,Cuvilly,Laptop,2,1,2,Always,Slow connection,Evening,Sophomore,Slow during busy hours
+273,Kerby,Phone,2,3,3,Sometimes,Dropped connection,Afternoon,Senior,Connection drops during class
+274,Paden,Laptop,4,3,4,Rarely,Weak signal,Afternoon,Senior,Poor coverage in study areas
+275,Kerby,Phone,2,3,3,Sometimes,Dropped connection,Afternoon,Senior,
+276,Main,Laptop,4,3,5,Sometimes,Unable to connect,Evening,Senior,Login sometimes fails
+277,Trinity Center,Laptop,4,3,4,Sometimes,Slow connection,Afternoon,Graduate,Slow during busy hours
+278,Kerby,Phone,3,4,3,Rarely,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+279,Main,Phone,4,4,3,Never,None,Morning,Sophomore,No major issues
+280,Trinity Center,Laptop,4,5,5,Never,None,Afternoon,Senior,No major issues
+281,Main,Phone,4,5,3,Never,None,Afternoon,Sophomore,
+282,Paden,Laptop,4,4,4,Rarely,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+283,Main,Laptop,5,3,3,Sometimes,Unable to connect,Evening,Senior,Login sometimes fails
+284,Main,Phone,5,4,4,Never,None,Morning,Junior,No major issues
+285,Trinity Center,Tablet,4,4,4,Never,None,Afternoon,Junior,No major issues
+286,Cuvilly,Laptop,1,1,1,Often,Dropped connection,Morning,First year,Connection drops during class
+287,Cuvilly,Laptop,3,3,2,Sometimes,Slow connection,Afternoon,Senior,Video calls lag
+288,Main,Laptop,3,3,3,Often,Dropped connection,Morning,Senior,Connection drops during class
+289,Paden,Laptop,4,4,4,Rarely,Weak signal,Evening,First year,
+290,Main,Phone,4,3,3,Often,Slow connection,Afternoon,Senior,Video calls lag
+291,Kerby,Phone,4,3,3,Sometimes,Dropped connection,Afternoon,Junior,Connection drops during class
+292,Paden,Laptop,3,2,2,Rarely,Slow connection,Afternoon,Sophomore,Slow during busy hours
+293,Main,Phone,4,4,5,Rarely,Slow connection,Evening,Graduate,Pages load slowly
+294,Kerby,Laptop,4,5,4,Never,None,Afternoon,First year,No major issues
+295,Main,Phone,3,2,2,Often,Unable to connect,Evening,Sophomore,
+296,Kerby,Laptop,3,4,3,Rarely,Dropped connection,Afternoon,Sophomore,
+297,Cuvilly,Laptop,5,5,5,Never,None,Afternoon,Senior,No major issues
+298,Kerby,Laptop,3,2,2,Sometimes,Dropped connection,Afternoon,Junior,Connection drops during class
+299,Trinity Center,Laptop,3,4,3,Rarely,Dropped connection,Afternoon,Graduate,Connection drops during class
+300,Main,Tablet,4,3,4,Sometimes,Dropped connection,Evening,First year,Need to reconnect often
+301,Trinity Center,Laptop,4,3,4,Often,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+302,Main,Laptop,3,3,2,Always,Dropped connection,Afternoon,Sophomore,
+303,Trinity Center,Laptop,5,4,5,Never,None,Morning,Senior,Connection works well
+304,Main,Phone,4,4,3,Never,None,Afternoon,Sophomore,Connection works well
+305,Main,Phone,4,5,4,Rarely,Unable to connect,Evening,First year,Sometimes cannot join the network
+306,Paden,Laptop,3,3,3,Always,Slow connection,Afternoon,First year,Video calls lag
+307,Trinity Center,Laptop,5,5,5,Rarely,Dropped connection,Afternoon,First year,Connection drops during class
+308,Kerby,Laptop,2,1,2,Always,Dropped connection,Morning,Sophomore,Connection drops during class
+309,Main,Laptop,4,3,4,Sometimes,Dropped connection,Morning,First year,Need to reconnect often
+310,Kerby,Phone,3,3,3,Sometimes,Slow connection,Afternoon,Senior,Slow during busy hours
+311,Cuvilly,Laptop,1,1,1,Always,Unable to connect,Afternoon,Junior,
+312,Paden,Laptop,3,4,4,Never,None,Evening,Junior,Connection works well
+313,Main,Laptop,3,4,4,Never,None,Afternoon,Sophomore,No major issues
+314,Cuvilly,Laptop,2,2,2,Always,Dropped connection,Evening,Sophomore,Need to reconnect often
+315,Trinity Center,Laptop,3,4,3,Never,None,Afternoon,Senior,Connection works well
+316,Paden,Laptop,3,5,5,Never,None,Morning,First year,
+317,Cuvilly,Laptop,2,2,1,Always,Weak signal,Evening,Junior,Poor coverage in study areas
+318,Trinity Center,Phone,4,4,5,Rarely,Unable to connect,Evening,First year,Login sometimes fails
+319,Main,Phone,5,5,4,Never,None,Afternoon,Senior,Connection works well
+320,Cuvilly,Phone,3,4,4,Rarely,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+321,Trinity Center,Laptop,4,3,4,Sometimes,Weak signal,Morning,Senior,Signal is weak in some areas
+322,Cuvilly,Laptop,2,2,2,Always,Dropped connection,Afternoon,Graduate,Connection drops during class
+323,Cuvilly,Laptop,4,2,4,Sometimes,Dropped connection,Morning,Graduate,Connection drops during class
+324,Paden,Phone,3,1,1,Always,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+325,Paden,Laptop,4,5,5,Never,None,Afternoon,Senior,No major issues
+326,Main,Tablet,3,3,2,Sometimes,Dropped connection,Afternoon,Senior,Connection drops during class
+327,Main,Phone,3,4,3,Rarely,Weak signal,Evening,Sophomore,Poor coverage in study areas
+328,Main,Laptop,5,4,4,Rarely,Dropped connection,Morning,Junior,Need to reconnect often
+329,Cuvilly,Phone,2,2,2,Sometimes,Unable to connect,Afternoon,Graduate,Sometimes cannot join the network
+330,Main,Tablet,4,3,4,Rarely,Slow connection,Afternoon,Sophomore,Slow during busy hours
+331,Trinity Center,Laptop,4,3,2,Rarely,Weak signal,Afternoon,Junior,Signal is weak in some areas
+332,Cuvilly,Laptop,2,1,2,Always,Weak signal,Evening,Junior,
+333,Cuvilly,Laptop,4,5,4,Never,None,Afternoon,Junior,No major issues
+334,Cuvilly,Phone,2,2,2,Sometimes,Slow connection,Afternoon,Sophomore,Slow during busy hours
+335,Cuvilly,Laptop,2,3,2,Sometimes,Unable to connect,Morning,Senior,Sometimes cannot join the network
+336,Main,Phone,3,4,4,Sometimes,Weak signal,Morning,First year,Signal is weak in some areas
+337,Main,Phone,4,2,4,Sometimes,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+338,Paden,Laptop,3,3,2,Often,Dropped connection,Evening,First year,Need to reconnect often
+339,Cuvilly,Laptop,5,5,5,Rarely,Weak signal,Morning,Senior,Poor coverage in study areas
+340,Cuvilly,Phone,3,3,2,Rarely,Slow connection,Morning,Junior,Video calls lag
+341,Cuvilly,Laptop,4,3,3,Sometimes,Weak signal,Morning,Sophomore,Signal is weak in some areas
+342,Paden,Laptop,3,2,3,Often,Weak signal,Morning,First year,Signal is weak in some areas
+343,Cuvilly,Laptop,4,4,3,Never,None,Afternoon,First year,
+344,Main,Phone,3,2,2,Always,Slow connection,Morning,Senior,Pages load slowly
+345,Cuvilly,Phone,3,3,4,Sometimes,Slow connection,Afternoon,Sophomore,Slow during busy hours
+346,Trinity Center,Phone,3,3,3,Sometimes,Slow connection,Afternoon,First year,Pages load slowly
+347,Paden,Laptop,4,4,5,Rarely,Weak signal,Morning,Senior,Signal is weak in some areas
+348,Kerby,Phone,2,4,2,Rarely,Dropped connection,Afternoon,Junior,Connection drops during class
+349,Paden,Laptop,2,1,3,Always,Dropped connection,Morning,First year,Need to reconnect often
+350,Main,Laptop,3,2,2,Always,Slow connection,Morning,Junior,Pages load slowly
+351,Trinity Center,Phone,4,3,3,Sometimes,Weak signal,Evening,Graduate,Poor coverage in study areas
+352,Cuvilly,Phone,3,3,2,Rarely,Weak signal,Evening,Senior,
+353,Trinity Center,Phone,4,3,2,Sometimes,Unable to connect,Evening,First year,Sometimes cannot join the network
+354,Main,Laptop,4,4,4,Never,None,Afternoon,First year,
+355,Trinity Center,Tablet,5,5,5,Rarely,Slow connection,Morning,Junior,Pages load slowly
+356,Main,Laptop,4,3,3,Often,Weak signal,Morning,First year,Poor coverage in study areas
+357,Cuvilly,Laptop,2,2,2,Sometimes,Weak signal,Evening,Graduate,
+358,Cuvilly,Tablet,3,3,3,Sometimes,Slow connection,Afternoon,First year,Video calls lag
+359,Kerby,Phone,4,3,5,Sometimes,Dropped connection,Morning,First year,Connection drops during class
+360,Trinity Center,Laptop,3,3,3,Sometimes,Weak signal,Afternoon,Senior,
+361,Paden,Phone,2,3,2,Sometimes,Weak signal,Afternoon,Sophomore,
+362,Cuvilly,Laptop,4,4,4,Never,None,Afternoon,Senior,
+363,Paden,Tablet,4,5,3,Never,None,Morning,Senior,Connection works well
+364,Paden,Laptop,5,4,4,Rarely,Dropped connection,Morning,Sophomore,Need to reconnect often
+365,Main,Phone,3,3,4,Often,Unable to connect,Afternoon,Junior,Sometimes cannot join the network
+366,Main,Phone,3,4,3,Sometimes,Unable to connect,Morning,First year,Sometimes cannot join the network
+367,Trinity Center,Laptop,3,3,2,Often,Weak signal,Afternoon,Senior,
+368,Paden,Laptop,4,2,4,Rarely,Weak signal,Afternoon,First year,Poor coverage in study areas
+369,Cuvilly,Phone,1,1,1,Always,Unable to connect,Morning,Graduate,
+370,Cuvilly,Laptop,3,3,3,Sometimes,Unable to connect,Morning,Junior,
+371,Cuvilly,Laptop,2,3,3,Always,Slow connection,Afternoon,First year,Video calls lag
+372,Paden,Laptop,4,3,3,Sometimes,Slow connection,Evening,Junior,Pages load slowly
+373,Paden,Laptop,2,3,2,Sometimes,Weak signal,Morning,Sophomore,
+374,Trinity Center,Laptop,4,3,4,Sometimes,Weak signal,Afternoon,Graduate,Poor coverage in study areas
+375,Cuvilly,Phone,3,2,2,Often,Dropped connection,Morning,Junior,
+376,Cuvilly,Laptop,1,2,2,Always,Slow connection,Morning,Sophomore,Slow during busy hours
+377,Cuvilly,Laptop,3,2,2,Always,Unable to connect,Morning,Junior,
+378,Main,Laptop,5,3,4,Rarely,Slow connection,Afternoon,Sophomore,Slow during busy hours
+379,Main,Phone,3,4,5,Sometimes,Dropped connection,Evening,Junior,Need to reconnect often
+380,Cuvilly,Laptop,3,3,3,Often,Unable to connect,Evening,Senior,Sometimes cannot join the network
+381,Trinity Center,Phone,4,2,2,Always,Unable to connect,Afternoon,Graduate,Sometimes cannot join the network
+382,Kerby,Phone,1,2,2,Sometimes,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+383,Kerby,Phone,5,5,5,Rarely,Unable to connect,Morning,First year,Sometimes cannot join the network
+384,Cuvilly,Laptop,1,1,1,Always,Dropped connection,Morning,Graduate,
+385,Main,Phone,5,4,5,Rarely,Unable to connect,Afternoon,Senior,Sometimes cannot join the network
+386,Paden,Tablet,2,4,3,Rarely,Dropped connection,Afternoon,First year,Need to reconnect often
+387,Main,Laptop,4,4,3,Sometimes,Slow connection,Afternoon,Junior,Pages load slowly
+388,Trinity Center,Laptop,3,3,3,Sometimes,Slow connection,Afternoon,Senior,Slow during busy hours
+389,Main,Phone,5,5,5,Never,None,Evening,Junior,Connection works well
+390,Main,Laptop,4,2,4,Sometimes,Unable to connect,Afternoon,Senior,
+391,Kerby,Phone,4,3,3,Always,Slow connection,Morning,First year,Pages load slowly
+392,Trinity Center,Laptop,4,4,5,Sometimes,Weak signal,Evening,Junior,Signal is weak in some areas
+393,Kerby,Laptop,2,3,3,Sometimes,Weak signal,Afternoon,Senior,Poor coverage in study areas
+394,Cuvilly,Phone,4,3,3,Often,Weak signal,Morning,Sophomore,Signal is weak in some areas
+395,Main,Laptop,4,5,5,Never,None,Morning,Junior,Connection works well
+396,Kerby,Laptop,5,2,4,Always,Dropped connection,Evening,Senior,Connection drops during class
+397,Kerby,Laptop,4,4,4,Rarely,Dropped connection,Morning,Junior,Connection drops during class
+398,Kerby,Laptop,4,3,4,Sometimes,Slow connection,Afternoon,First year,Video calls lag
+399,Main,Tablet,3,3,3,Often,Weak signal,Morning,Junior,
+400,Cuvilly,Laptop,2,2,2,Sometimes,Unable to connect,Evening,Junior,Sometimes cannot join the network
+401,Cuvilly,Laptop,1,1,1,Always,Dropped connection,Evening,Senior,
+402,Cuvilly,Laptop,3,2,2,Sometimes,Weak signal,Afternoon,Senior,Poor coverage in study areas
+403,Main,Laptop,4,5,4,Never,None,Morning,Junior,
+404,Trinity Center,Phone,3,4,3,Never,None,Evening,Junior,Connection works well
+405,Paden,Phone,2,2,3,Often,Unable to connect,Afternoon,First year,Login sometimes fails
+406,Main,Phone,4,5,5,Never,None,Afternoon,Senior,Connection works well
+407,Cuvilly,Laptop,2,1,2,Always,Unable to connect,Evening,Graduate,Login sometimes fails
+408,Trinity Center,Tablet,4,3,4,Often,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+409,Paden,Laptop,3,2,1,Always,Dropped connection,Afternoon,Junior,
+410,Main,Laptop,4,5,4,Never,None,Afternoon,Junior,Connection works well
+411,Trinity Center,Laptop,3,4,4,Rarely,Slow connection,Evening,First year,Video calls lag
+412,Main,Laptop,3,3,3,Rarely,Unable to connect,Morning,First year,
+413,Trinity Center,Tablet,3,4,4,Never,None,Afternoon,Sophomore,
+414,Cuvilly,Phone,2,4,3,Often,Slow connection,Afternoon,First year,Slow during busy hours
+415,Kerby,Phone,2,4,3,Rarely,Unable to connect,Evening,First year,
+416,Kerby,Laptop,1,2,1,Rarely,Slow connection,Afternoon,Senior,Video calls lag
+417,Kerby,Laptop,2,4,3,Never,None,Afternoon,First year,
+418,Paden,Laptop,4,3,4,Rarely,Weak signal,Morning,Junior,Poor coverage in study areas
+419,Paden,Laptop,4,3,3,Never,None,Morning,Sophomore,
+420,Cuvilly,Laptop,1,2,2,Always,Slow connection,Afternoon,Senior,Slow during busy hours
+421,Main,Phone,5,5,4,Never,None,Afternoon,First year,No major issues
+422,Trinity Center,Laptop,5,3,4,Sometimes,Dropped connection,Afternoon,Junior,
+423,Trinity Center,Phone,3,3,3,Sometimes,Unable to connect,Afternoon,Junior,
+424,Cuvilly,Phone,4,3,3,Rarely,Dropped connection,Morning,Sophomore,Need to reconnect often
+425,Main,Laptop,4,4,4,Never,None,Morning,Junior,No major issues
+426,Cuvilly,Laptop,2,3,3,Often,Dropped connection,Morning,First year,
+427,Trinity Center,Laptop,3,3,4,Often,Weak signal,Afternoon,Senior,Signal is weak in some areas
+428,Trinity Center,Phone,4,4,4,Often,Unable to connect,Afternoon,Sophomore,
+429,Paden,Laptop,3,2,2,Always,Weak signal,Evening,Senior,
+430,Main,Phone,3,2,2,Often,Dropped connection,Afternoon,Senior,Connection drops during class
+431,Paden,Laptop,3,4,3,Never,None,Afternoon,Sophomore,Connection works well
+432,Main,Laptop,4,4,5,Sometimes,Slow connection,Evening,Junior,Video calls lag
+433,Main,Laptop,5,5,5,Rarely,Dropped connection,Morning,First year,
+434,Cuvilly,Laptop,1,4,1,Sometimes,Weak signal,Afternoon,Junior,
+435,Main,Laptop,4,4,3,Rarely,Weak signal,Afternoon,Junior,Signal is weak in some areas
+436,Cuvilly,Laptop,3,1,2,Always,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+437,Main,Laptop,4,3,4,Often,Unable to connect,Afternoon,First year,
+438,Main,Tablet,3,5,4,Never,None,Afternoon,Senior,Connection works well
+439,Paden,Laptop,5,4,5,Rarely,Unable to connect,Evening,Junior,Sometimes cannot join the network
+440,Paden,Laptop,3,3,4,Sometimes,Dropped connection,Afternoon,Senior,
+441,Paden,Laptop,2,2,2,Often,Dropped connection,Evening,First year,
+442,Paden,Phone,3,2,3,Often,Weak signal,Morning,First year,Signal is weak in some areas
+443,Cuvilly,Laptop,3,3,3,Often,Dropped connection,Afternoon,Senior,Connection drops during class
+444,Kerby,Phone,2,2,1,Sometimes,Slow connection,Evening,Senior,Slow during busy hours
+445,Cuvilly,Phone,4,5,5,Never,None,Afternoon,Junior,No major issues
+446,Main,Laptop,5,4,4,Rarely,Dropped connection,Afternoon,Senior,Connection drops during class
+447,Paden,Laptop,3,2,2,Sometimes,Weak signal,Morning,Senior,
+448,Paden,Laptop,4,3,4,Sometimes,Slow connection,Morning,Junior,Slow during busy hours
+449,Main,Phone,4,3,4,Rarely,Unable to connect,Evening,First year,Login sometimes fails
+450,Kerby,Laptop,2,3,2,Rarely,Slow connection,Morning,Senior,Pages load slowly
+451,Cuvilly,Phone,2,3,3,Sometimes,Slow connection,Evening,Junior,Slow during busy hours
+452,Kerby,Phone,2,2,1,Always,Weak signal,Afternoon,Senior,Signal is weak in some areas
+453,Trinity Center,Phone,3,4,4,Sometimes,Slow connection,Morning,Sophomore,Pages load slowly
+454,Kerby,Laptop,4,3,3,Sometimes,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+455,Paden,Laptop,2,4,3,Never,None,Afternoon,Senior,
+456,Main,Laptop,5,4,5,Never,None,Afternoon,First year,
+457,Cuvilly,Phone,1,3,2,Rarely,Dropped connection,Evening,Senior,Connection drops during class
+458,Main,Phone,4,4,3,Sometimes,Slow connection,Afternoon,Junior,Pages load slowly
+459,Cuvilly,Phone,4,4,4,Rarely,Dropped connection,Morning,Sophomore,
+460,Trinity Center,Tablet,5,4,5,Sometimes,Slow connection,Afternoon,Senior,Video calls lag
+461,Paden,Tablet,4,2,3,Always,Weak signal,Afternoon,Senior,Poor coverage in study areas
+462,Cuvilly,Laptop,1,2,1,Often,Unable to connect,Morning,Senior,
+463,Trinity Center,Laptop,4,3,3,Often,Slow connection,Afternoon,First year,Pages load slowly
+464,Main,Phone,4,4,4,Rarely,Weak signal,Afternoon,Junior,
+465,Main,Laptop,3,3,3,Sometimes,Slow connection,Evening,Junior,Slow during busy hours
+466,Cuvilly,Laptop,2,3,3,Rarely,Slow connection,Evening,Sophomore,Video calls lag
+467,Main,Laptop,4,4,5,Rarely,Dropped connection,Afternoon,Junior,Need to reconnect often
+468,Main,Phone,3,2,3,Always,Weak signal,Evening,Junior,
+469,Paden,Laptop,3,3,2,Always,Unable to connect,Afternoon,Sophomore,Login sometimes fails
+470,Cuvilly,Phone,3,4,4,Rarely,Dropped connection,Morning,First year,Connection drops during class
+471,Main,Laptop,2,2,2,Always,Dropped connection,Afternoon,Graduate,Connection drops during class
+472,Cuvilly,Phone,3,4,4,Never,None,Evening,Senior,Connection works well
+473,Paden,Phone,4,4,4,Never,None,Evening,Graduate,
+474,Kerby,Laptop,3,3,4,Often,Dropped connection,Evening,Sophomore,
+475,Paden,Phone,3,5,5,Never,None,Afternoon,Sophomore,
+476,Cuvilly,Laptop,3,4,3,Rarely,Dropped connection,Afternoon,Senior,
+477,Main,Tablet,4,4,5,Never,None,Morning,Sophomore,Connection works well
+478,Cuvilly,Laptop,1,2,2,Sometimes,Slow connection,Afternoon,Senior,Video calls lag
+479,Trinity Center,Laptop,3,4,3,Sometimes,Weak signal,Morning,Graduate,
+480,Trinity Center,Laptop,4,4,5,Rarely,Unable to connect,Afternoon,Senior,Login sometimes fails
+481,Kerby,Phone,5,4,4,Rarely,Dropped connection,Morning,Junior,Need to reconnect often
+482,Trinity Center,Phone,5,5,5,Never,None,Afternoon,Junior,Connection works well
+483,Cuvilly,Laptop,3,2,2,Sometimes,Slow connection,Evening,First year,Video calls lag
+484,Main,Laptop,4,4,3,Rarely,Slow connection,Morning,Senior,Video calls lag
+485,Kerby,Laptop,1,2,2,Often,Weak signal,Evening,Sophomore,Signal is weak in some areas
+486,Kerby,Phone,4,4,3,Rarely,Slow connection,Morning,Sophomore,Slow during busy hours
+487,Paden,Phone,3,2,2,Always,Weak signal,Afternoon,Junior,Poor coverage in study areas
+488,Cuvilly,Laptop,2,2,2,Often,Unable to connect,Afternoon,Senior,Login sometimes fails
+489,Cuvilly,Laptop,5,3,5,Often,Slow connection,Afternoon,Junior,Slow during busy hours
+490,Paden,Phone,2,2,2,Sometimes,Dropped connection,Morning,Senior,Need to reconnect often
+491,Main,Phone,4,4,5,Rarely,Slow connection,Morning,Sophomore,Video calls lag
+492,Cuvilly,Laptop,2,2,3,Often,Slow connection,Evening,Senior,Pages load slowly
+493,Main,Laptop,4,1,3,Always,Dropped connection,Morning,Junior,
+494,Paden,Phone,1,3,1,Sometimes,Slow connection,Afternoon,Junior,Video calls lag
+495,Trinity Center,Laptop,4,4,4,Rarely,Dropped connection,Morning,Sophomore,
+496,Trinity Center,Phone,4,3,4,Sometimes,Weak signal,Morning,Senior,Poor coverage in study areas
+497,Main,Laptop,4,3,4,Sometimes,Weak signal,Afternoon,First year,Signal is weak in some areas
+498,Paden,Phone,4,3,3,Sometimes,Slow connection,Morning,Junior,Video calls lag
+499,Paden,Phone,4,2,2,Sometimes,Dropped connection,Morning,Senior,
+500,Trinity Center,Laptop,3,3,4,Sometimes,Dropped connection,Morning,Sophomore,
+501,Cuvilly,Laptop,4,3,3,Sometimes,Weak signal,Morning,Senior,Poor coverage in study areas
+502,Trinity Center,Phone,5,5,4,Never,None,Evening,Graduate,No major issues
+503,Paden,Laptop,3,1,2,Always,Unable to connect,Afternoon,Senior,Login sometimes fails
+504,Kerby,Laptop,3,3,2,Sometimes,Dropped connection,Morning,Senior,Connection drops during class
+505,Kerby,Phone,4,4,4,Rarely,Slow connection,Morning,Junior,Video calls lag
+506,Cuvilly,Tablet,1,3,2,Sometimes,Slow connection,Evening,First year,Slow during busy hours
+507,Cuvilly,Phone,1,3,2,Sometimes,Unable to connect,Afternoon,First year,
+508,Main,Laptop,3,2,3,Always,Slow connection,Morning,Graduate,Video calls lag
+509,Kerby,Laptop,2,3,2,Rarely,Weak signal,Afternoon,Junior,Signal is weak in some areas
+510,Cuvilly,Phone,3,3,3,Always,Slow connection,Afternoon,Senior,Pages load slowly
+511,Kerby,Laptop,4,3,3,Sometimes,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+512,Main,Laptop,5,4,5,Rarely,Slow connection,Afternoon,Junior,Video calls lag
+513,Kerby,Laptop,3,4,4,Sometimes,Dropped connection,Afternoon,Sophomore,Connection drops during class
+514,Main,Tablet,2,3,2,Rarely,Dropped connection,Afternoon,Sophomore,
+515,Main,Phone,5,4,5,Rarely,Dropped connection,Afternoon,Junior,Need to reconnect often
+516,Main,Laptop,1,2,2,Always,Weak signal,Morning,First year,
+517,Main,Laptop,1,1,2,Always,Slow connection,Evening,Senior,Slow during busy hours
+518,Cuvilly,Tablet,1,1,1,Always,Dropped connection,Morning,First year,Need to reconnect often
+519,Cuvilly,Phone,1,1,2,Always,Unable to connect,Morning,Senior,Login sometimes fails
+520,Kerby,Laptop,3,1,2,Often,Unable to connect,Afternoon,First year,Login sometimes fails
+521,Kerby,Tablet,1,1,1,Always,Unable to connect,Afternoon,Junior,Sometimes cannot join the network
+522,Paden,Phone,3,2,2,Sometimes,Slow connection,Afternoon,Junior,Slow during busy hours
+523,Trinity Center,Laptop,3,3,3,Rarely,Slow connection,Evening,Sophomore,Slow during busy hours
+524,Trinity Center,Laptop,4,5,5,Never,None,Afternoon,First year,No major issues
+525,Trinity Center,Tablet,3,4,5,Sometimes,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+526,Trinity Center,Laptop,4,5,5,Never,None,Afternoon,Junior,
+527,Kerby,Laptop,2,2,2,Often,Slow connection,Afternoon,First year,Slow during busy hours
+528,Cuvilly,Laptop,2,2,2,Often,Unable to connect,Afternoon,First year,
+529,Kerby,Laptop,4,5,5,Never,None,Afternoon,First year,Connection works well
+530,Trinity Center,Laptop,4,2,2,Sometimes,Weak signal,Morning,Senior,
+531,Trinity Center,Laptop,4,3,3,Often,Unable to connect,Afternoon,Sophomore,Login sometimes fails
+532,Trinity Center,Laptop,4,3,4,Sometimes,Slow connection,Afternoon,Sophomore,Slow during busy hours
+533,Main,Laptop,2,4,4,Sometimes,Dropped connection,Afternoon,Junior,Need to reconnect often
+534,Paden,Laptop,2,2,3,Always,Weak signal,Afternoon,Senior,Signal is weak in some areas
+535,Trinity Center,Phone,5,4,5,Never,None,Morning,Senior,No major issues
+536,Kerby,Laptop,2,4,3,Sometimes,Slow connection,Morning,First year,Slow during busy hours
+537,Paden,Phone,3,2,4,Often,Unable to connect,Evening,Senior,
+538,Main,Phone,4,4,4,Rarely,Slow connection,Afternoon,Senior,Slow during busy hours
+539,Trinity Center,Phone,5,5,5,Never,None,Evening,First year,
+540,Cuvilly,Laptop,1,1,1,Always,Slow connection,Evening,First year,Video calls lag
+541,Trinity Center,Laptop,4,3,3,Rarely,Unable to connect,Afternoon,Senior,
+542,Cuvilly,Laptop,3,3,3,Sometimes,Unable to connect,Morning,Sophomore,Sometimes cannot join the network
+543,Trinity Center,Laptop,5,5,5,Rarely,Slow connection,Morning,First year,Slow during busy hours
+544,Cuvilly,Tablet,2,3,2,Sometimes,Slow connection,Evening,Sophomore,Slow during busy hours
+545,Main,Laptop,5,4,5,Rarely,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+546,Trinity Center,Laptop,3,3,3,Sometimes,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+547,Kerby,Phone,3,3,3,Sometimes,Slow connection,Morning,First year,Pages load slowly
+548,Cuvilly,Laptop,2,3,3,Sometimes,Dropped connection,Evening,Sophomore,Connection drops during class
+549,Main,Laptop,2,1,2,Often,Unable to connect,Afternoon,Junior,
+550,Kerby,Phone,2,5,3,Sometimes,Unable to connect,Afternoon,Sophomore,Login sometimes fails
+551,Paden,Phone,3,4,3,Never,None,Afternoon,First year,
+552,Kerby,Laptop,3,2,2,Sometimes,Slow connection,Evening,Graduate,Pages load slowly
+553,Paden,Phone,3,2,3,Often,Weak signal,Morning,Sophomore,Poor coverage in study areas
+554,Paden,Laptop,2,3,3,Sometimes,Weak signal,Morning,Sophomore,Signal is weak in some areas
+555,Cuvilly,Laptop,2,5,3,Rarely,Dropped connection,Morning,Sophomore,Need to reconnect often
+556,Cuvilly,Laptop,3,4,4,Sometimes,Slow connection,Morning,Junior,Slow during busy hours
+557,Cuvilly,Phone,3,5,5,Never,None,Afternoon,Junior,
+558,Main,Laptop,3,3,2,Rarely,Weak signal,Afternoon,First year,Signal is weak in some areas
+559,Kerby,Phone,4,3,3,Often,Dropped connection,Evening,Sophomore,Connection drops during class
+560,Kerby,Phone,2,2,2,Often,Slow connection,Morning,Junior,Video calls lag
+561,Main,Laptop,3,3,2,Often,Dropped connection,Afternoon,First year,
+562,Kerby,Phone,4,5,5,Never,None,Morning,Sophomore,No major issues
+563,Trinity Center,Laptop,3,3,4,Sometimes,Slow connection,Evening,Senior,Video calls lag
+564,Kerby,Laptop,3,2,3,Always,Weak signal,Afternoon,First year,Poor coverage in study areas
+565,Paden,Phone,3,3,2,Rarely,Unable to connect,Afternoon,Graduate,Login sometimes fails
+566,Kerby,Laptop,3,3,4,Sometimes,Unable to connect,Afternoon,First year,
+567,Paden,Laptop,2,3,3,Sometimes,Weak signal,Afternoon,First year,
+568,Paden,Laptop,5,4,4,Rarely,Slow connection,Morning,Junior,Slow during busy hours
+569,Kerby,Phone,4,4,3,Rarely,Unable to connect,Afternoon,Junior,
+570,Paden,Phone,4,4,4,Never,None,Morning,Junior,
+571,Trinity Center,Phone,5,5,5,Rarely,Dropped connection,Morning,Junior,Need to reconnect often
+572,Paden,Laptop,2,1,1,Always,Slow connection,Morning,Junior,Slow during busy hours
+573,Trinity Center,Laptop,3,4,4,Sometimes,Weak signal,Afternoon,Graduate,
+574,Kerby,Laptop,5,4,4,Rarely,Dropped connection,Afternoon,Senior,Need to reconnect often
+575,Cuvilly,Tablet,4,2,4,Often,Unable to connect,Afternoon,Junior,
+576,Cuvilly,Tablet,1,3,1,Sometimes,Weak signal,Afternoon,First year,
+577,Main,Laptop,3,4,3,Often,Dropped connection,Morning,Junior,Need to reconnect often
+578,Kerby,Laptop,4,4,4,Rarely,Dropped connection,Evening,First year,Connection drops during class
+579,Cuvilly,Phone,2,3,1,Sometimes,Dropped connection,Afternoon,Sophomore,
+580,Main,Phone,4,3,4,Sometimes,Dropped connection,Afternoon,Graduate,
+581,Main,Phone,3,4,3,Sometimes,Dropped connection,Afternoon,Junior,Connection drops during class
+582,Kerby,Laptop,1,3,2,Sometimes,Weak signal,Afternoon,Graduate,Signal is weak in some areas
+583,Main,Laptop,5,4,5,Rarely,Slow connection,Evening,Junior,Pages load slowly
+584,Paden,Tablet,2,3,3,Sometimes,Dropped connection,Afternoon,First year,
+585,Kerby,Laptop,3,3,3,Rarely,Weak signal,Afternoon,First year,Signal is weak in some areas
+586,Main,Laptop,4,4,4,Rarely,Dropped connection,Evening,Junior,Need to reconnect often
+587,Paden,Phone,4,4,3,Rarely,Weak signal,Afternoon,Senior,Poor coverage in study areas
+588,Paden,Laptop,4,3,4,Rarely,Weak signal,Afternoon,First year,Poor coverage in study areas
+589,Main,Phone,5,4,5,Sometimes,Weak signal,Afternoon,First year,
+590,Paden,Phone,3,3,3,Sometimes,Unable to connect,Afternoon,Senior,
+591,Kerby,Laptop,2,3,3,Never,None,Morning,Junior,
+592,Cuvilly,Laptop,1,1,1,Always,Unable to connect,Morning,Sophomore,
+593,Trinity Center,Phone,3,1,2,Always,Dropped connection,Morning,Junior,
+594,Kerby,Phone,2,3,2,Rarely,Slow connection,Afternoon,First year,Slow during busy hours
+595,Cuvilly,Laptop,2,2,1,Always,Dropped connection,Afternoon,Junior,Connection drops during class
+596,Main,Laptop,5,4,5,Never,None,Morning,Graduate,No major issues
+597,Kerby,Phone,3,2,2,Often,Slow connection,Afternoon,Sophomore,Video calls lag
+598,Cuvilly,Laptop,4,4,4,Never,None,Evening,Senior,Connection works well
+599,Paden,Laptop,1,3,2,Sometimes,Slow connection,Evening,Senior,Pages load slowly
+600,Kerby,Laptop,1,2,1,Often,Slow connection,Morning,First year,Slow during busy hours
+601,Trinity Center,Laptop,5,5,5,Never,None,Afternoon,Senior,No major issues
+602,Main,Laptop,4,4,5,Sometimes,Unable to connect,Morning,Sophomore,
+603,Cuvilly,Phone,4,3,4,Sometimes,Dropped connection,Morning,Junior,Need to reconnect often
+604,Kerby,Laptop,5,4,4,Sometimes,Dropped connection,Evening,Senior,Need to reconnect often
+605,Trinity Center,Laptop,4,3,4,Rarely,Weak signal,Afternoon,Junior,Poor coverage in study areas
+606,Trinity Center,Phone,5,5,5,Rarely,Unable to connect,Afternoon,Sophomore,
+607,Trinity Center,Tablet,4,3,3,Rarely,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+608,Paden,Laptop,3,3,3,Rarely,Dropped connection,Afternoon,Sophomore,
+609,Kerby,Laptop,5,5,5,Rarely,Weak signal,Afternoon,Senior,
+610,Trinity Center,Laptop,5,4,4,Rarely,Weak signal,Afternoon,Senior,Poor coverage in study areas
+611,Main,Laptop,4,3,3,Sometimes,Unable to connect,Afternoon,Senior,Login sometimes fails
+612,Trinity Center,Laptop,4,5,5,Never,None,Evening,Senior,No major issues
+613,Trinity Center,Laptop,4,3,4,Sometimes,Weak signal,Morning,First year,
+614,Main,Tablet,5,5,5,Rarely,Slow connection,Evening,Junior,Video calls lag
+615,Paden,Phone,4,4,3,Never,None,Evening,Junior,No major issues
+616,Kerby,Phone,1,3,2,Sometimes,Slow connection,Evening,Junior,Pages load slowly
+617,Cuvilly,Laptop,4,3,3,Often,Weak signal,Evening,Senior,Poor coverage in study areas
+618,Trinity Center,Tablet,3,3,4,Always,Unable to connect,Evening,Senior,Login sometimes fails
+619,Cuvilly,Laptop,3,3,5,Sometimes,Weak signal,Morning,Junior,Signal is weak in some areas
+620,Paden,Phone,2,3,2,Rarely,Unable to connect,Morning,First year,Sometimes cannot join the network
+621,Main,Laptop,3,3,3,Often,Dropped connection,Afternoon,Senior,Need to reconnect often
+622,Kerby,Laptop,3,2,3,Often,Dropped connection,Evening,First year,Need to reconnect often
+623,Kerby,Laptop,2,3,2,Sometimes,Dropped connection,Morning,Junior,Connection drops during class
+624,Main,Tablet,4,3,4,Rarely,Weak signal,Evening,Junior,
+625,Main,Laptop,3,4,3,Rarely,Unable to connect,Evening,Junior,Login sometimes fails
+626,Trinity Center,Laptop,5,4,4,Rarely,Unable to connect,Afternoon,Junior,Login sometimes fails
+627,Paden,Phone,1,2,1,Often,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+628,Main,Phone,4,3,4,Always,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+629,Main,Phone,2,2,3,Always,Weak signal,Evening,First year,
+630,Cuvilly,Laptop,4,4,4,Rarely,Weak signal,Morning,Junior,Signal is weak in some areas
+631,Cuvilly,Laptop,3,4,3,Rarely,Dropped connection,Morning,Junior,Connection drops during class
+632,Main,Phone,2,2,2,Often,Dropped connection,Afternoon,Junior,
+633,Trinity Center,Phone,5,5,5,Never,None,Afternoon,First year,No major issues
+634,Kerby,Phone,2,1,1,Often,Weak signal,Afternoon,Graduate,
+635,Trinity Center,Laptop,3,5,5,Rarely,Weak signal,Afternoon,Junior,Signal is weak in some areas
+636,Kerby,Phone,4,4,3,Never,None,Evening,Senior,Connection works well
+637,Cuvilly,Laptop,3,3,4,Sometimes,Slow connection,Morning,First year,Pages load slowly
+638,Paden,Phone,3,2,4,Often,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+639,Paden,Laptop,3,3,2,Often,Unable to connect,Morning,Senior,Login sometimes fails
+640,Paden,Phone,4,4,2,Rarely,Unable to connect,Afternoon,Sophomore,Login sometimes fails
+641,Paden,Laptop,3,3,3,Sometimes,Weak signal,Afternoon,Sophomore,Signal is weak in some areas
+642,Kerby,Laptop,3,3,3,Sometimes,Unable to connect,Afternoon,Senior,Login sometimes fails
+643,Cuvilly,Laptop,2,2,2,Always,Dropped connection,Morning,Junior,
+644,Kerby,Laptop,5,3,3,Often,Unable to connect,Evening,Sophomore,Sometimes cannot join the network
+645,Main,Laptop,5,4,3,Sometimes,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+646,Cuvilly,Phone,3,3,3,Sometimes,Weak signal,Afternoon,Senior,
+647,Trinity Center,Phone,5,5,5,Never,None,Afternoon,First year,
+648,Main,Laptop,4,2,3,Rarely,Slow connection,Morning,Senior,Slow during busy hours
+649,Main,Laptop,3,2,1,Always,Slow connection,Evening,First year,Slow during busy hours
+650,Paden,Phone,4,3,5,Sometimes,Dropped connection,Evening,Senior,
+651,Paden,Laptop,4,2,3,Often,Dropped connection,Morning,Sophomore,
+652,Main,Phone,4,3,4,Never,None,Afternoon,Sophomore,Connection works well
+653,Main,Phone,3,3,2,Rarely,Dropped connection,Afternoon,Senior,Need to reconnect often
+654,Trinity Center,Laptop,4,3,4,Rarely,Weak signal,Afternoon,First year,Poor coverage in study areas
+655,Trinity Center,Tablet,4,4,4,Rarely,Unable to connect,Evening,Junior,Login sometimes fails
+656,Cuvilly,Laptop,4,3,4,Sometimes,Unable to connect,Morning,Senior,Login sometimes fails
+657,Paden,Laptop,5,5,5,Rarely,Unable to connect,Morning,Senior,
+658,Main,Phone,5,5,5,Never,None,Afternoon,First year,Connection works well
+659,Paden,Phone,3,1,2,Always,Dropped connection,Afternoon,Junior,Connection drops during class
+660,Cuvilly,Phone,3,2,3,Always,Weak signal,Morning,Senior,Signal is weak in some areas
+661,Paden,Tablet,4,4,4,Never,None,Afternoon,Senior,Connection works well
+662,Trinity Center,Laptop,5,5,5,Never,None,Afternoon,Graduate,No major issues
+663,Cuvilly,Phone,3,3,2,Rarely,Dropped connection,Afternoon,Junior,Connection drops during class
+664,Cuvilly,Laptop,2,1,1,Always,Slow connection,Evening,Senior,Video calls lag
+665,Main,Tablet,3,3,3,Sometimes,Slow connection,Evening,Graduate,Video calls lag
+666,Main,Phone,4,4,5,Never,None,Morning,Graduate,Connection works well
+667,Main,Laptop,4,5,5,Rarely,Slow connection,Afternoon,Sophomore,Video calls lag
+668,Trinity Center,Laptop,5,3,4,Often,Dropped connection,Afternoon,Senior,
+669,Trinity Center,Phone,3,2,3,Often,Unable to connect,Afternoon,Junior,Login sometimes fails
+670,Main,Phone,3,3,4,Rarely,Weak signal,Evening,Senior,Signal is weak in some areas
+671,Paden,Laptop,3,3,4,Often,Dropped connection,Afternoon,First year,Connection drops during class
+672,Trinity Center,Laptop,4,4,2,Never,None,Afternoon,Sophomore,Connection works well
+673,Paden,Phone,4,3,4,Often,Unable to connect,Afternoon,Senior,
+674,Paden,Laptop,3,2,1,Always,Unable to connect,Morning,Graduate,
+675,Paden,Phone,3,2,1,Often,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+676,Cuvilly,Laptop,3,1,1,Always,Unable to connect,Afternoon,Senior,
+677,Cuvilly,Laptop,2,2,2,Often,Weak signal,Morning,First year,Poor coverage in study areas
+678,Paden,Phone,2,3,2,Sometimes,Slow connection,Afternoon,Sophomore,Pages load slowly
+679,Cuvilly,Phone,3,3,4,Never,None,Morning,Senior,
+680,Trinity Center,Laptop,4,2,3,Always,Dropped connection,Afternoon,Senior,
+681,Paden,Phone,3,3,2,Never,None,Evening,Senior,No major issues
+682,Main,Tablet,4,3,4,Rarely,Unable to connect,Morning,Sophomore,Login sometimes fails
+683,Paden,Laptop,5,4,5,Rarely,Weak signal,Afternoon,First year,
+684,Paden,Laptop,2,3,2,Sometimes,Dropped connection,Afternoon,First year,Need to reconnect often
+685,Kerby,Laptop,2,3,4,Sometimes,Unable to connect,Afternoon,Senior,
+686,Main,Phone,3,4,3,Sometimes,Weak signal,Afternoon,Senior,
+687,Trinity Center,Phone,5,5,5,Never,None,Afternoon,Senior,Connection works well
+688,Paden,Laptop,3,2,4,Often,Dropped connection,Afternoon,Senior,
+689,Cuvilly,Laptop,3,3,1,Sometimes,Unable to connect,Afternoon,Sophomore,
+690,Paden,Laptop,3,2,2,Sometimes,Slow connection,Afternoon,Senior,Video calls lag
+691,Cuvilly,Laptop,3,3,2,Rarely,Slow connection,Afternoon,Junior,Slow during busy hours
+692,Main,Laptop,5,5,5,Never,None,Evening,Graduate,Connection works well
+693,Main,Laptop,2,3,3,Always,Weak signal,Afternoon,Junior,Signal is weak in some areas
+694,Cuvilly,Laptop,4,3,3,Often,Weak signal,Morning,Sophomore,
+695,Trinity Center,Laptop,4,4,3,Sometimes,Weak signal,Morning,Sophomore,Poor coverage in study areas
+696,Kerby,Laptop,4,3,3,Rarely,Dropped connection,Afternoon,Senior,Need to reconnect often
+697,Trinity Center,Phone,5,5,5,Never,None,Afternoon,First year,No major issues
+698,Trinity Center,Laptop,4,4,4,Never,None,Morning,First year,Connection works well
+699,Kerby,Laptop,4,3,3,Sometimes,Dropped connection,Morning,Sophomore,Need to reconnect often
+700,Kerby,Laptop,3,4,3,Sometimes,Weak signal,Afternoon,Senior,
+701,Main,Phone,3,3,5,Sometimes,Slow connection,Morning,Sophomore,Slow during busy hours
+702,Paden,Phone,4,3,4,Sometimes,Slow connection,Morning,Senior,Slow during busy hours
+703,Cuvilly,Laptop,1,1,1,Always,Weak signal,Afternoon,Junior,
+704,Trinity Center,Phone,5,3,3,Rarely,Slow connection,Afternoon,Senior,Video calls lag
+705,Main,Phone,4,4,3,Never,None,Afternoon,Junior,Connection works well
+706,Paden,Laptop,2,2,2,Always,Unable to connect,Afternoon,Junior,Login sometimes fails
+707,Trinity Center,Laptop,5,4,4,Never,None,Afternoon,Junior,Connection works well
+708,Paden,Laptop,4,4,3,Rarely,Slow connection,Morning,Graduate,Pages load slowly
+709,Cuvilly,Laptop,3,3,3,Sometimes,Slow connection,Afternoon,Sophomore,Pages load slowly
+710,Trinity Center,Phone,4,3,4,Sometimes,Slow connection,Morning,First year,Pages load slowly
+711,Kerby,Laptop,3,3,3,Sometimes,Dropped connection,Evening,First year,Need to reconnect often
+712,Main,Laptop,1,2,1,Often,Dropped connection,Morning,First year,
+713,Paden,Laptop,4,3,3,Rarely,Weak signal,Evening,Graduate,
+714,Cuvilly,Laptop,2,3,3,Rarely,Weak signal,Evening,Senior,Signal is weak in some areas
+715,Trinity Center,Laptop,5,5,5,Never,None,Afternoon,Junior,No major issues
+716,Trinity Center,Phone,3,4,3,Rarely,Slow connection,Evening,First year,Slow during busy hours
+717,Paden,Phone,2,2,2,Sometimes,Unable to connect,Afternoon,Sophomore,Login sometimes fails
+718,Trinity Center,Phone,2,2,2,Often,Dropped connection,Afternoon,First year,Connection drops during class
+719,Cuvilly,Laptop,2,2,2,Never,None,Evening,First year,Connection works well
+720,Cuvilly,Laptop,3,1,2,Always,Unable to connect,Evening,Senior,Sometimes cannot join the network
+721,Main,Laptop,2,2,2,Always,Slow connection,Morning,Senior,Slow during busy hours
+722,Trinity Center,Laptop,2,2,2,Often,Dropped connection,Evening,Junior,
+723,Trinity Center,Laptop,5,4,4,Rarely,Unable to connect,Evening,Sophomore,Login sometimes fails
+724,Trinity Center,Phone,3,3,2,Sometimes,Dropped connection,Afternoon,Junior,Need to reconnect often
+725,Main,Laptop,4,5,5,Never,None,Afternoon,Junior,Connection works well
+726,Cuvilly,Laptop,4,2,5,Often,Weak signal,Morning,First year,Poor coverage in study areas
+727,Cuvilly,Laptop,2,1,2,Always,Dropped connection,Afternoon,First year,Connection drops during class
+728,Trinity Center,Laptop,3,3,3,Often,Slow connection,Afternoon,First year,Slow during busy hours
+729,Cuvilly,Tablet,3,3,4,Sometimes,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+730,Paden,Laptop,2,2,2,Often,Unable to connect,Evening,Senior,
+731,Cuvilly,Laptop,2,4,2,Rarely,Dropped connection,Morning,First year,Connection drops during class
+732,Main,Phone,3,4,3,Never,None,Afternoon,Sophomore,
+733,Paden,Laptop,5,3,5,Rarely,Dropped connection,Morning,Senior,Need to reconnect often
+734,Main,Phone,3,4,4,Rarely,Weak signal,Afternoon,First year,Signal is weak in some areas
+735,Kerby,Laptop,4,4,3,Rarely,Weak signal,Evening,Sophomore,
+736,Cuvilly,Laptop,1,1,1,Always,Slow connection,Afternoon,Junior,Video calls lag
+737,Trinity Center,Laptop,3,5,4,Never,None,Morning,Sophomore,No major issues
+738,Cuvilly,Laptop,3,4,4,Sometimes,Dropped connection,Afternoon,Junior,Connection drops during class
+739,Paden,Laptop,4,3,4,Rarely,Slow connection,Afternoon,Junior,Pages load slowly
+740,Trinity Center,Phone,5,5,5,Never,None,Morning,Graduate,
+741,Cuvilly,Phone,2,1,1,Always,Weak signal,Afternoon,Junior,Signal is weak in some areas
+742,Cuvilly,Phone,2,1,2,Often,Slow connection,Morning,First year,Pages load slowly
+743,Main,Laptop,5,5,4,Rarely,Slow connection,Afternoon,Senior,Video calls lag
+744,Kerby,Laptop,3,3,2,Sometimes,Dropped connection,Afternoon,First year,
+745,Paden,Laptop,3,4,3,Rarely,Weak signal,Morning,Senior,Signal is weak in some areas
+746,Cuvilly,Phone,3,3,4,Often,Unable to connect,Morning,Senior,Sometimes cannot join the network
+747,Paden,Phone,3,2,2,Often,Weak signal,Evening,Sophomore,Poor coverage in study areas
+748,Kerby,Phone,4,3,3,Sometimes,Weak signal,Evening,Junior,Poor coverage in study areas
+749,Main,Laptop,4,4,4,Often,Unable to connect,Evening,Junior,Sometimes cannot join the network
+750,Main,Laptop,1,3,3,Rarely,Dropped connection,Afternoon,First year,Connection drops during class
+751,Trinity Center,Tablet,2,4,3,Often,Unable to connect,Evening,First year,Login sometimes fails
+752,Main,Laptop,4,5,5,Sometimes,Dropped connection,Afternoon,First year,Connection drops during class
+753,Cuvilly,Laptop,1,1,1,Often,Unable to connect,Afternoon,Graduate,Login sometimes fails
+754,Paden,Laptop,4,4,5,Rarely,Dropped connection,Evening,Senior,Need to reconnect often
+755,Main,Laptop,4,4,5,Often,Slow connection,Morning,Junior,Slow during busy hours
+756,Cuvilly,Laptop,2,2,2,Sometimes,Weak signal,Afternoon,Junior,Signal is weak in some areas
+757,Cuvilly,Laptop,2,3,3,Sometimes,Dropped connection,Afternoon,First year,
+758,Paden,Tablet,4,4,4,Sometimes,Slow connection,Morning,First year,Slow during busy hours
+759,Kerby,Laptop,4,4,4,Rarely,Unable to connect,Evening,First year,Sometimes cannot join the network
+760,Cuvilly,Phone,2,4,2,Sometimes,Unable to connect,Afternoon,First year,Login sometimes fails
+761,Main,Laptop,4,3,4,Sometimes,Dropped connection,Afternoon,Junior,
+762,Cuvilly,Laptop,2,2,1,Often,Unable to connect,Afternoon,First year,
+763,Paden,Laptop,3,4,4,Rarely,Dropped connection,Morning,Junior,
+764,Paden,Tablet,2,4,4,Sometimes,Unable to connect,Evening,Junior,Login sometimes fails
+765,Main,Phone,4,5,5,Never,None,Morning,Senior,Connection works well
+766,Kerby,Laptop,4,4,3,Rarely,Weak signal,Morning,First year,
+767,Main,Laptop,4,3,3,Sometimes,Slow connection,Afternoon,Sophomore,Pages load slowly
+768,Kerby,Laptop,3,2,2,Often,Slow connection,Afternoon,Sophomore,Video calls lag
+769,Paden,Phone,4,3,4,Rarely,Dropped connection,Evening,Senior,Need to reconnect often
+770,Paden,Phone,3,4,3,Rarely,Slow connection,Afternoon,Senior,Video calls lag
+771,Paden,Phone,2,3,4,Sometimes,Dropped connection,Morning,First year,
+772,Trinity Center,Laptop,5,3,4,Sometimes,Weak signal,Evening,Senior,Poor coverage in study areas
+773,Trinity Center,Laptop,5,4,4,Never,None,Evening,First year,No major issues
+774,Cuvilly,Phone,2,3,3,Rarely,Dropped connection,Morning,Graduate,Need to reconnect often
+775,Paden,Laptop,2,3,3,Sometimes,Weak signal,Afternoon,Junior,Signal is weak in some areas
+776,Cuvilly,Phone,5,3,3,Sometimes,Unable to connect,Afternoon,Junior,Sometimes cannot join the network
+777,Paden,Phone,2,4,3,Never,None,Afternoon,Junior,
+778,Main,Laptop,4,4,4,Sometimes,Weak signal,Afternoon,Sophomore,
+779,Paden,Phone,3,3,3,Often,Weak signal,Afternoon,Graduate,
+780,Main,Laptop,5,5,5,Rarely,Weak signal,Morning,Senior,Signal is weak in some areas
+781,Trinity Center,Phone,3,3,3,Rarely,Weak signal,Afternoon,First year,
+782,Main,Phone,5,5,5,Never,None,Morning,Senior,No major issues
+783,Kerby,Laptop,4,4,4,Sometimes,Slow connection,Afternoon,First year,Slow during busy hours
+784,Kerby,Phone,4,2,2,Often,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+785,Paden,Laptop,2,1,1,Always,Weak signal,Evening,First year,
+786,Kerby,Phone,3,2,2,Always,Dropped connection,Morning,First year,
+787,Main,Tablet,3,3,4,Often,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+788,Main,Phone,5,5,5,Never,None,Evening,Junior,Connection works well
+789,Main,Phone,5,5,5,Never,None,Morning,Senior,Connection works well
+790,Paden,Phone,3,2,3,Often,Slow connection,Morning,Junior,Pages load slowly
+791,Trinity Center,Laptop,5,5,5,Never,None,Evening,Junior,No major issues
+792,Kerby,Phone,3,3,3,Sometimes,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+793,Main,Tablet,3,4,4,Rarely,Weak signal,Afternoon,Sophomore,Signal is weak in some areas
+794,Cuvilly,Phone,4,3,2,Often,Dropped connection,Evening,Sophomore,Connection drops during class
+795,Cuvilly,Laptop,3,3,3,Sometimes,Slow connection,Afternoon,Junior,Pages load slowly
+796,Main,Phone,5,5,5,Never,None,Morning,Sophomore,
+797,Paden,Laptop,5,5,5,Never,None,Morning,Senior,Connection works well
+798,Paden,Phone,2,3,3,Always,Dropped connection,Morning,First year,Connection drops during class
+799,Cuvilly,Phone,5,3,4,Sometimes,Weak signal,Evening,Senior,Signal is weak in some areas
+800,Trinity Center,Laptop,3,3,3,Rarely,Dropped connection,Afternoon,Senior,
+801,Cuvilly,Tablet,2,3,3,Sometimes,Weak signal,Morning,Junior,
+802,Paden,Laptop,3,1,2,Always,Unable to connect,Evening,Junior,Login sometimes fails
+803,Trinity Center,Laptop,3,3,2,Always,Unable to connect,Evening,First year,Login sometimes fails
+804,Cuvilly,Laptop,2,1,2,Often,Unable to connect,Evening,Senior,
+805,Trinity Center,Phone,3,4,4,Rarely,Weak signal,Evening,Junior,Poor coverage in study areas
+806,Trinity Center,Phone,4,5,3,Never,None,Afternoon,First year,No major issues
+807,Kerby,Laptop,4,4,4,Sometimes,Unable to connect,Afternoon,First year,Login sometimes fails
+808,Paden,Phone,3,3,3,Often,Weak signal,Evening,Senior,Signal is weak in some areas
+809,Trinity Center,Phone,2,3,2,Often,Unable to connect,Evening,Senior,Sometimes cannot join the network
+810,Kerby,Phone,3,3,3,Rarely,Weak signal,Afternoon,Sophomore,Signal is weak in some areas
+811,Kerby,Phone,2,3,3,Sometimes,Slow connection,Morning,First year,Video calls lag
+812,Paden,Phone,3,3,4,Often,Slow connection,Afternoon,Senior,Video calls lag
+813,Trinity Center,Laptop,4,4,3,Often,Weak signal,Morning,First year,
+814,Main,Phone,3,4,3,Rarely,Dropped connection,Morning,Senior,
+815,Trinity Center,Phone,5,2,4,Often,Dropped connection,Morning,Junior,
+816,Kerby,Phone,4,2,2,Often,Unable to connect,Morning,Senior,Sometimes cannot join the network
+817,Trinity Center,Phone,5,5,5,Rarely,Weak signal,Evening,First year,Signal is weak in some areas
+818,Cuvilly,Laptop,3,3,4,Often,Unable to connect,Evening,Junior,
+819,Paden,Phone,1,2,2,Often,Slow connection,Evening,Senior,Video calls lag
+820,Trinity Center,Phone,5,4,4,Never,None,Evening,First year,Connection works well
+821,Kerby,Laptop,3,4,3,Never,None,Evening,Junior,No major issues
+822,Cuvilly,Phone,2,2,3,Sometimes,Unable to connect,Evening,Sophomore,Sometimes cannot join the network
+823,Main,Laptop,5,5,4,Never,None,Afternoon,Sophomore,
+824,Kerby,Phone,2,2,2,Often,Unable to connect,Morning,Senior,
+825,Trinity Center,Phone,3,4,4,Sometimes,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+826,Cuvilly,Laptop,3,4,2,Sometimes,Unable to connect,Morning,First year,Login sometimes fails
+827,Main,Laptop,4,4,4,Rarely,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+828,Trinity Center,Phone,4,5,5,Never,None,Afternoon,Graduate,Connection works well
+829,Paden,Phone,3,4,3,Never,None,Morning,First year,No major issues
+830,Cuvilly,Laptop,2,3,2,Sometimes,Weak signal,Morning,Sophomore,
+831,Cuvilly,Tablet,4,3,3,Often,Dropped connection,Afternoon,Senior,Need to reconnect often
+832,Cuvilly,Laptop,3,5,3,Rarely,Slow connection,Morning,Sophomore,Slow during busy hours
+833,Trinity Center,Phone,4,5,5,Never,None,Evening,Sophomore,No major issues
+834,Trinity Center,Phone,4,4,4,Never,None,Morning,First year,Connection works well
+835,Trinity Center,Laptop,3,4,4,Sometimes,Slow connection,Evening,Junior,Pages load slowly
+836,Main,Laptop,4,4,4,Rarely,Slow connection,Morning,Senior,Video calls lag
+837,Trinity Center,Laptop,4,5,4,Never,None,Afternoon,Senior,
+838,Trinity Center,Laptop,3,4,4,Never,None,Morning,Junior,
+839,Main,Laptop,3,2,2,Always,Unable to connect,Afternoon,Junior,Sometimes cannot join the network
+840,Paden,Laptop,3,1,1,Always,Unable to connect,Morning,Senior,Sometimes cannot join the network
+841,Kerby,Laptop,3,2,2,Often,Slow connection,Afternoon,Junior,Video calls lag
+842,Paden,Phone,3,2,4,Often,Unable to connect,Morning,Senior,Login sometimes fails
+843,Trinity Center,Phone,4,5,4,Never,None,Afternoon,Junior,No major issues
+844,Kerby,Laptop,3,4,3,Rarely,Slow connection,Afternoon,Senior,Slow during busy hours
+845,Paden,Laptop,3,4,5,Rarely,Dropped connection,Morning,Graduate,Need to reconnect often
+846,Cuvilly,Laptop,4,5,5,Rarely,Unable to connect,Morning,Junior,Sometimes cannot join the network
+847,Main,Laptop,4,2,2,Often,Dropped connection,Morning,Junior,Connection drops during class
+848,Trinity Center,Phone,3,5,4,Sometimes,Unable to connect,Evening,Junior,Sometimes cannot join the network
+849,Paden,Phone,4,4,4,Sometimes,Weak signal,Evening,Sophomore,Signal is weak in some areas
+850,Trinity Center,Laptop,4,4,4,Rarely,Dropped connection,Afternoon,Senior,Connection drops during class
+851,Trinity Center,Phone,3,4,3,Rarely,Dropped connection,Morning,Graduate,Connection drops during class
+852,Cuvilly,Laptop,2,1,2,Always,Weak signal,Afternoon,Senior,Poor coverage in study areas
+853,Cuvilly,Laptop,3,2,4,Often,Unable to connect,Morning,Junior,Sometimes cannot join the network
+854,Paden,Laptop,4,2,3,Sometimes,Weak signal,Morning,Sophomore,Signal is weak in some areas
+855,Main,Laptop,5,4,5,Often,Slow connection,Morning,First year,Video calls lag
+856,Cuvilly,Tablet,4,2,3,Often,Weak signal,Afternoon,Graduate,
+857,Main,Phone,4,3,4,Sometimes,Slow connection,Afternoon,Senior,Slow during busy hours
+858,Main,Laptop,3,3,4,Often,Slow connection,Evening,Junior,Pages load slowly
+859,Kerby,Laptop,3,2,3,Often,Unable to connect,Afternoon,First year,Sometimes cannot join the network
+860,Main,Laptop,4,5,5,Never,None,Morning,Senior,
+861,Kerby,Laptop,2,3,2,Sometimes,Dropped connection,Afternoon,Junior,
+862,Cuvilly,Phone,2,1,1,Often,Slow connection,Morning,Sophomore,Pages load slowly
+863,Paden,Laptop,2,2,2,Sometimes,Slow connection,Evening,Graduate,Pages load slowly
+864,Cuvilly,Laptop,4,3,3,Sometimes,Unable to connect,Morning,First year,Login sometimes fails
+865,Trinity Center,Laptop,4,4,4,Never,None,Afternoon,Senior,
+866,Cuvilly,Laptop,2,1,2,Always,Unable to connect,Afternoon,Graduate,Sometimes cannot join the network
+867,Trinity Center,Laptop,4,4,5,Rarely,Weak signal,Afternoon,Graduate,Poor coverage in study areas
+868,Kerby,Phone,3,4,4,Rarely,Slow connection,Morning,Senior,Video calls lag
+869,Trinity Center,Laptop,5,4,5,Sometimes,Dropped connection,Evening,Junior,
+870,Paden,Phone,4,3,3,Rarely,Dropped connection,Afternoon,Graduate,Need to reconnect often
+871,Kerby,Laptop,2,2,2,Often,Weak signal,Afternoon,Sophomore,Poor coverage in study areas
+872,Main,Laptop,3,2,3,Always,Weak signal,Morning,Sophomore,
+873,Paden,Phone,2,2,1,Often,Slow connection,Afternoon,Sophomore,Video calls lag
+874,Paden,Tablet,3,3,4,Always,Unable to connect,Evening,Junior,
+875,Kerby,Phone,2,4,3,Never,None,Afternoon,Graduate,No major issues
+876,Cuvilly,Laptop,2,3,2,Sometimes,Slow connection,Morning,First year,Slow during busy hours
+877,Kerby,Phone,3,2,3,Often,Unable to connect,Morning,Graduate,Sometimes cannot join the network
+878,Paden,Phone,1,1,1,Always,Slow connection,Afternoon,Senior,Video calls lag
+879,Kerby,Laptop,3,3,2,Sometimes,Dropped connection,Afternoon,Senior,Need to reconnect often
+880,Paden,Laptop,2,4,3,Often,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+881,Kerby,Phone,3,3,3,Rarely,Dropped connection,Afternoon,Senior,Need to reconnect often
+882,Paden,Phone,3,3,2,Sometimes,Slow connection,Afternoon,Senior,Slow during busy hours
+883,Main,Laptop,3,4,4,Never,None,Morning,Senior,No major issues
+884,Cuvilly,Phone,2,2,2,Always,Slow connection,Evening,Graduate,Video calls lag
+885,Paden,Phone,1,2,1,Sometimes,Dropped connection,Afternoon,Senior,Connection drops during class
+886,Cuvilly,Laptop,2,3,3,Sometimes,Unable to connect,Afternoon,Graduate,
+887,Kerby,Phone,3,3,4,Rarely,Slow connection,Afternoon,First year,Pages load slowly
+888,Main,Phone,3,2,3,Often,Weak signal,Afternoon,Sophomore,
+889,Paden,Laptop,2,2,2,Sometimes,Unable to connect,Morning,First year,Login sometimes fails
+890,Cuvilly,Tablet,3,4,3,Rarely,Unable to connect,Evening,First year,Login sometimes fails
+891,Cuvilly,Laptop,2,3,3,Sometimes,Weak signal,Afternoon,First year,
+892,Paden,Phone,1,1,1,Always,Slow connection,Afternoon,First year,Video calls lag
+893,Main,Phone,2,2,1,Often,Dropped connection,Evening,First year,
+894,Cuvilly,Phone,3,3,3,Rarely,Dropped connection,Morning,Junior,Need to reconnect often
+895,Trinity Center,Tablet,5,5,5,Sometimes,Dropped connection,Evening,First year,Connection drops during class
+896,Cuvilly,Laptop,2,1,2,Always,Slow connection,Evening,Sophomore,Video calls lag
+897,Paden,Laptop,4,3,4,Rarely,Dropped connection,Afternoon,First year,
+898,Paden,Laptop,4,4,3,Never,None,Morning,First year,No major issues
+899,Paden,Tablet,1,1,1,Always,Weak signal,Evening,Senior,
+900,Cuvilly,Tablet,3,5,5,Rarely,Slow connection,Morning,Sophomore,Pages load slowly
+901,Paden,Phone,3,3,2,Rarely,Slow connection,Afternoon,Junior,Slow during busy hours
+902,Cuvilly,Tablet,1,2,2,Often,Unable to connect,Afternoon,Junior,
+903,Kerby,Phone,3,3,3,Never,None,Afternoon,Senior,Connection works well
+904,Cuvilly,Phone,4,5,4,Never,None,Morning,Junior,
+905,Trinity Center,Phone,4,5,5,Never,None,Morning,Senior,Connection works well
+906,Kerby,Laptop,3,4,4,Never,None,Afternoon,Senior,Connection works well
+907,Trinity Center,Laptop,5,5,4,Rarely,Unable to connect,Morning,Junior,Login sometimes fails
+908,Main,Tablet,4,5,5,Never,None,Afternoon,Senior,Connection works well
+909,Paden,Tablet,4,4,4,Rarely,Slow connection,Afternoon,Graduate,Video calls lag
+910,Cuvilly,Laptop,3,2,3,Always,Slow connection,Morning,First year,Video calls lag
+911,Kerby,Phone,1,2,2,Sometimes,Dropped connection,Morning,Senior,
+912,Paden,Phone,4,4,4,Never,None,Evening,Sophomore,No major issues
+913,Trinity Center,Laptop,4,2,3,Always,Unable to connect,Afternoon,Junior,
+914,Main,Phone,1,2,1,Sometimes,Dropped connection,Evening,Senior,
+915,Paden,Laptop,2,3,3,Rarely,Slow connection,Afternoon,Senior,Slow during busy hours
+916,Main,Phone,5,4,5,Rarely,Unable to connect,Afternoon,Sophomore,Sometimes cannot join the network
+917,Paden,Phone,4,3,2,Often,Dropped connection,Morning,Senior,Need to reconnect often
+918,Cuvilly,Phone,2,2,2,Often,Weak signal,Afternoon,First year,Poor coverage in study areas
+919,Kerby,Laptop,3,3,3,Often,Unable to connect,Evening,Senior,Login sometimes fails
+920,Main,Phone,3,1,2,Often,Slow connection,Morning,Sophomore,Pages load slowly
+921,Paden,Laptop,1,1,1,Always,Dropped connection,Afternoon,Graduate,Need to reconnect often
+922,Cuvilly,Phone,2,3,4,Rarely,Dropped connection,Evening,Graduate,
+923,Trinity Center,Phone,5,5,4,Rarely,Slow connection,Evening,Junior,Slow during busy hours
+924,Paden,Laptop,3,3,3,Rarely,Weak signal,Evening,Junior,Poor coverage in study areas
+925,Trinity Center,Laptop,3,3,4,Often,Weak signal,Morning,Senior,Signal is weak in some areas
+926,Cuvilly,Laptop,2,4,2,Often,Weak signal,Afternoon,Senior,
+927,Main,Laptop,5,4,4,Rarely,Weak signal,Afternoon,Senior,Poor coverage in study areas
+928,Main,Laptop,4,5,5,Never,None,Afternoon,Senior,No major issues
+929,Paden,Laptop,2,4,3,Rarely,Weak signal,Morning,Sophomore,Poor coverage in study areas
+930,Trinity Center,Laptop,4,5,4,Never,None,Afternoon,Junior,No major issues
+931,Kerby,Phone,3,2,3,Always,Slow connection,Morning,Sophomore,Slow during busy hours
+932,Cuvilly,Phone,4,4,4,Never,None,Morning,Senior,
+933,Paden,Phone,2,2,2,Often,Weak signal,Afternoon,Sophomore,Signal is weak in some areas
+934,Paden,Phone,3,4,4,Rarely,Weak signal,Evening,Sophomore,
+935,Paden,Laptop,2,3,3,Sometimes,Slow connection,Evening,Sophomore,Video calls lag
+936,Main,Laptop,5,5,4,Never,None,Afternoon,Junior,Connection works well
+937,Paden,Phone,5,5,4,Never,None,Afternoon,First year,Connection works well
+938,Paden,Phone,3,4,4,Rarely,Dropped connection,Morning,First year,Connection drops during class
+939,Kerby,Phone,3,2,1,Sometimes,Unable to connect,Evening,Sophomore,Login sometimes fails
+940,Main,Tablet,5,5,5,Often,Unable to connect,Morning,Sophomore,Login sometimes fails
+941,Cuvilly,Tablet,3,4,4,Never,None,Afternoon,First year,No major issues
+942,Trinity Center,Laptop,4,4,3,Sometimes,Unable to connect,Afternoon,Junior,
+943,Main,Phone,4,3,3,Often,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+944,Main,Laptop,3,3,3,Rarely,Slow connection,Afternoon,First year,Pages load slowly
+945,Cuvilly,Laptop,2,5,4,Rarely,Slow connection,Morning,Junior,Video calls lag
+946,Trinity Center,Laptop,4,5,4,Never,None,Afternoon,First year,
+947,Main,Laptop,5,5,5,Never,None,Evening,First year,No major issues
+948,Main,Tablet,4,3,3,Sometimes,Dropped connection,Afternoon,Senior,Need to reconnect often
+949,Cuvilly,Laptop,4,3,3,Sometimes,Dropped connection,Evening,Senior,Connection drops during class
+950,Main,Laptop,3,3,3,Never,None,Afternoon,Junior,No major issues
+951,Trinity Center,Laptop,2,3,1,Often,Unable to connect,Afternoon,Graduate,
+952,Kerby,Tablet,5,5,5,Never,None,Afternoon,Junior,No major issues
+953,Kerby,Laptop,2,2,2,Always,Weak signal,Afternoon,Junior,Signal is weak in some areas
+954,Kerby,Tablet,3,4,4,Rarely,Slow connection,Evening,Junior,Slow during busy hours
+955,Main,Laptop,5,4,3,Rarely,Weak signal,Evening,Senior,Signal is weak in some areas
+956,Main,Laptop,4,5,4,Rarely,Dropped connection,Afternoon,First year,Connection drops during class
+957,Cuvilly,Phone,1,2,1,Often,Slow connection,Morning,Sophomore,Pages load slowly
+958,Cuvilly,Laptop,3,3,4,Sometimes,Weak signal,Evening,First year,Signal is weak in some areas
+959,Main,Laptop,2,1,1,Always,Slow connection,Evening,Senior,Video calls lag
+960,Cuvilly,Phone,2,3,3,Sometimes,Dropped connection,Evening,Graduate,
+961,Main,Phone,4,4,5,Rarely,Slow connection,Afternoon,Junior,Slow during busy hours
+962,Trinity Center,Laptop,5,4,5,Never,None,Morning,Junior,Connection works well
+963,Trinity Center,Phone,5,5,5,Rarely,Weak signal,Afternoon,Graduate,Signal is weak in some areas
+964,Kerby,Laptop,4,5,5,Rarely,Weak signal,Afternoon,Graduate,Signal is weak in some areas
+965,Trinity Center,Phone,3,4,2,Never,None,Afternoon,First year,
+966,Kerby,Phone,2,3,2,Sometimes,Dropped connection,Afternoon,Junior,Need to reconnect often
+967,Cuvilly,Laptop,1,2,2,Sometimes,Weak signal,Morning,Graduate,Poor coverage in study areas
+968,Cuvilly,Phone,3,3,3,Sometimes,Weak signal,Morning,Senior,Signal is weak in some areas
+969,Trinity Center,Phone,3,5,5,Rarely,Weak signal,Morning,Senior,Poor coverage in study areas
+970,Main,Laptop,3,4,4,Sometimes,Weak signal,Evening,Senior,Signal is weak in some areas
+971,Paden,Phone,2,3,2,Often,Unable to connect,Afternoon,Junior,Sometimes cannot join the network
+972,Paden,Phone,3,2,3,Sometimes,Unable to connect,Evening,Senior,Sometimes cannot join the network
+973,Main,Laptop,4,3,3,Often,Slow connection,Morning,First year,Pages load slowly
+974,Kerby,Phone,5,3,4,Often,Slow connection,Afternoon,Sophomore,Slow during busy hours
+975,Paden,Phone,1,1,1,Often,Weak signal,Afternoon,First year,Poor coverage in study areas
+976,Main,Laptop,5,5,5,Never,None,Afternoon,Graduate,No major issues
+977,Paden,Laptop,5,5,5,Never,None,Evening,Senior,
+978,Trinity Center,Laptop,3,2,3,Often,Unable to connect,Evening,First year,Login sometimes fails
+979,Main,Laptop,4,3,4,Sometimes,Dropped connection,Afternoon,Junior,Need to reconnect often
+980,Paden,Phone,4,4,4,Sometimes,Weak signal,Morning,First year,
+981,Main,Laptop,5,5,5,Rarely,Weak signal,Afternoon,First year,Poor coverage in study areas
+982,Paden,Laptop,2,3,3,Sometimes,Dropped connection,Evening,First year,Need to reconnect often
+983,Main,Laptop,4,4,3,Never,None,Morning,First year,
+984,Main,Tablet,4,4,4,Rarely,Slow connection,Morning,Junior,Pages load slowly
+985,Paden,Laptop,3,4,4,Never,None,Afternoon,Junior,
+986,Cuvilly,Laptop,1,2,2,Always,Weak signal,Afternoon,Junior,Poor coverage in study areas
+987,Trinity Center,Phone,2,3,3,Rarely,Weak signal,Morning,First year,Signal is weak in some areas
+988,Paden,Laptop,4,3,3,Often,Slow connection,Morning,Senior,Slow during busy hours
+989,Cuvilly,Laptop,3,2,3,Sometimes,Slow connection,Morning,First year,Pages load slowly
+990,Paden,Laptop,3,3,2,Rarely,Dropped connection,Afternoon,Senior,Need to reconnect often
+991,Cuvilly,Laptop,2,2,1,Always,Slow connection,Morning,Junior,Pages load slowly
+992,Cuvilly,Laptop,2,1,1,Always,Slow connection,Evening,Junior,Video calls lag
+993,Cuvilly,Laptop,2,1,1,Often,Dropped connection,Afternoon,Senior,Connection drops during class
+994,Main,Phone,3,3,3,Rarely,Weak signal,Morning,Senior,
+995,Kerby,Phone,2,3,3,Often,Dropped connection,Afternoon,Sophomore,Need to reconnect often
+996,Paden,Laptop,4,3,2,Always,Dropped connection,Afternoon,Junior,
+997,Main,Laptop,3,4,3,Rarely,Dropped connection,Evening,First year,Connection drops during class
+998,Trinity Center,Phone,4,3,3,Sometimes,Dropped connection,Evening,Senior,Connection drops during class
+999,Kerby,Laptop,2,4,3,Sometimes,Slow connection,Afternoon,Senior,Pages load slowly
+1000,Paden,Phone,3,2,4,Always,Unable to connect,Evening,Senior,

@@ -1,0 +1,61 @@
+# Dashboard change history
+
+## Current baseline - October 25, 2026
+
+This project began before Git was initialized. The entries below are a
+retrospective record from the development conversation, in request order.
+They are not historical Git commits or independently restorable snapshots.
+The initial Git commit preserves the complete current implementation.
+
+### Changes before version tracking
+
+1. Opened the existing Campus Wi-Fi Reliability Analytics Streamlit dashboard
+   in `app.py`, using the provided survey CSV. Installed project dependencies
+   in `.venv`. The separate `wifi sat.capstone` script expects signal/network
+   columns missing from the survey dataset and is retained as a legacy artifact.
+2. Diversified charts: retained grouped speed/reliability bars, replaced the
+   satisfaction histogram with a box plot by location, replaced device bars
+   with a donut chart, and added a location/time satisfaction heatmap.
+3. Applied a soft-to-deep purple and yellow chart palette.
+4. Replaced chart colors with the exact requested palette: `#e5d9f2`,
+   `#f5efff`, `#cdc1ff`, `#a594f9`, and `#7371fc`.
+5. Removed the heatmap's time-period and campus-location axis titles while
+   retaining category tick labels.
+6. Moved location, device, and time filters from the sidebar to a three-column
+   row above the summary metrics. Confirmed filtering still works.
+7. Added matching lavender/periwinkle backgrounds and accents to metric cards.
+8. Styled the full dashboard with a gradient background, hero header, filter
+   panel, chart cards, data preview, consistent chart styling, and responsive
+   spacing. Updated Streamlit sizing calls to `width="stretch"`.
+9. Added yellow accents to the hero, badge, selected filter tags, focus styles,
+   and selected metric borders.
+10. Styled chart legends, axes, annotations, tooltips, trace outlines, and
+    heatmap spacing for readability.
+11. Added lavender graph borders and dark purple chart backgrounds; changed
+    legends, axes, and donut labels to white. Kept heatmap cell values dark
+    against their light fills.
+12. Applied DotGothic16 headings and Space Mono text/chart fonts using Google
+    Fonts. Loading those fonts requires browser internet access.
+13. Added larger graph headings in dark panels with yellow borders.
+14. Reverted step 13 at the user's request, restoring ordinary graph
+    subheadings while keeping the other styling.
+
+### Version tracking setup
+
+- Prepared local Git tracking and this retrospective changelog.
+- Excluded virtual environments, secrets, caches, logs, and generated HTML.
+- Added contributor instructions to document and commit future dashboard
+  changes, including user-requested reversals.
+- Connected remote: `https://github.com/butlerna-lab/itec499-wifi-dashboard.git`.
+- Prepared the initial commit on `main` with project-local Git author identity
+  `butlerna-lab <butlerna-lab@users.noreply.github.com>`.
+- Verification: Streamlit AppTest rendered all four charts and four metrics;
+  combined location/device/time filters rendered without exceptions.
+- Reviewed staged files and ignore rules; secrets, virtual environments, and
+  local caches remain excluded.
+
+## Future changes
+
+Add a dated entry here for each dashboard change, recording what changed and
+how it was verified. Git commits provide the actual restorable snapshots from
+repository creation onward.

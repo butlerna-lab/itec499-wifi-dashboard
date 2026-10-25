@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+.pytest_cache/
+
+# Local PowerShell cache and generated exports
+Microsoft/
+wifi_survey_dashboard.html
+*.log
