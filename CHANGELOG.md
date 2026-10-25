@@ -164,3 +164,12 @@ repository creation onward.
 - Verification: compared Python ASTs to confirm the only application-code
   addition loads CSS; Streamlit AppTest rendered four charts, four metrics,
   all 750 comments, and combined filters without exceptions.
+
+## October 25, 2026 - Subtle animated arcade background
+
+- Added low-opacity purple pixel robots facing off with yellow beam accents
+  and gently flying purple stars behind dashboard panels.
+- Decorations ignore pointer input, use no external assets, and stop animating
+  for reduced-motion preferences. Lowered their visibility on small screens.
+- Preserved data, titles, subtitles, chart logic, and filter behavior.
+- Verification: dashboard render check passed with all four charts.
