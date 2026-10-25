@@ -117,3 +117,9 @@ repository creation onward.
   identifies its location and blanks remain omitted.
 - Verification: Streamlit AppTest checked all 750 nonblank comments, single
   location selection, and changing the main location filter without errors.
+
+## October 25, 2026 - Plain comment text
+
+- Removed numbering and location prefixes from each displayed comment.
+- Kept the location dropdown and main dashboard filters unchanged.
+- Verification: Python syntax checked; comments still render as plain text.

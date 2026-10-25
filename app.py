@@ -369,8 +369,8 @@ with st.container(border=True):
         st.info("No comments are available for the selected filters.")
     else:
         with st.container(height=320):
-            for number, (_, response) in enumerate(comments.iterrows(), start=1):
-                st.text(f"{number}. [{response['location']}] {response['comment']}")
+            for comment in comments["comment"]:
+                st.text(comment)
 
 with st.expander("Preview survey fields (comments are not shown)"):
     st.dataframe(
