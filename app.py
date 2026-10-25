@@ -308,9 +308,15 @@ with device_chart, st.container(border=True):
         px.pie(
             device_counts,
             names="device_type",
+            color="device_type",
             values="responses",
             hole=0.5,
-            color_discrete_map=dict(zip(sorted(survey["device_type"].dropna().unique()), CHART_COLORS)),
+            color_discrete_map={
+                device: "#f2cf66" if count == device_counts["responses"].max() else CHART_COLORS[index % len(CHART_COLORS)]
+                for index, (device, count) in enumerate(
+                    device_counts[["device_type", "responses"]].itertuples(index=False, name=None)
+                )
+            },
             labels={"device_type": "Device type", "responses": "Responses"},
         ).update_traces(textinfo="percent+label", textfont_color="#ffffff", marker_line_color="#f5efff", marker_line_width=2),
         width="stretch",

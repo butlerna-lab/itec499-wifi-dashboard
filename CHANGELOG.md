@@ -135,3 +135,12 @@ repository creation onward.
 - Disabled horizontal/vertical axis grid lines and zero lines across graphs.
 - Preserved axis labels, tick labels, and graph borders.
 - Verification: Python syntax checked; shared chart styling covers both axes.
+
+## October 25, 2026 - Highlight largest device share
+
+- Highlighted the highest device response percentage in contrasting yellow;
+  other slices use the lavender palette. The highlight follows active filters
+  and includes all tied leaders.
+- Explicitly bound pie colors to device categories to apply the color map.
+- Verification: Streamlit AppTest confirmed the leading yellow slice and
+  successful rendering after a device filter selection.
