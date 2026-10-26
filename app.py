@@ -425,6 +425,7 @@ with st.expander("Preview survey fields (comments are not shown)"):
 
 st.markdown(
     '<p style="color: #ffffff; font-size: 0.85rem;">'
+    'For data privacy reasons, data was generated. '
     'This dashboard uses generated survey data for demonstration only. '
     'Results do not represent actual student reports or measured campus Wi-Fi performance '
     'and cannot establish causation.</p>',

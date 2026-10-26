@@ -408,3 +408,8 @@ repository creation onward.
 
 - Changed the footer wording to "generated survey data" while retaining the
   demonstration-only disclosure. Verification: Python syntax checked.
+
+## October 25, 2026 - Data privacy footer note
+
+- Added the requested statement: "For data privacy reasons, data was generated."
+- Retained the demonstration-only disclosure. Python syntax verified.
