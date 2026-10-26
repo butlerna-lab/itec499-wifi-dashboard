@@ -343,3 +343,9 @@ repository creation onward.
 
 - Reversed the last hover update, disabling hover labels on all graphs again.
 - Verification: Python syntax checked; restored the previous shared hover settings.
+
+## October 25, 2026 - White chart glow on hover
+
+- Added a soft white frame glow when hovering over any chart.
+- Kept data hover labels disabled; respected reduced-motion preferences.
+- Verification: checked the shared chart hover selector and CSS declarations.

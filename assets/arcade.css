@@ -186,3 +186,16 @@
     letter-spacing: .04em;
     box-shadow: 2px 3px 0 #211741;
 }
+
+/* Highlight the chart frame without enabling data hover labels. */
+[data-testid="stPlotlyChart"] {
+    transition: box-shadow 180ms ease, border-color 180ms ease;
+}
+[data-testid="stPlotlyChart"]:hover {
+    border-color: #ffffff;
+    box-shadow: 0 0 8px #ffffff80, 0 0 22px #ffffff40,
+                inset 0 0 0 4px #211741;
+}
+@media (prefers-reduced-motion: reduce) {
+    [data-testid="stPlotlyChart"] {transition: none;}
+}
