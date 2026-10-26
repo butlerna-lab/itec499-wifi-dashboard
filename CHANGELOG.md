@@ -424,3 +424,9 @@ repository creation onward.
 
 - Removed Campus location beneath the satisfaction box plot; location tick
   labels and data remain unchanged. Python syntax verified.
+
+## October 25, 2026 - Yellow box plot whiskers
+
+- Changed box plot lines to yellow, including whiskers, caps, median, and
+  box outlines (Plotly uses one shared line color). Retained lavender fills.
+- Verification: Python syntax checked.

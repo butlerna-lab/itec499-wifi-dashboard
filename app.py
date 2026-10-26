@@ -164,7 +164,7 @@ def render_chart(figure, **kwargs):
             trace.update(marker_line_color="#e5d9f2", marker_line_width=1,
                          hovertemplate="<b>%{x}</b><br>%{y:.2f} / 5<extra></extra>")
         elif trace.type == "box":
-            trace.update(line=dict(color="#a594f9", width=2), fillcolor="#cdc1ff",
+            trace.update(line=dict(color="#f2cf66", width=2), fillcolor="#cdc1ff",
                          hovertemplate="<b>%{x}</b><br>%{y} / 5<extra></extra>")
         elif trace.type == "pie":
             trace.update(textfont=dict(color=light, size=13), textposition="outside",
