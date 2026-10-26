@@ -391,9 +391,18 @@ def render_deeper_chart(figure, *, key):
         template="campus", paper_bgcolor="#242344", plot_bgcolor="#242344",
         font=dict(family="Space Mono, monospace", color="#ffffff", size=12),
         height=440, margin=dict(l=45, r=30, t=80, b=50),
-        legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.03, x=0,
-                    font=dict(color="#ffffff")),
-        coloraxis_colorbar=dict(tickfont=dict(color="#ffffff"), title_font_color="#ffffff"),
+        legend=dict(
+            title_text="", orientation="h", yanchor="bottom", y=1.03, x=0,
+            font=dict(family="Space Mono, monospace", color="#ffffff", size=13),
+            title=dict(font=dict(color="#ffffff", size=13)),
+            bgcolor="#313056", bordercolor="#9694f9", borderwidth=1,
+            itemsizing="constant",
+        ),
+        coloraxis_colorbar=dict(
+            tickfont=dict(color="#ffffff", size=12),
+            title=dict(font=dict(color="#ffffff", size=13)),
+            outlinewidth=1, outlinecolor="#9694f9", thickness=14,
+        ),
         hovermode=False,
     )
     figure.update_xaxes(showgrid=False, zeroline=False, tickfont_color="#ffffff", title_font_color="#ffffff")

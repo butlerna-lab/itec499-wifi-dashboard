@@ -616,3 +616,12 @@ repository creation onward.
   rendered charts, repeat renders, and combined filter changes.
 - Verification: all ten tests passed, including Streamlit AppTest with no
   duplicate element IDs or rendering exceptions.
+
+## October 25, 2026 - Consistent deeper-analysis legends
+
+- Matched deeper-chart legends to upper charts: purple panels, lavender
+  outlines, white 13px Space Mono labels, and constant-size legend symbols.
+- Matched heatmap colorbar typography, outline, and thickness without changing
+  correlation ranges or ticks. Preserved unique keys and data.
+- Verification: Streamlit AppTest rendered without errors and checked legend
+  background/border styling on deeper charts.
