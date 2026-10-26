@@ -10,8 +10,7 @@ import streamlit as st
 from utils.data_loader import load_survey
 from analysis.survey_analysis import analyze_frame
 from utils.analysis import (
-    correlation_analysis, issue_frequency_by_location,
-    satisfaction_by_device, regression_analysis, FREQUENCIES,
+    correlation_analysis, regression_analysis,
 )
 
 
@@ -420,8 +419,8 @@ with st.container(border=True, key="analysis-panel"):
     st.subheader("Explore the survey results")
     st.caption("A closer look at the generated responses in your current selection.")
     locations, correlations, frequent_issues, devices, issues = analyze_frame(filtered)
-    location_tab, correlation_tab, device_tab, issue_tab = st.tabs(
-        ["Location averages", "Rating relationships", "Device satisfaction", "Connection issues"]
+    location_tab, correlation_tab, device_tab, issue_tab, regression_tab = st.tabs(
+        ["Location averages", "Rating relationships", "Device satisfaction", "Connection issues", "Regression analysis"]
     )
     with location_tab:
         st.subheader("Responses and satisfaction by location")
@@ -531,70 +530,8 @@ with st.container(border=True, key="analysis-panel"):
             st.caption("Each location totals 100% of responses with a known issue type. None means no issue; blank issue types are excluded.")
         st.caption("Missing ratings are left unfilled. Averages use available ratings; correlation pairs may use different numbers of responses.")
 
-with st.container(border=True, key="deeper-analysis"):
-    st.subheader("A deeper look at Wi-Fi experiences")
-    st.caption(
-        "These analyses use synthetic, generated survey data and your current filters. "
-        "Relationships describe this demonstration dataset and do not prove causation."
-    )
-    st.caption(f"Selected sample: {len(filtered):,} responses. Missing or invalid ratings are never filled in.")
-    corr_view, frequency_view, satisfaction_view, regression_view = st.tabs(
-        ["Correlation heatmap", "Issue frequency by location", "Satisfaction by device", "Regression analysis"]
-    )
-    with corr_view:
-        matrix, pair_counts = correlation_analysis(filtered)
-        names = {"speed_rating": "Speed", "reliability_rating": "Reliability", "satisfaction_rating": "Satisfaction"}
-        readable = matrix.rename(index=names, columns=names)
-        if matrix.notna().any().any():
-            render_deeper_chart(px.imshow(
-                readable, text_auto=".2f", aspect="auto", zmin=-1, zmax=1,
-                color_continuous_scale=["#030311", "#7371fc", "#e0dffe"],
-                labels={"color": "Pearson r"},
-            ).update_traces(textfont=dict(color="#ffffff", shadow="auto")), key="deeper_correlation_heatmap")
-        else:
-            st.info("There are too few paired ratings or no variation to show correlations. Each pair needs at least three valid responses.")
-        st.caption("Near +1 means ratings tend to rise together; near -1 means they move in opposite directions. Near zero means little straight-line relationship. Blank cells cannot be estimated.")
-        st.dataframe(pair_counts.rename(index=names, columns=names), width="stretch")
-        st.caption("The table shows valid paired ratings for each cell. Ratings are ordinal, so Pearson correlation is a descriptive approximation.")
-        pair = matrix.loc[["speed_rating", "reliability_rating"], "satisfaction_rating"].dropna()
-        if not pair.empty:
-            strongest = pair.abs().idxmax()
-            st.caption(f"In this selection, {names[strongest].lower()} has the stronger available link with satisfaction: r = {pair[strongest]:.2f}, based on {pair_counts.loc[strongest, 'satisfaction_rating']:,} paired ratings. This is an association, not a cause.")
-    with frequency_view:
-        frequencies = issue_frequency_by_location(filtered)
-        usable = frequencies.loc[frequencies["n"].gt(0)]
-        if usable.empty:
-            st.info("No recognized issue frequencies are available for this selection.")
-        else:
-            render_deeper_chart(px.bar(
-                usable, x="location", y="percentage", color="frequency", barmode="stack",
-                category_orders={"frequency": FREQUENCIES},
-                color_discrete_map=dict(zip(FREQUENCIES, ["#e0dffe", "#9694f9", "#7371fc", "#313078", "#F6DE95"])),
-                range_y=[0, 100], labels={"location": "", "percentage": "%", "frequency": ""},
-            ), key="location_issue_frequency")
-            frequent_by_location = usable.loc[usable["frequency"].isin(["Often", "Always"])].groupby("location")["percentage"].sum()
-            leader = frequent_by_location.idxmax()
-            st.caption(f"{leader} has the highest share of Often or Always responses in this selection: {frequent_by_location[leader]:.1f}%. Small groups can shift this comparison considerably.")
-        st.dataframe(frequencies[["location", "n", "excluded"]].drop_duplicates().rename(
-            columns={"location": "Location", "n": "Known frequencies", "excluded": "Missing or unrecognized"}
-        ), hide_index=True, width="stretch")
-        st.caption("Each bar totals 100% of known frequency responses at that location. Missing or unrecognized frequencies are excluded from the denominator.")
-    with satisfaction_view:
-        device_summary = satisfaction_by_device(filtered)
-        usable_devices = device_summary.loc[device_summary["n"].gt(0)]
-        if usable_devices.empty:
-            st.info("No valid satisfaction ratings are available by device.")
-        else:
-            render_deeper_chart(px.bar(
-                usable_devices, x="device_type", y="mean", color="device_type", text="n",
-                color_discrete_map={"Laptop": "#e0dffe", "Phone": "#7371fc", "Tablet": "#151452"},
-                range_y=[0, 5], labels={"device_type": "", "mean": "Average satisfaction"},
-            ).update_traces(texttemplate="n=%{text}", textposition="outside", cliponaxis=False,
-                            textfont_color="#ffffff"), key="deeper_device_satisfaction")
-            best = usable_devices.loc[usable_devices["mean"].idxmax()]
-            st.caption(f"{best['device_type']} has the highest average here: {best['mean']:.2f} out of 5, from {int(best['n']):,} ratings. Device groups differ in size, so this does not show that the device caused the rating.")
-        st.dataframe(device_summary.rename(columns={"device_type": "Device", "responses": "Responses", "n": "Valid ratings", "mean": "Average satisfaction"}), hide_index=True, width="stretch")
-    with regression_view:
+    with regression_tab:
+        st.caption("This model uses synthetic, generated survey data. Relationships do not prove causation.")
         model = regression_analysis(filtered)
         st.caption(f"Model sample: {model['n']:,} complete responses; {model['excluded']:,} excluded for missing or invalid ratings.")
         if not model["ok"]:

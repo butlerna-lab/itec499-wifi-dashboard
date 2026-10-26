@@ -24,7 +24,7 @@ class ChartIdentityTests(unittest.TestCase):
             if isinstance(node.func, ast.Attribute) and isinstance(node.func.value, ast.Name) and node.func.value.id == "st" and node.func.attr == "plotly_chart":
                 direct_calls.append(node)
                 self.assertTrue(any(kw.arg == "key" for kw in node.keywords))
-        self.assertEqual(len(keys), 12)
+        self.assertEqual(len(keys), 9)
         self.assertEqual(len(set(keys)), len(keys))
         self.assertEqual(len(direct_calls), 2)
 
@@ -32,9 +32,9 @@ class ChartIdentityTests(unittest.TestCase):
         app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=45).run()
         self.assertFalse(app.exception, [e.message for e in app.exception])
         charts = app.get("plotly_chart")
-        self.assertEqual(len(charts), 12)
+        self.assertEqual(len(charts), 9)
         original_ids = {chart.proto.id for chart in charts}
-        self.assertEqual(len(original_ids), 12)
+        self.assertEqual(len(original_ids), 9)
         self.assertTrue(all(not chart.proto.id.endswith("-None") for chart in charts))
         app.run()
         self.assertFalse(app.exception, [e.message for e in app.exception])
@@ -44,7 +44,7 @@ class ChartIdentityTests(unittest.TestCase):
         app.run()
         self.assertFalse(app.exception, [e.message for e in app.exception])
         filtered_ids = [chart.proto.id for chart in app.get("plotly_chart")]
-        self.assertEqual(len(filtered_ids), 12)
+        self.assertEqual(len(filtered_ids), 9)
         self.assertEqual(len(set(filtered_ids)), len(filtered_ids))
         self.assertEqual({i.rsplit("-", 1)[-1] for i in filtered_ids},
                          {i.rsplit("-", 1)[-1] for i in original_ids})

@@ -625,3 +625,14 @@ repository creation onward.
   correlation ranges or ticks. Preserved unique keys and data.
 - Verification: Streamlit AppTest rendered without errors and checked legend
   background/border styling on deeper charts.
+
+## October 26, 2026 - Consolidate analysis sections
+
+- Removed the separate A deeper look at Wi-Fi experiences section and its
+  three extra comparison charts; retained the existing Explore results visuals.
+- Moved regression intact into a fifth Explore the survey results tab, keeping
+  sample sizes, filter linkage, synthetic-data disclosure, and noncausal caveats.
+- Removed unused section CSS/imports and adjusted chart identity expectations
+  to the nine remaining charts, preserving their stable keys.
+- Verification: Streamlit AppTest confirmed five tabs, regression placement,
+  nine charts, and no rendering exceptions; complete test suite run below.
