@@ -312,3 +312,9 @@ repository creation onward.
   purple captions/comment text for contrast and existing purple location badges.
 - Verification: Streamlit AppTest rendered the three comment summaries without
   exceptions. Chart styling and data unchanged.
+
+## October 25, 2026 - Translucent yellow comments backdrop
+
+- Set comments backgrounds to yellow at 20% opacity; restored white text for
+  contrast against the resulting dark background and kept text fully opaque.
+- Removed opaque individual comment fills. Verified CSS alpha value.
