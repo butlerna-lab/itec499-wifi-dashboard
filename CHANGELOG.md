@@ -456,3 +456,8 @@ repository creation onward.
 
 - Changed average speed bars to Periwinkle (`#CDC1FF`) from the chosen palette.
 - Verification: Python syntax checked; ratings and reliability color unchanged.
+
+## October 25, 2026 - Richer periwinkle speed bars
+
+- Deepened average speed bars from `#CDC1FF` to `#A594F9`.
+- Verification: Python syntax checked; chart values unchanged.
