@@ -331,3 +331,10 @@ repository creation onward.
 - Removed yellow comment-margin accents and restored the original purple
   comment cards. Existing location badges and general section borders retained.
 - Verification: confirmed the yellow comment-margin CSS override was removed.
+
+## October 25, 2026 - Restore interactive graph hovering
+
+- Re-enabled hover details on all graphs using the existing styled tooltips.
+- Preserved chart values, filters, labels, and colors.
+- Verification: Streamlit AppTest rendered all four charts and checked that
+  hover mode and each trace's tooltip template are enabled.
