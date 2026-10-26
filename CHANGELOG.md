@@ -430,3 +430,8 @@ repository creation onward.
 - Changed box plot lines to yellow, including whiskers, caps, median, and
   box outlines (Plotly uses one shared line color). Retained lavender fills.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Revert yellow box plot lines
+
+- Restored the previous purple whiskers, caps, outlines, and median lines.
+- Verification: Python syntax checked; data and fills unchanged.
