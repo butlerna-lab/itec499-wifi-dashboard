@@ -525,3 +525,11 @@ repository creation onward.
 - Verification: compared application ASTs (excluding presentation keys/icon)
   to confirm content/calculations unchanged; Streamlit AppTest checked four
   charts/four metrics, top-three comments, location selection, and combined filters.
+
+## October 25, 2026 - Remove parenthetical dashboard wording
+
+- Removed parenthesized wording from chart descriptions, comment introduction,
+  and the survey-preview label. Displayed comment percentages without parentheses
+  so statistics remain available. Source comment content unchanged.
+- Verification: Streamlit AppTest rendered without exceptions and checked
+  captions/expander labels contain no parentheses.

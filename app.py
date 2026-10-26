@@ -275,7 +275,7 @@ location_summary = (
 )
 with left_chart, st.container(border=True, key="speed-panel"):
     st.subheader("Speed and reliability by location")
-    st.caption("Average student ratings of Wi-Fi speed and reliability at each campus location (1-5).")
+    st.caption("Average student ratings of Wi-Fi speed and reliability at each campus location.")
     render_chart(
         px.bar(
             location_summary,
@@ -351,7 +351,7 @@ with device_chart, st.container(border=True, key="device-panel"):
 
 with time_chart, st.container(border=True, key="heatmap-panel"):
     st.subheader("Satisfaction by location and time period")
-    st.caption("Each cell shows the average rating (1-5). Lighter purple indicates higher satisfaction; deeper purple indicates lower satisfaction. Blank cells have no valid ratings.")
+    st.caption("Each cell shows the average rating. Lighter purple indicates higher satisfaction; deeper purple indicates lower satisfaction. Blank cells have no valid ratings.")
     satisfaction_grid = filtered.pivot_table(
         index="location",
         columns="time_period",
@@ -385,7 +385,7 @@ with st.container(border=True, key="student-comments"):
         unsafe_allow_html=True,
     )
     st.caption(
-        "The three most common comments are shown for the chosen location (or fewer if unavailable). "
+        "The three most common comments are shown for the chosen location. "
         "Percentages show how often each comment appears among the submitted comments for the selected location and filters."
     )
     comment_location = st.selectbox(
@@ -413,10 +413,10 @@ with st.container(border=True, key="student-comments"):
                     st.text(comment)
                     st.caption(
                         f"{count:,} of {len(location_comments):,} comments "
-                        f"({count / len(location_comments):.1%})."
+                        f"- {count / len(location_comments):.1%}."
                     )
 
-with st.expander("Preview survey fields (comments are not shown)"):
+with st.expander("Preview survey fields"):
     st.dataframe(
         filtered.drop(columns=["comments"], errors="ignore"),
         width="stretch",
