@@ -258,3 +258,59 @@
 [data-testid="stCaptionContainer"] p {
     font-size: calc(10px + 2.5pt) !important;
 }
+
+/* Final spacing and control polish; retain the established arcade palette. */
+.block-container {padding-bottom: 3.5rem;}
+.dashboard-hero {margin-bottom: 24px;}
+.dashboard-hero p {max-width: 64ch; line-height: 1.75;}
+.dashboard-hero .eyebrow {line-height: 1.7;}
+:is(.st-key-speed-panel, .st-key-satisfaction-panel,
+    .st-key-device-panel, .st-key-heatmap-panel) h3 {
+    min-height: 3.5rem;
+    line-height: 1.4;
+    margin-bottom: 0;
+}
+:is(.st-key-speed-panel, .st-key-satisfaction-panel,
+    .st-key-device-panel, .st-key-heatmap-panel) [data-testid="stCaptionContainer"] {
+    min-height: 4.1rem;
+    line-height: 1.65;
+}
+[data-testid="stWidgetLabel"] {margin-bottom: 6px;}
+[data-baseweb="select"] > div {transition: border-color 150ms ease;}
+[data-baseweb="select"]:hover > div {border-color: #f2cf66 !important;}
+[data-baseweb="popover"] [role="listbox"] {border: 1px solid #9694f9;}
+[data-testid="stMetricLabel"] {line-height: 1.5;}
+[data-testid="stMetricValue"] {font-variant-numeric: tabular-nums;}
+.st-key-student-comments [data-testid="stText"] {
+    padding: 14px 18px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+.st-key-student-comments [data-testid="stCaptionContainer"] p {line-height: 1.75;}
+[data-testid="stExpander"] summary {padding: 14px 16px;}
+[data-testid="stExpander"] summary:hover {background: #9694f914;}
+/* Keep the white hover glow available to keyboard users on chart controls. */
+[data-testid="stPlotlyChart"]:focus-within {
+    border-color: #ffffff;
+    box-shadow: 0 0 8px #ffffff80, 0 0 22px #ffffff40;
+}
+@media (max-width: 850px) {
+    .dashboard-hero {padding-right: 100px;}
+    .dashboard-hero::after {right: 28px;}
+    [data-testid="stMetricValue"] {font-size: clamp(1.35rem, 3vw, 2rem);}
+}
+@media (max-width: 640px) {
+    .dashboard-hero {padding: 22px 18px;}
+    .dashboard-hero h1 {font-size: 1.7rem;}
+    .dashboard-hero .eyebrow {letter-spacing: .07em;}
+    :is(.st-key-speed-panel, .st-key-satisfaction-panel,
+        .st-key-device-panel, .st-key-heatmap-panel) h3,
+    :is(.st-key-speed-panel, .st-key-satisfaction-panel,
+        .st-key-device-panel, .st-key-heatmap-panel) [data-testid="stCaptionContainer"] {
+        min-height: 0;
+    }
+    [data-testid="stPlotlyChart"] {padding: 3px;}
+}
+@media (prefers-reduced-motion: reduce) {
+    [data-baseweb="select"] > div {transition: none;}
+}

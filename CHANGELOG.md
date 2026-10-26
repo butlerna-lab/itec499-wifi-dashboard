@@ -515,3 +515,13 @@ repository creation onward.
 
 - Increased description/caption font size from 10px by 2.5pt (about 13.33px).
 - Verification: checked scoped caption CSS; titles and chart labels unchanged.
+
+## October 25, 2026 - Dashboard polish
+
+- Refined chart heading/caption alignment, hero spacing, comment padding,
+  dropdown hover/focus states, metric numerals, and small-screen typography.
+- Added keyboard focus glow for charts and corrected the misencoded page icon.
+- Preserved current colors, wording, data, disabled tooltips, and animations.
+- Verification: compared application ASTs (excluding presentation keys/icon)
+  to confirm content/calculations unchanged; Streamlit AppTest checked four
+  charts/four metrics, top-three comments, location selection, and combined filters.

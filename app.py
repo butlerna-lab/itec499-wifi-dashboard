@@ -17,7 +17,7 @@ RATING_COLORS = ["#030311", "#090924", "#212052", "#7371fc", "#e0dffe"]
 
 st.set_page_config(
     page_title="Campus Wi-Fi Reliability Analytics",
-    page_icon="📶",
+    page_icon="\U0001f4f6",
     layout="wide",
 )
 
@@ -273,7 +273,7 @@ location_summary = (
         value_name="average_rating",
     )
 )
-with left_chart, st.container(border=True):
+with left_chart, st.container(border=True, key="speed-panel"):
     st.subheader("Speed and reliability by location")
     st.caption("Average student ratings of Wi-Fi speed and reliability at each campus location (1-5).")
     render_chart(
@@ -301,7 +301,7 @@ with left_chart, st.container(border=True):
         theme=None,
     )
 
-with right_chart, st.container(border=True):
+with right_chart, st.container(border=True, key="satisfaction-panel"):
     st.subheader("Satisfaction spread by location")
     st.caption("Boxes show the middle half of ratings; the center line is the median.")
     render_chart(
@@ -328,7 +328,7 @@ device_counts = (
     .rename_axis("device_type")
     .reset_index(name="responses")
 )
-with device_chart, st.container(border=True):
+with device_chart, st.container(border=True, key="device-panel"):
     st.subheader("Share of responses by device type")
     st.caption("Each slice shows the percentage of survey responses for a device type. Percentages reflect the currently selected filters.")
     render_chart(
@@ -349,7 +349,7 @@ with device_chart, st.container(border=True):
         theme=None,
     )
 
-with time_chart, st.container(border=True):
+with time_chart, st.container(border=True, key="heatmap-panel"):
     st.subheader("Satisfaction by location and time period")
     st.caption("Each cell shows the average rating (1-5). Lighter purple indicates higher satisfaction; deeper purple indicates lower satisfaction. Blank cells have no valid ratings.")
     satisfaction_grid = filtered.pivot_table(
