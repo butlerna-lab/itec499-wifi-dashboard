@@ -563,3 +563,8 @@ repository creation onward.
 - Verification: Streamlit AppTest checked 1,000 response/rating totals, 3.84
   Trinity Center satisfaction, 0.736 reliability/satisfaction correlation,
   30.6% frequent issues, five chart renders, and combined-filter counts/rates.
+
+## October 25, 2026 - Shorter issue chart axis title
+
+- Removed Responses from the issue bar chart axis title, retaining %.
+- Verification: Python syntax checked; data unchanged.

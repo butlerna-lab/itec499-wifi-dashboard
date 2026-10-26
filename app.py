@@ -443,7 +443,7 @@ with st.container(border=True, key="analysis-panel"):
                         "Slow connection": "#9694f9", "Unable to connect": "#313078",
                         "Weak signal": "#F6DE95",
                     },
-                    labels={"location": "Campus location", "percentage": "Responses %", "issue_type": "Issue type"},
+                    labels={"location": "Campus location", "percentage": "%", "issue_type": "Issue type"},
                     range_y=[0, 100], barmode="stack",
                 ).update_layout(
                     legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.02, x=0),
