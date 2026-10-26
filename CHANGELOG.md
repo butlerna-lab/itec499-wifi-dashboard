@@ -510,3 +510,8 @@ repository creation onward.
 - Reduced description/caption text from the default 14px to 10px (three points
   smaller), preserving titles, chart labels, and content.
 - Verification: checked scoped caption CSS rule.
+
+## October 25, 2026 - Increase description text by 2.5 points
+
+- Increased description/caption font size from 10px by 2.5pt (about 13.33px).
+- Verification: checked scoped caption CSS; titles and chart labels unchanged.

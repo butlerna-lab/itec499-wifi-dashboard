@@ -253,8 +253,8 @@
     display: none;
 }
 
-/* Reduce description/caption text from the usual 14px by three points (4px). */
+/* Description text: 10px plus 2.5 points. */
 [data-testid="stCaptionContainer"],
 [data-testid="stCaptionContainer"] p {
-    font-size: 10px !important;
+    font-size: calc(10px + 2.5pt) !important;
 }
