@@ -504,3 +504,9 @@ repository creation onward.
 
 - Reverted the last placement change; chart descriptions are above graphs again.
 - Verification: Python syntax checked; all four captions restored below headings.
+
+## October 25, 2026 - Smaller description text
+
+- Reduced description/caption text from the default 14px to 10px (three points
+  smaller), preserving titles, chart labels, and content.
+- Verification: checked scoped caption CSS rule.

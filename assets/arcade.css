@@ -252,3 +252,9 @@
 [data-testid="stHeader"] {
     display: none;
 }
+
+/* Reduce description/caption text from the usual 14px by three points (4px). */
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+    font-size: 10px !important;
+}
