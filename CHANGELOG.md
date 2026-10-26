@@ -435,3 +435,9 @@ repository creation onward.
 
 - Restored the previous purple whiskers, caps, outlines, and median lines.
 - Verification: Python syntax checked; data and fills unchanged.
+
+## October 25, 2026 - Explicit scale on top averages
+
+- Changed the three top average values from "/ 5" to "out of 5" for speed,
+  reliability, and satisfaction. Calculations unchanged.
+- Verification: Python syntax checked; confirmed all three metric formats updated.
