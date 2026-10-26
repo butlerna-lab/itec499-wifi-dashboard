@@ -493,3 +493,9 @@ repository creation onward.
 - Left all yellow/gold accents, including reliability bars, untouched.
 - Verification: checked yellow color literals remained identical and Streamlit
   AppTest rendered all four charts and four metrics without errors.
+
+## October 25, 2026 - Chart descriptions below graphs
+
+- Moved all four chart descriptions beneath their graphs, retaining headings
+  above and preserving the wording, data, and filters.
+- Verification: Python syntax and Streamlit four-chart rendering passed.
