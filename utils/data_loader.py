@@ -28,7 +28,7 @@ def load_survey(path: Path) -> pd.DataFrame:
     if not path.is_file():
         raise FileNotFoundError(f"Dataset file does not exist: {path}")
 
-    survey = pd.read_csv(path)
+    survey = pd.read_csv(path, keep_default_na=False, na_values=[""])
     missing_columns = REQUIRED_COLUMNS.difference(survey.columns)
     if missing_columns:
         missing = ", ".join(sorted(missing_columns))

@@ -9,6 +9,11 @@ ROOT = Path(__file__).resolve().parents[1]
 def analyze(source):
     # Preserve the literal issue category "None"; only empty cells are missing.
     df = pd.read_csv(source, keep_default_na=False, na_values=[""])
+    return analyze_frame(df)
+
+
+def analyze_frame(df):
+    """Apply the same analysis to an already-filtered dashboard dataframe."""
     location_analysis = df.groupby("location").agg(
         responses=("response_id", "count"),
         avg_satisfaction=("satisfaction_rating", "mean"),

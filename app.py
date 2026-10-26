@@ -7,6 +7,7 @@ import plotly.io as pio
 import streamlit as st
 
 from utils.data_loader import load_survey
+from analysis.survey_analysis import analyze_frame
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -378,6 +379,80 @@ with time_chart, st.container(border=True, key="heatmap-panel"):
             width="stretch",
             theme=None,
         )
+
+with st.container(border=True, key="analysis-panel"):
+    st.subheader("Explore the survey results")
+    st.caption("A closer look at the generated responses in your current selection.")
+    locations, correlations, frequent_issues, devices, issues = analyze_frame(filtered)
+    location_tab, correlation_tab, device_tab, issue_tab = st.tabs(
+        ["Location averages", "Rating relationships", "Device satisfaction", "Connection issues"]
+    )
+    with location_tab:
+        st.caption("Compare satisfaction and reliability alongside the number of responses behind each location.")
+        st.dataframe(
+            locations.rename(columns={
+                "responses": "Responses",
+                "avg_satisfaction": "Average satisfaction",
+                "avg_reliability": "Average reliability",
+            }).rename_axis("Campus location").style.format({
+                "Responses": "{:,.0f}",
+                "Average satisfaction": "{:.2f}",
+                "Average reliability": "{:.2f}",
+            }, na_rep="Unavailable"),
+            width="stretch",
+        )
+    with correlation_tab:
+        st.caption("Values closer to 1 indicate ratings that tend to rise together. Pearson correlations of generated ratings do not establish cause and effect.")
+        rating_names = {
+            "speed_rating": "Speed",
+            "reliability_rating": "Reliability",
+            "satisfaction_rating": "Satisfaction",
+        }
+        st.dataframe(
+            correlations.rename(index=rating_names, columns=rating_names).style.format(
+                "{:.3f}", na_rep="Unavailable"
+            ),
+            width="stretch",
+        )
+        st.caption("Relationships are unavailable when there are too few paired ratings or a rating has no variation.")
+    with device_tab:
+        st.caption("See average satisfaction for each device, with the number of available ratings to give it context.")
+        st.dataframe(
+            devices.rename(columns={"mean": "Average satisfaction", "count": "Ratings"})
+            .rename_axis("Device type").style.format(
+                {"Average satisfaction": "{:.2f}", "Ratings": "{:,.0f}"}, na_rep="Unavailable"
+            ),
+            width="stretch",
+        )
+    with issue_tab:
+        known_frequencies = filtered["issue_frequency"].dropna()
+        frequent_count = int(known_frequencies.isin(["Often", "Always"]).sum())
+        st.metric("Frequent connection issues", "Unavailable" if known_frequencies.empty else f"{frequent_issues:.1f}%")
+        st.caption(f"{frequent_count:,} of {len(known_frequencies):,} responses with a known issue frequency report problems Often or Always.")
+        if issues.empty:
+            st.info("No issue types are available for this selection.")
+        else:
+            issue_shares = issues.rename_axis("location").reset_index().melt(
+                id_vars="location", var_name="issue_type", value_name="percentage"
+            )
+            render_chart(
+                px.bar(
+                    issue_shares, x="location", y="percentage", color="issue_type",
+                    color_discrete_map={
+                        "None": "#e0dffe", "Dropped connection": "#7371fc",
+                        "Slow connection": "#9694f9", "Unable to connect": "#313078",
+                        "Weak signal": "#F6DE95",
+                    },
+                    labels={"location": "Campus location", "percentage": "Responses %", "issue_type": "Issue type"},
+                    range_y=[0, 100], barmode="stack",
+                ).update_layout(
+                    legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.02, x=0),
+                    margin=dict(t=90),
+                ).update_xaxes(title_text=None),
+                width="stretch", theme=None,
+            )
+            st.caption("Each location totals 100% of responses with a known issue type. None means no issue; blank issue types are excluded.")
+        st.caption("Missing ratings are left unfilled. Averages use available ratings; correlation pairs may use different numbers of responses.")
 
 with st.container(border=True, key="student-comments"):
     st.markdown(

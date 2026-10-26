@@ -551,3 +551,15 @@ repository creation onward.
   denominators and Pearson correlation limitations for generated ordinal data.
 - Verification: counts total 1,000; issue shares sum to 100% before rounding;
   None category retained; frequent-issue share is 30.6%. Source data unchanged.
+
+## October 25, 2026 - Filter-linked descriptive analysis in dashboard
+
+- Integrated location counts/averages, Pearson rating correlations, device
+  satisfaction, frequent-issue percentage, and stacked issue-type percentages
+  in a four-tab analysis section matching the arcade theme.
+- Shared analysis logic between CLI and dashboard. Preserved literal None
+  issue types during dashboard CSV loading so no-issue responses are included.
+- Added generated-data context and missing-value/correlation limitations.
+- Verification: Streamlit AppTest checked 1,000 response/rating totals, 3.84
+  Trinity Center satisfaction, 0.736 reliability/satisfaction correlation,
+  30.6% frequent issues, five chart renders, and combined-filter counts/rates.
