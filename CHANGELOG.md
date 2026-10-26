@@ -484,3 +484,12 @@ repository creation onward.
 - Darkened low and lower-middle heatmap ratings to near-black periwinkle,
   keeping rich/pale periwinkle for higher ratings and the fixed 1-5 scale.
 - Verification: Python syntax checked; rating data unchanged.
+
+## October 25, 2026 - Unified periwinkle theme
+
+- Shifted purple surfaces, charts, badges, decorations, and native theme colors
+  to a consistent periwinkle hue while preserving each color's lightness,
+  saturation, and transparency. Kept neutral text/shadows unchanged.
+- Left all yellow/gold accents, including reliability bars, untouched.
+- Verification: checked yellow color literals remained identical and Streamlit
+  AppTest rendered all four charts and four metrics without errors.

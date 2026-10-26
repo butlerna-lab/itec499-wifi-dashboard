@@ -18,7 +18,7 @@
     last = now;
     const star = document.createElement('span');
     star.setAttribute('aria-hidden', 'true');
-    const color = ['#cdc1ff', '#f2cf66', '#a594f9'][step++ % 3];
+    const color = ['#c2c1ff', '#f2cf66', '#9694f9'][step++ % 3];
     Object.assign(star.style, {
       position: 'fixed', left: `${event.clientX}px`, top: `${event.clientY}px`,
       width: '9px', height: '9px', background: color,

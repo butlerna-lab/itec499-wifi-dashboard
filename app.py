@@ -12,8 +12,8 @@ from utils.data_loader import load_survey
 PROJECT_ROOT = Path(__file__).resolve().parent
 DATA_PATH = PROJECT_ROOT / "data" / "wifi_survey_synthetic.csv"
 
-CHART_COLORS = ["#e5d9f2", "#f5efff", "#cdc1ff", "#a594f9", "#7371fc"]
-RATING_COLORS = ["#070311", "#100924", "#292052", "#7371FC", "#E0DFFE"]
+CHART_COLORS = ["#d9d9f2", "#efefff", "#c2c1ff", "#9694f9", "#7371fc"]
+RATING_COLORS = ["#030311", "#090924", "#212052", "#7371fc", "#e0dffe"]
 
 st.set_page_config(
     page_title="Campus Wi-Fi Reliability Analytics",
@@ -36,14 +36,14 @@ st.markdown(
         font-weight: 400;
         letter-spacing: 0.02em;
     }
-    .stApp {background: #211741; color: #ffffff;}
-    [data-testid="stHeader"] {background: #211741;}
+    .stApp {background: #181741; color: #ffffff;}
+    [data-testid="stHeader"] {background: #181741;}
     .block-container {max-width: 1440px; padding-top: 2rem; padding-bottom: 3rem;}
     h1, h2, h3 {color: #ffffff; letter-spacing: -0.025em;}
     h3 {font-size: 1.15rem !important;}
     [data-testid="stCaptionContainer"] {color: #ffffff;}
     .dashboard-hero {
-        background: linear-gradient(110deg, #393056, #48396b);
+        background: linear-gradient(110deg, #313056, #3a396b);
         border: 1px solid #f2cf66; border-left: 7px solid #f2cf66; border-radius: 22px;
         padding: 30px 32px; margin-bottom: 16px;
         box-shadow: 0 8px 24px #7371fc12;
@@ -51,25 +51,25 @@ st.markdown(
     .dashboard-hero .eyebrow {font-size: .75rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase;}
     .dashboard-hero h1 {font-size: clamp(1.8rem, 3vw, 2.7rem); line-height: 1.15; margin: 12px 0; padding: 0;}
     .dashboard-hero p {margin: 0; color: #ffffff;}
-    .dashboard-hero .badge {display: inline-block; background: #393056; border-radius: 20px; padding: 5px 12px; margin-top: 18px; font-size: .8rem;}
+    .dashboard-hero .badge {display: inline-block; background: #313056; border-radius: 20px; padding: 5px 12px; margin-top: 18px; font-size: .8rem;}
     [data-testid="stVerticalBlockBorderWrapper"] > div {
         border-color: #f2cf66 !important; border-radius: 18px !important;
-        background: #393056; box-shadow: 0 4px 18px #7371fc0a;
+        background: #313056; box-shadow: 0 4px 18px #7371fc0a;
     }
-    [data-baseweb="select"] > div {background-color: #393056; border-color: #a594f9; border-radius: 10px; color: #ffffff;}
-    [data-baseweb="tag"] {background-color: #393056; color: #ffffff;}
+    [data-baseweb="select"] > div {background-color: #313056; border-color: #9694f9; border-radius: 10px; color: #ffffff;}
+    [data-baseweb="tag"] {background-color: #313056; color: #ffffff;}
     [data-baseweb="select"]:focus-within > div {border-color: #c59a24; box-shadow: 0 0 0 2px #fff1b8;}
     [data-testid="stWidgetLabel"] p {color: #ffffff; font-weight: 600;}
-    [data-testid="stExpander"] {background: #393056; border-radius: 16px; border-color: #f2cf66;}
+    [data-testid="stExpander"] {background: #313056; border-radius: 16px; border-color: #f2cf66;}
     [data-testid="stDataFrame"] {border: 1px solid #f2cf66; border-radius: 10px;}
     [data-testid="stAlert"] {border-radius: 12px;}
     [data-testid="stPlotlyChart"] {
-        background: #292344;
+        background: #242344;
         border: 2px solid #f2cf66;
         border-radius: 16px;
         padding: 8px;
         overflow: hidden;
-        box-shadow: 0 5px 16px #29234420;
+        box-shadow: 0 5px 16px #24234420;
     }
     @media (max-width: 640px) {
         .block-container {padding: 1rem;}
@@ -98,15 +98,15 @@ st.html(
 
 pio.templates["campus"] = go.layout.Template(
     layout=go.Layout(
-        paper_bgcolor="#f5efff",
-        plot_bgcolor="#f5efff",
+        paper_bgcolor="#efefff",
+        plot_bgcolor="#efefff",
         font=dict(family="Space Mono, monospace", color="#ffffff", size=13),
         colorway=CHART_COLORS,
-        xaxis=dict(gridcolor="#e5d9f2", zerolinecolor="#cdc1ff", automargin=True),
-        yaxis=dict(gridcolor="#e5d9f2", zerolinecolor="#cdc1ff", automargin=True),
+        xaxis=dict(gridcolor="#d9d9f2", zerolinecolor="#c2c1ff", automargin=True),
+        yaxis=dict(gridcolor="#d9d9f2", zerolinecolor="#c2c1ff", automargin=True),
         margin=dict(l=30, r=24, t=30, b=40),
-        legend=dict(title_text="", bgcolor="#f5efff"),
-        hoverlabel=dict(bgcolor="#f5efff", font_color="#ffffff"),
+        legend=dict(title_text="", bgcolor="#efefff"),
+        hoverlabel=dict(bgcolor="#efefff", font_color="#ffffff"),
     )
 )
 px.defaults.template = "campus"
@@ -115,7 +115,7 @@ px.defaults.template = "campus"
 def render_chart(figure, **kwargs):
     """Keep labels readable against framed, dark purple chart backgrounds."""
     light = "#ffffff"
-    background = "#292344"
+    background = "#242344"
     figure.update_layout(
         paper_bgcolor=background,
         plot_bgcolor=background,
@@ -124,8 +124,8 @@ def render_chart(figure, **kwargs):
         legend=dict(
             font=dict(color=light, size=13),
             title=dict(font=dict(color=light)),
-            bgcolor="#393056",
-            bordercolor="#a594f9",
+            bgcolor="#313056",
+            bordercolor="#9694f9",
             borderwidth=1,
             itemsizing="constant",
         ),
@@ -136,11 +136,11 @@ def render_chart(figure, **kwargs):
             tickformat=".0f",
             title=dict(font=dict(color=light, size=13)),
             outlinewidth=1,
-            outlinecolor="#a594f9",
+            outlinecolor="#9694f9",
             thickness=14,
         ),
         hoverlabel=dict(
-            bgcolor="#211741",
+            bgcolor="#181741",
             bordercolor="#f2cf66",
             font=dict(family="Space Mono, monospace", color=light, size=13),
             align="left",
@@ -150,28 +150,28 @@ def render_chart(figure, **kwargs):
     )
     figure.update_xaxes(
         tickfont=dict(color=light, size=12), title_font=dict(color=light),
-        showline=True, mirror=True, linecolor="#a594f9", showgrid=False, zeroline=False,
-        zerolinecolor="#49405f",
+        showline=True, mirror=True, linecolor="#9694f9", showgrid=False, zeroline=False,
+        zerolinecolor="#41405f",
     )
     figure.update_yaxes(
         tickfont=dict(color=light, size=12), title_font=dict(color=light),
-        showline=True, mirror=True, linecolor="#a594f9", showgrid=False, zeroline=False,
-        zerolinecolor="#49405f",
+        showline=True, mirror=True, linecolor="#9694f9", showgrid=False, zeroline=False,
+        zerolinecolor="#41405f",
     )
     figure.update_annotations(font_color=light)
     for trace in figure.data:
         if trace.type == "bar":
-            trace.update(marker_line_color="#e5d9f2", marker_line_width=1,
+            trace.update(marker_line_color="#d9d9f2", marker_line_width=1,
                          hovertemplate="<b>%{x}</b><br>%{y:.2f} / 5<extra></extra>")
         elif trace.type == "box":
-            trace.update(line=dict(color="#a594f9", width=2), fillcolor="#cdc1ff",
+            trace.update(line=dict(color="#9694f9", width=2), fillcolor="#c2c1ff",
                          hovertemplate="<b>%{x}</b><br>%{y} / 5<extra></extra>")
         elif trace.type == "pie":
             trace.update(textfont=dict(color=light, size=13), textposition="outside",
                          marker_line_width=0,
                          hovertemplate="<b>%{label}</b><br>%{value:,}<br>%{percent:.1%}<extra></extra>")
         elif trace.type == "heatmap":
-            trace.update(textfont=dict(color=light, size=13, shadow="0 1px 3px #211741, 0 0 3px #211741"), xgap=3, ygap=3,
+            trace.update(textfont=dict(color=light, size=13, shadow="0 1px 3px #181741, 0 0 3px #181741"), xgap=3, ygap=3,
                          hovertemplate="<b>%{y}</b><br>%{x}<br>%{z:.2f} / 5<extra></extra>")
     figure.update_traces(hovertemplate=None, hoverinfo="skip")
     figure.update_layout(hovermode=False)
@@ -217,7 +217,7 @@ st.markdown(
     """
     <style>
     [data-testid="stMetric"] {
-        background-color: #393056;
+        background-color: #313056;
         border: 1px solid #f2cf66;
         border-top: 5px solid #f2cf66;
         border-radius: 12px;
@@ -228,15 +228,15 @@ st.markdown(
         color: #ffffff;
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(2) [data-testid="stMetric"] {
-        background-color: #393056;
+        background-color: #313056;
         border-top-color: #f2cf66;
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(3) [data-testid="stMetric"] {
-        background-color: #393056;
+        background-color: #313056;
         border-top-color: #f2cf66;
     }
     [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:nth-child(4) [data-testid="stMetric"] {
-        background-color: #393056;
+        background-color: #313056;
         border-top-color: #f2cf66;
     }
     </style>
@@ -283,7 +283,7 @@ with left_chart, st.container(border=True):
             y="average_rating",
             color="measure",
             color_discrete_map={
-                "average_speed": "#a594f9",
+                "average_speed": "#9694f9",
                 "average_reliability": "#F6DE95",
             },
             barmode="group",
@@ -310,7 +310,7 @@ with right_chart, st.container(border=True):
             x="location",
             y="satisfaction_rating",
             points=False,
-            color_discrete_sequence=["#a594f9"],
+            color_discrete_sequence=["#9694f9"],
             range_y=[0.5, 5.5],
             labels={
                 "location": "Campus location",
@@ -339,9 +339,9 @@ with device_chart, st.container(border=True):
             values="responses",
             hole=0.5,
             color_discrete_map={
-                "Tablet": "#211452",
-                "Phone": "#7371FC",
-                "Laptop": "#E0DFFE",
+                "Tablet": "#151452",
+                "Phone": "#7371fc",
+                "Laptop": "#e0dffe",
             },
             labels={"device_type": "Device type", "responses": "Responses"},
         ).update_traces(textinfo="percent+label"),

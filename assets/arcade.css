@@ -1,7 +1,7 @@
 /* Retro game shell; survey content and chart data stay unchanged. */
 .stApp {
-    background-color: #211741;
-    background-image: radial-gradient(circle, #a594f94d 1px, transparent 1px),
+    background-color: #181741;
+    background-image: radial-gradient(circle, #9694f94d 1px, transparent 1px),
                       radial-gradient(circle, #f2cf6633 1px, transparent 1px);
     background-size: 40px 40px, 104px 104px;
     background-position: 0 0, 19px 27px;
@@ -12,12 +12,12 @@
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    background: linear-gradient(120deg, #30204f, #211741 65%, #403064);
+    background: linear-gradient(120deg, #21204f, #181741 65%, #313064);
     border: 3px solid #f2cf66;
     border-radius: 0;
     padding: 32px 140px 32px 32px;
     margin: 0 8px 28px 0;
-    box-shadow: 7px 7px 0 #100b24, 10px 10px 0 #7371fc;
+    box-shadow: 7px 7px 0 #0b0b24, 10px 10px 0 #7371fc;
 }
 .dashboard-hero::before {
     content: "";
@@ -39,7 +39,7 @@
         -24px 36px #f2cf66, -12px 36px #f2cf66, 0 36px #f2cf66,
         12px 36px #f2cf66, 24px 36px #f2cf66,
         -12px 48px #f2cf66, 12px 48px #f2cf66,
-        -24px 60px #a594f9, 24px 60px #a594f9;
+        -24px 60px #9694f9, 24px 60px #9694f9;
 }
 .dashboard-hero h1 {
     font-size: clamp(1.9rem, 3.4vw, 3.1rem);
@@ -48,33 +48,33 @@
 }
 .dashboard-hero .eyebrow {color: #fff; letter-spacing: .13em;}
 .dashboard-hero .badge {
-    background: #211741;
-    border: 2px solid #a594f9;
+    background: #181741;
+    border: 2px solid #9694f9;
     border-radius: 0;
-    box-shadow: 3px 3px 0 #100b24;
+    box-shadow: 3px 3px 0 #0b0b24;
 }
 [data-testid="stVerticalBlockBorderWrapper"] > div,
 [data-testid="stVerticalBlock"] > [data-testid="stVerticalBlockBorderWrapper"] > div {
-    background: #30244d !important;
+    background: #25244d !important;
     border: 2px solid #f2cf66 !important;
     border-radius: 0 !important;
-    box-shadow: 5px 5px 0 #100b24;
+    box-shadow: 5px 5px 0 #0b0b24;
 }
 .stApp h3 {
     font-size: 1.3rem !important;
     letter-spacing: .035em;
     padding-bottom: 10px;
-    border-bottom: 2px dashed #a594f970;
-    text-shadow: 2px 2px #211741;
+    border-bottom: 2px dashed #9694f970;
+    text-shadow: 2px 2px #181741;
 }
 [data-testid="stCaptionContainer"] {line-height: 1.7;}
 [data-testid="stMetric"] {
     position: relative;
-    background: linear-gradient(135deg, #403064, #30244d) !important;
-    border: 2px solid #a594f9 !important;
+    background: linear-gradient(135deg, #313064, #25244d) !important;
+    border: 2px solid #9694f9 !important;
     border-top: 4px solid #f2cf66 !important;
     border-radius: 0 !important;
-    box-shadow: 5px 5px 0 #100b24;
+    box-shadow: 5px 5px 0 #0b0b24;
     padding: 20px 16px 24px !important;
     min-height: 145px;
 }
@@ -90,10 +90,10 @@
     text-shadow: 2px 2px #7371fc;
 }
 [data-baseweb="select"] > div {
-    background: rgba(33, 23, 65, 0.5) !important;
-    border: 2px solid #a594f9 !important;
+    background: rgba(24, 23, 65, 0.5) !important;
+    border: 2px solid #9694f9 !important;
     border-radius: 0 !important;
-    box-shadow: 3px 3px 0 #100b24;
+    box-shadow: 3px 3px 0 #0b0b24;
     min-height: 48px;
 }
 [data-baseweb="select"]:focus-within > div {
@@ -102,26 +102,26 @@
     outline-offset: 3px;
 }
 [data-baseweb="tag"] {
-    background: #493078 !important;
-    border: 1px solid #a594f9;
+    background: #313078 !important;
+    border: 1px solid #9694f9;
     border-radius: 0 !important;
 }
 [data-testid="stPlotlyChart"] {
-    background: #292344;
+    background: #242344;
     border: 2px solid #f2cf66;
     border-radius: 0;
-    box-shadow: inset 0 0 0 4px #211741, 4px 4px 0 #100b24;
+    box-shadow: inset 0 0 0 4px #181741, 4px 4px 0 #0b0b24;
     padding: 8px;
 }
 [data-testid="stExpander"], [data-testid="stDataFrame"], [data-testid="stAlert"] {
     border-radius: 0 !important;
     border-color: #f2cf66 !important;
-    background: #30244d;
+    background: #25244d;
 }
 [data-testid="stText"] {
-    border-left: 3px solid #a594f9;
+    border-left: 3px solid #9694f9;
     padding: 10px 14px;
-    background: #211741;
+    background: #181741;
     line-height: 1.7;
 }
 .stApp button:focus-visible, .stApp a:focus-visible, .stApp summary:focus-visible {
@@ -148,12 +148,12 @@
     background-repeat: repeat;
 }
 .stApp::before {
-    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22850%22%20viewBox%3D%220%200%201200%20850%22%3E%3Cg%20opacity%3D%22.2%22%20transform%3D%22translate%2830%20180%29%22%3E%3Cg%20fill%3D%22%23a594f9%22%3E%3Cpath%20d%3D%22M24%200h8v8h-8zM16%208h24v8H16zM8%2016h40v24H8zM0%2040h56v24H0zM8%2064h16v24H8zM32%2064h16v24H32zM-8%2032h8v24h-8zM56%2032h8v24h-8z%22%2F%3E%3Cpath%20fill%3D%22%23211741%22%20d%3D%22M16%2024h8v8h-8zM32%2024h8v8h-8z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.16%22%20transform%3D%22translate%281160%20530%29%20scale%28-1%201%29%22%3E%3Cg%20fill%3D%22%23a594f9%22%3E%3Cpath%20d%3D%22M24%200h8v8h-8zM16%208h24v8H16zM8%2016h40v24H8zM0%2040h56v24H0zM8%2064h16v24H8zM32%2064h16v24H32zM-8%2032h8v24h-8zM56%2032h8v24h-8z%22%2F%3E%3Cpath%20fill%3D%22%23211741%22%20d%3D%22M16%2024h8v8h-8zM32%2024h8v8h-8z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.16%22%20transform%3D%22translate%2830%20760%29%20scale%28.7%29%22%3E%3Cg%20fill%3D%22%23a594f9%22%3E%3Cpath%20d%3D%22M24%200h8v8h-8zM16%208h24v8H16zM8%2016h40v24H8zM0%2040h56v24H0zM8%2064h16v24H8zM32%2064h16v24H32zM-8%2032h8v24h-8zM56%2032h8v24h-8z%22%2F%3E%3Cpath%20fill%3D%22%23211741%22%20d%3D%22M16%2024h8v8h-8zM32%2024h8v8h-8z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23f2cf66%22%20opacity%3D%22.16%22%3E%3Cpath%20d%3D%22M98%20219h62v4H98zM175%20219h24v4h-24zM1030%20569h62v4h-62zM990%20569h24v4h-24z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%22850%22%20viewBox%3D%220%200%201200%20850%22%3E%3Cg%20opacity%3D%22.2%22%20transform%3D%22translate%2830%20180%29%22%3E%3Cg%20fill%3D%22%239694f9%22%3E%3Cpath%20d%3D%22M24%200h8v8h-8zM16%208h24v8H16zM8%2016h40v24H8zM0%2040h56v24H0zM8%2064h16v24H8zM32%2064h16v24H32zM-8%2032h8v24h-8zM56%2032h8v24h-8z%22%2F%3E%3Cpath%20fill%3D%22%23181741%22%20d%3D%22M16%2024h8v8h-8zM32%2024h8v8h-8z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.16%22%20transform%3D%22translate%281160%20530%29%20scale%28-1%201%29%22%3E%3Cg%20fill%3D%22%239694f9%22%3E%3Cpath%20d%3D%22M24%200h8v8h-8zM16%208h24v8H16zM8%2016h40v24H8zM0%2040h56v24H0zM8%2064h16v24H8zM32%2064h16v24H32zM-8%2032h8v24h-8zM56%2032h8v24h-8z%22%2F%3E%3Cpath%20fill%3D%22%23181741%22%20d%3D%22M16%2024h8v8h-8zM32%2024h8v8h-8z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.16%22%20transform%3D%22translate%2830%20760%29%20scale%28.7%29%22%3E%3Cg%20fill%3D%22%239694f9%22%3E%3Cpath%20d%3D%22M24%200h8v8h-8zM16%208h24v8H16zM8%2016h40v24H8zM0%2040h56v24H0zM8%2064h16v24H8zM32%2064h16v24H32zM-8%2032h8v24h-8zM56%2032h8v24h-8z%22%2F%3E%3Cpath%20fill%3D%22%23181741%22%20d%3D%22M16%2024h8v8h-8zM32%2024h8v8h-8z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23f2cf66%22%20opacity%3D%22.16%22%3E%3Cpath%20d%3D%22M98%20219h62v4H98zM175%20219h24v4h-24zM1030%20569h62v4h-62zM990%20569h24v4h-24z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
     background-position: center top;
     animation: robot-drift 14s ease-in-out infinite alternate;
 }
 .stApp::after {
-    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22900%22%20height%3D%22700%22%3E%3Cg%20fill%3D%22%23a594f9%22%20opacity%3D%22.2%22%3E%3Cpath%20d%3D%22M38%2035h5v10h10v5H43v10h-5V50H28v-5h10zM830%2090h5v10h10v5h-10v10h-5v-10h-10v-5h10zM60%20420h4v8h8v4h-8v8h-4v-8h-8v-4h8zM790%20600h5v10h10v5h-10v10h-5v-10h-10v-5h10zM400%20320h4v8h8v4h-8v8h-4v-8h-8v-4h8z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22900%22%20height%3D%22700%22%3E%3Cg%20fill%3D%22%239694f9%22%20opacity%3D%22.2%22%3E%3Cpath%20d%3D%22M38%2035h5v10h10v5H43v10h-5V50H28v-5h10zM830%2090h5v10h10v5h-10v10h-5v-10h-10v-5h10zM60%20420h4v8h8v4h-8v8h-4v-8h-8v-4h8zM790%20600h5v10h10v5h-10v10h-5v-10h-10v-5h10zM400%20320h4v8h8v4h-8v8h-4v-8h-8v-4h8z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
     animation: star-flight 65s linear infinite;
 }
 @keyframes robot-drift {
@@ -179,12 +179,12 @@
     margin: 2px 0 12px;
     border: 1px solid #f2cf66;
     border-radius: 999px;
-    background: #493078;
+    background: #313078;
     color: #ffffff;
     font-family: 'DotGothic16', sans-serif;
     font-size: 1.1rem;
     letter-spacing: .04em;
-    box-shadow: 2px 3px 0 #211741;
+    box-shadow: 2px 3px 0 #181741;
 }
 
 /* Highlight the chart frame without enabling data hover labels. */
@@ -194,7 +194,7 @@
 [data-testid="stPlotlyChart"]:hover {
     border-color: #ffffff;
     box-shadow: 0 0 8px #ffffff80, 0 0 22px #ffffff40,
-                inset 0 0 0 4px #211741;
+                inset 0 0 0 4px #181741;
 }
 @media (prefers-reduced-motion: reduce) {
     [data-testid="stPlotlyChart"] {transition: none;}
@@ -221,10 +221,10 @@
     position: relative;
     padding: 9px 19px 9px 35px;
     margin-bottom: 20px;
-    background: linear-gradient(135deg, #6840a4, #493078);
-    border: 2px solid #cdc1ff;
+    background: linear-gradient(135deg, #4240a4, #313078);
+    border: 2px solid #c2c1ff;
     border-radius: 16px 16px 16px 4px;
-    box-shadow: 3px 4px 0 #211741, 0 0 12px #a594f926;
+    box-shadow: 3px 4px 0 #181741, 0 0 12px #9694f926;
     font-size: 1.15rem;
     letter-spacing: .055em;
 }
@@ -242,9 +242,9 @@
     position: absolute;
     left: 13px; bottom: -8px;
     width: 10px; height: 10px;
-    background: #493078;
-    border-right: 2px solid #cdc1ff;
-    border-bottom: 2px solid #cdc1ff;
+    background: #313078;
+    border-right: 2px solid #c2c1ff;
+    border-bottom: 2px solid #c2c1ff;
     transform: skewY(30deg);
 }
 
