@@ -499,3 +499,8 @@ repository creation onward.
 - Moved all four chart descriptions beneath their graphs, retaining headings
   above and preserving the wording, data, and filters.
 - Verification: Python syntax and Streamlit four-chart rendering passed.
+
+## October 25, 2026 - Restore chart description placement
+
+- Reverted the last placement change; chart descriptions are above graphs again.
+- Verification: Python syntax checked; all four captions restored below headings.

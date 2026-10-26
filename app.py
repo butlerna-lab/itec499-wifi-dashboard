@@ -275,6 +275,7 @@ location_summary = (
 )
 with left_chart, st.container(border=True):
     st.subheader("Speed and reliability by location")
+    st.caption("Average student ratings of Wi-Fi speed and reliability at each campus location (1-5).")
     render_chart(
         px.bar(
             location_summary,
@@ -299,10 +300,10 @@ with left_chart, st.container(border=True):
         width="stretch",
         theme=None,
     )
-    st.caption("Average student ratings of Wi-Fi speed and reliability at each campus location (1-5).")
 
 with right_chart, st.container(border=True):
     st.subheader("Satisfaction spread by location")
+    st.caption("Boxes show the middle half of ratings; the center line is the median.")
     render_chart(
         px.box(
             filtered,
@@ -319,7 +320,6 @@ with right_chart, st.container(border=True):
         width="stretch",
         theme=None,
     )
-    st.caption("Boxes show the middle half of ratings; the center line is the median.")
 
 device_chart, time_chart = st.columns(2)
 device_counts = (
@@ -330,6 +330,7 @@ device_counts = (
 )
 with device_chart, st.container(border=True):
     st.subheader("Share of responses by device type")
+    st.caption("Each slice shows the percentage of survey responses for a device type. Percentages reflect the currently selected filters.")
     render_chart(
         px.pie(
             device_counts,
@@ -347,10 +348,10 @@ with device_chart, st.container(border=True):
         width="stretch",
         theme=None,
     )
-    st.caption("Each slice shows the percentage of survey responses for a device type. Percentages reflect the currently selected filters.")
 
 with time_chart, st.container(border=True):
     st.subheader("Satisfaction by location and time period")
+    st.caption("Each cell shows the average rating (1-5). Lighter purple indicates higher satisfaction; deeper purple indicates lower satisfaction. Blank cells have no valid ratings.")
     satisfaction_grid = filtered.pivot_table(
         index="location",
         columns="time_period",
@@ -377,7 +378,6 @@ with time_chart, st.container(border=True):
             width="stretch",
             theme=None,
         )
-    st.caption("Each cell shows the average rating (1-5). Lighter purple indicates higher satisfaction; deeper purple indicates lower satisfaction. Blank cells have no valid ratings.")
 
 with st.container(border=True, key="student-comments"):
     st.markdown(
