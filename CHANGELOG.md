@@ -568,3 +568,31 @@ repository creation onward.
 
 - Removed Responses from the issue bar chart axis title, retaining %.
 - Verification: Python syntax checked; data unchanged.
+
+## October 25, 2026 - Combined line and bar analysis
+
+- Added a filter-linked location chart with periwinkle response-count bars
+  and a pale yellow average-satisfaction line in the Location averages tab.
+- Labeled independent axes; satisfaction retains a fixed 1-5 scale. Line joins
+  location categories for comparison and does not represent a time trend.
+- Verification: Streamlit AppTest checked combined traces, satisfaction axis,
+  and successful rendering after combined location/device/time filters.
+
+## October 25, 2026 - Deeper filter-linked survey analysis
+
+- Added reusable, non-mutating calculations in `utils/analysis.py` for Pearson
+  correlations with paired sample sizes, complete issue-frequency distributions
+  by location, device satisfaction with valid-rating counts, and multivariable
+  OLS relating speed and reliability to satisfaction.
+- Added a separate styled four-tab section with a correlation heatmap, stacked
+  frequency comparison, device satisfaction bars, regression coefficients,
+  in-sample R squared, and recorded-vs-fitted scatter with a reference diagonal.
+- Preserved existing charts, filters, palette, and animations. All new views
+  use the existing filtered dataframe. Original CSVs were not modified.
+- Reported denominators/exclusions, undefined correlations, insufficient samples,
+  rank-deficient predictors, and constant outcomes; no rating imputation.
+- Explained results in plain language and explicitly labeled synthetic data,
+  noncausal relationships, ordinal-rating limitations, and in-sample model fit.
+- Verification: eight unit tests passed; Streamlit AppTest rendered ten charts,
+  checked combined filters, and handled a two-row and empty selection. Verified
+  both original CSV copies match committed contents after newline normalization.

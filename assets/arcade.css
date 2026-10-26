@@ -330,3 +330,19 @@
     box-shadow: inset 0 -3px #f2cf66;
 }
 .st-key-analysis-panel [data-baseweb="tab-panel"] {padding-top: 16px;}
+
+/* Reuse the established arcade tab treatment for deeper analysis. */
+.st-key-deeper-analysis [data-baseweb="tab-list"] {gap: 8px; flex-wrap: wrap;}
+.st-key-deeper-analysis [data-baseweb="tab"] {
+    background: #181741;
+    border: 1px solid #9694f9;
+    padding: 10px 16px;
+    color: #ffffff;
+    height: auto;
+    white-space: normal;
+}
+.st-key-deeper-analysis [data-baseweb="tab"][aria-selected="true"] {
+    border-color: #f2cf66;
+    box-shadow: inset 0 -3px #f2cf66;
+}
+.st-key-deeper-analysis [data-baseweb="tab-panel"] {padding-top: 16px;}

@@ -4,10 +4,15 @@ from html import escape
 import plotly.express as px
 import plotly.graph_objects as go
 import plotly.io as pio
+from plotly.subplots import make_subplots
 import streamlit as st
 
 from utils.data_loader import load_survey
 from analysis.survey_analysis import analyze_frame
+from utils.analysis import (
+    correlation_analysis, issue_frequency_by_location,
+    satisfaction_by_device, regression_analysis, FREQUENCIES,
+)
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
@@ -388,6 +393,31 @@ with st.container(border=True, key="analysis-panel"):
         ["Location averages", "Rating relationships", "Device satisfaction", "Connection issues"]
     )
     with location_tab:
+        st.subheader("Responses and satisfaction by location")
+        st.caption("Bars show how many responses each location has; the line shows its average satisfaction. Read each against its own axis.")
+        location_chart = make_subplots(specs=[[{"secondary_y": True}]])
+        location_chart.add_trace(
+            go.Bar(
+                x=locations.index, y=locations["responses"], name="Response count",
+                marker_color="#9694f9",
+            ), secondary_y=False,
+        )
+        location_chart.add_trace(
+            go.Scatter(
+                x=locations.index, y=locations["avg_satisfaction"],
+                name="Average satisfaction", mode="lines+markers",
+                line=dict(color="#F6DE95", width=3),
+                marker=dict(color="#F6DE95", size=9), connectgaps=False,
+            ), secondary_y=True,
+        )
+        location_chart.update_layout(
+            template="campus",
+            legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.02, x=0),
+            margin=dict(t=70, r=75),
+        )
+        location_chart.update_yaxes(title_text="Response count", rangemode="tozero", secondary_y=False)
+        location_chart.update_yaxes(title_text="Average satisfaction", range=[1, 5], dtick=1, secondary_y=True)
+        render_chart(location_chart, width="stretch", theme=None)
         st.caption("Compare satisfaction and reliability alongside the number of responses behind each location.")
         st.dataframe(
             locations.rename(columns={
@@ -453,6 +483,109 @@ with st.container(border=True, key="analysis-panel"):
             )
             st.caption("Each location totals 100% of responses with a known issue type. None means no issue; blank issue types are excluded.")
         st.caption("Missing ratings are left unfilled. Averages use available ratings; correlation pairs may use different numbers of responses.")
+
+def render_deeper_chart(figure):
+    """Style added analyses without changing the existing charts or scales."""
+    figure.update_layout(
+        template="campus", paper_bgcolor="#242344", plot_bgcolor="#242344",
+        font=dict(family="Space Mono, monospace", color="#ffffff", size=12),
+        height=440, margin=dict(l=45, r=30, t=80, b=50),
+        legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.03, x=0,
+                    font=dict(color="#ffffff")),
+        coloraxis_colorbar=dict(tickfont=dict(color="#ffffff"), title_font_color="#ffffff"),
+        hovermode=False,
+    )
+    figure.update_xaxes(showgrid=False, zeroline=False, tickfont_color="#ffffff", title_font_color="#ffffff")
+    figure.update_yaxes(showgrid=False, zeroline=False, tickfont_color="#ffffff", title_font_color="#ffffff")
+    figure.update_traces(hoverinfo="skip", hovertemplate=None)
+    st.plotly_chart(figure, width="stretch", theme=None)
+
+
+with st.container(border=True, key="deeper-analysis"):
+    st.subheader("A deeper look at Wi-Fi experiences")
+    st.caption(
+        "These analyses use synthetic, generated survey data and your current filters. "
+        "Relationships describe this demonstration dataset and do not prove causation."
+    )
+    st.caption(f"Selected sample: {len(filtered):,} responses. Missing or invalid ratings are never filled in.")
+    corr_view, frequency_view, satisfaction_view, regression_view = st.tabs(
+        ["Correlation heatmap", "Issue frequency by location", "Satisfaction by device", "Regression analysis"]
+    )
+    with corr_view:
+        matrix, pair_counts = correlation_analysis(filtered)
+        names = {"speed_rating": "Speed", "reliability_rating": "Reliability", "satisfaction_rating": "Satisfaction"}
+        readable = matrix.rename(index=names, columns=names)
+        if matrix.notna().any().any():
+            render_deeper_chart(px.imshow(
+                readable, text_auto=".2f", aspect="auto", zmin=-1, zmax=1,
+                color_continuous_scale=["#030311", "#7371fc", "#e0dffe"],
+                labels={"color": "Pearson r"},
+            ).update_traces(textfont=dict(color="#ffffff", shadow="auto")))
+        else:
+            st.info("There are too few paired ratings or no variation to show correlations. Each pair needs at least three valid responses.")
+        st.caption("Near +1 means ratings tend to rise together; near -1 means they move in opposite directions. Near zero means little straight-line relationship. Blank cells cannot be estimated.")
+        st.dataframe(pair_counts.rename(index=names, columns=names), width="stretch")
+        st.caption("The table shows valid paired ratings for each cell. Ratings are ordinal, so Pearson correlation is a descriptive approximation.")
+        pair = matrix.loc[["speed_rating", "reliability_rating"], "satisfaction_rating"].dropna()
+        if not pair.empty:
+            strongest = pair.abs().idxmax()
+            st.caption(f"In this selection, {names[strongest].lower()} has the stronger available link with satisfaction: r = {pair[strongest]:.2f}, based on {pair_counts.loc[strongest, 'satisfaction_rating']:,} paired ratings. This is an association, not a cause.")
+    with frequency_view:
+        frequencies = issue_frequency_by_location(filtered)
+        usable = frequencies.loc[frequencies["n"].gt(0)]
+        if usable.empty:
+            st.info("No recognized issue frequencies are available for this selection.")
+        else:
+            render_deeper_chart(px.bar(
+                usable, x="location", y="percentage", color="frequency", barmode="stack",
+                category_orders={"frequency": FREQUENCIES},
+                color_discrete_map=dict(zip(FREQUENCIES, ["#e0dffe", "#9694f9", "#7371fc", "#313078", "#F6DE95"])),
+                range_y=[0, 100], labels={"location": "", "percentage": "%", "frequency": ""},
+            ))
+            frequent_by_location = usable.loc[usable["frequency"].isin(["Often", "Always"])].groupby("location")["percentage"].sum()
+            leader = frequent_by_location.idxmax()
+            st.caption(f"{leader} has the highest share of Often or Always responses in this selection: {frequent_by_location[leader]:.1f}%. Small groups can shift this comparison considerably.")
+        st.dataframe(frequencies[["location", "n", "excluded"]].drop_duplicates().rename(
+            columns={"location": "Location", "n": "Known frequencies", "excluded": "Missing or unrecognized"}
+        ), hide_index=True, width="stretch")
+        st.caption("Each bar totals 100% of known frequency responses at that location. Missing or unrecognized frequencies are excluded from the denominator.")
+    with satisfaction_view:
+        device_summary = satisfaction_by_device(filtered)
+        usable_devices = device_summary.loc[device_summary["n"].gt(0)]
+        if usable_devices.empty:
+            st.info("No valid satisfaction ratings are available by device.")
+        else:
+            render_deeper_chart(px.bar(
+                usable_devices, x="device_type", y="mean", color="device_type", text="n",
+                color_discrete_map={"Laptop": "#e0dffe", "Phone": "#7371fc", "Tablet": "#151452"},
+                range_y=[0, 5], labels={"device_type": "", "mean": "Average satisfaction"},
+            ).update_traces(texttemplate="n=%{text}", textposition="outside", cliponaxis=False,
+                            textfont_color="#ffffff"))
+            best = usable_devices.loc[usable_devices["mean"].idxmax()]
+            st.caption(f"{best['device_type']} has the highest average here: {best['mean']:.2f} out of 5, from {int(best['n']):,} ratings. Device groups differ in size, so this does not show that the device caused the rating.")
+        st.dataframe(device_summary.rename(columns={"device_type": "Device", "responses": "Responses", "n": "Valid ratings", "mean": "Average satisfaction"}), hide_index=True, width="stretch")
+    with regression_view:
+        model = regression_analysis(filtered)
+        st.caption(f"Model sample: {model['n']:,} complete responses; {model['excluded']:,} excluded for missing or invalid ratings.")
+        if not model["ok"]:
+            st.info(model["reason"])
+        else:
+            coefficients = model["coefficients"]
+            st.metric("In-sample R squared", f"{model['r_squared']:.3f}")
+            st.dataframe(coefficients.rename("Coefficient").to_frame(), width="stretch")
+            render_deeper_chart(px.scatter(
+                model["fitted"], x="satisfaction_rating", y="fitted_satisfaction",
+                color_discrete_sequence=["#9694f9"], opacity=0.35,
+                labels={"satisfaction_rating": "Recorded satisfaction", "fitted_satisfaction": "Fitted satisfaction"},
+            ).add_shape(type="line", x0=1, x1=5, y0=1, y1=5,
+                        line=dict(color="#F6DE95", dash="dash")))
+            for predictor in ["Speed", "Reliability"]:
+                value = coefficients[predictor]
+                direction = "higher" if value >= 0 else "lower"
+                st.caption(f"A one-point increase in {predictor.lower()} is associated with {abs(value):.2f} points {direction} fitted satisfaction, holding the other rating constant.")
+            st.caption("The yellow diagonal marks a perfect match between recorded and fitted ratings. R squared describes fit on these same responses, not performance on new data. Overlapping points may hide repeated responses.")
+        st.caption("This is descriptive linear regression on ordinal ratings. No causal effect or statistical significance is claimed; predictions may fall outside the rating scale. Correlated predictors can make coefficients unstable, especially in small selections.")
+
 
 with st.container(border=True, key="student-comments"):
     st.markdown(
