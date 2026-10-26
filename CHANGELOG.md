@@ -382,3 +382,10 @@ repository creation onward.
 
 - Removed the final sentence from the comments description.
 - Verification: Python syntax checked; comment calculations unchanged.
+
+## October 25, 2026 - Explain comment percentages
+
+- Replaced the filters/blank-comments sentence with an explanation that each
+  percentage represents its frequency among comments for the selected location
+  and filters. Calculations unchanged.
+- Verification: Python syntax checked.
