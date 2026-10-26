@@ -446,3 +446,8 @@ repository creation onward.
 
 - Restored the three top averages to the previous "/ 5" format.
 - Verification: Python syntax checked; calculations unchanged.
+
+## October 25, 2026 - Hide top navigation panel
+
+- Hid the Streamlit top navigation/header bar. Dashboard hero and filters retained.
+- Verification: checked the header selector and display rule.

@@ -247,3 +247,8 @@
     border-bottom: 2px solid #cdc1ff;
     transform: skewY(30deg);
 }
+
+/* Remove the Streamlit top navigation chrome. */
+[data-testid="stHeader"] {
+    display: none;
+}
