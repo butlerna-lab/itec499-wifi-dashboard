@@ -293,7 +293,10 @@ with left_chart, st.container(border=True):
                 "average_rating": "Average rating (1–5)",
                 "measure": "Measure",
             },
-        ).update_xaxes(title_text=None),
+        ).update_xaxes(title_text=None).update_layout(
+            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
+            margin=dict(t=70),
+        ),
         width="stretch",
         theme=None,
     )

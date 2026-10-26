@@ -359,3 +359,9 @@ repository creation onward.
 - Required Streamlit 1.66+ for supported inline JavaScript rendering.
 - Verification: Streamlit AppTest rendered all four charts without exceptions.
   Mouse animation requires browser interaction; it was not visually automated.
+
+## October 25, 2026 - Bar chart legend above graph
+
+- Moved the speed/reliability measure legend above the grouped bar chart in
+  a horizontal row with space reserved above the plotting area.
+- Verification: Streamlit AppTest confirmed the legend placement/orientation.
