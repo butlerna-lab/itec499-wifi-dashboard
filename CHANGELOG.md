@@ -396,3 +396,10 @@ repository creation onward.
   outlines, small yellow pixel stars, and speech tails.
 - Preserved location text, data, filters, and comment summaries.
 - Verification: checked scoped badge styles and decorative pseudo-elements.
+
+## October 25, 2026 - Correct synthetic data disclosure
+
+- Replaced the voluntary-student-report footer with an explicit statement that
+  the data is fabricated/synthetic and used for demonstration only, representing
+  neither actual student reports nor measured campus Wi-Fi performance.
+- Verification: Python syntax checked; dataset unchanged.

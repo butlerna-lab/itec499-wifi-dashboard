@@ -425,7 +425,8 @@ with st.expander("Preview survey fields (comments are not shown)"):
 
 st.markdown(
     '<p style="color: #ffffff; font-size: 0.85rem;">'
-    'Interpret results as voluntary student reports. A small or nonrepresentative '
-    'sample cannot establish technical network performance or prove causation.</p>',
+    'This dashboard uses fabricated (synthetic) survey data for demonstration only. '
+    'Results do not represent actual student reports or measured campus Wi-Fi performance '
+    'and cannot establish causation.</p>',
     unsafe_allow_html=True,
 )
