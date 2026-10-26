@@ -380,7 +380,10 @@ with time_chart, st.container(border=True):
         )
 
 with st.container(border=True, key="student-comments"):
-    st.subheader("Student comments by campus location")
+    st.markdown(
+        '<div class="dashboard-hero comments-hero"><h2>Student comments by campus location</h2></div>',
+        unsafe_allow_html=True,
+    )
     st.caption(
         "The three most common comments are shown for the chosen location (or fewer if unavailable). "
         "Dashboard filters still apply; blank comments are omitted. This is a frequency summary, not an average sentiment."

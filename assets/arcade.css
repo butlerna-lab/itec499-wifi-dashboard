@@ -199,3 +199,19 @@
 @media (prefers-reduced-motion: reduce) {
     [data-testid="stPlotlyChart"] {transition: none;}
 }
+
+/* Match the comments heading to the main hero at section scale. */
+.comments-hero {padding: 24px 130px 24px 26px; margin-bottom: 24px;}
+.comments-hero h2 {
+    font-family: 'DotGothic16', sans-serif;
+    font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+    line-height: 1.3;
+    color: #ffffff;
+    text-shadow: 3px 3px #7371fc;
+    margin: 0;
+    padding: 0;
+}
+.comments-hero::after {top: 15px; transform: scale(.65); transform-origin: top right;}
+@media (max-width: 640px) {
+    .comments-hero {padding: 22px 20px;}
+}

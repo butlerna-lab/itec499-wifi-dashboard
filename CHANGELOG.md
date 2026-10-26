@@ -370,3 +370,10 @@ repository creation onward.
 
 - Removed the Measure title from the bar chart legend, retaining both entries.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Hero-style comments heading
+
+- Styled the existing comments heading as a compact hero banner using the
+  main hero's purple gradient, yellow border, pixel accent, and retro type.
+- Preserved heading wording, summaries, data, and location selection.
+- Verification: Streamlit AppTest rendered the new banner without exceptions.
