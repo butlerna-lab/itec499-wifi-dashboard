@@ -466,3 +466,9 @@ repository creation onward.
 
 - Changed the Phone donut slice to rich periwinkle (`#7371FC`).
 - Verification: Python syntax checked; other device colors and values unchanged.
+
+## October 25, 2026 - Coordinated periwinkle device slices
+
+- Shifted Tablet to deep periwinkle (`#211452`) and Laptop to pale periwinkle
+  (`#E0DFFE`), preserving their dark/light tones. Phone remains `#7371FC`.
+- Verification: Python syntax checked; device counts unchanged.

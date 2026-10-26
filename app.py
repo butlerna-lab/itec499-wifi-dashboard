@@ -339,9 +339,9 @@ with device_chart, st.container(border=True):
             values="responses",
             hole=0.5,
             color_discrete_map={
-                "Tablet": "#330A52",
+                "Tablet": "#211452",
                 "Phone": "#7371FC",
-                "Laptop": "#EFDAFE",
+                "Laptop": "#E0DFFE",
             },
             labels={"device_type": "Device type", "responses": "Responses"},
         ).update_traces(textinfo="percent+label"),
