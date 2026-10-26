@@ -186,3 +186,22 @@
     letter-spacing: .04em;
     box-shadow: 2px 3px 0 #211741;
 }
+
+/* Pale yellow backdrop scoped to the comments section. */
+.st-key-student-comments,
+.st-key-student-comments [data-testid="stVerticalBlockBorderWrapper"] > div {
+    background: #fff1b8 !important;
+}
+.st-key-student-comments h3,
+.st-key-student-comments [data-testid="stCaptionContainer"],
+.st-key-student-comments [data-testid="stCaptionContainer"] p,
+.st-key-student-comments [data-testid="stWidgetLabel"] p,
+.st-key-student-comments [data-testid="stText"] {
+    color: #211741 !important;
+    text-shadow: none;
+}
+.st-key-student-comments [data-testid="stText"] {
+    background: #f9e6a0;
+    border-left-color: #7371fc;
+}
+.st-key-student-comments .comment-location-bubble {color: #ffffff;}

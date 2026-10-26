@@ -371,7 +371,7 @@ with time_chart, st.container(border=True):
             theme=None,
         )
 
-with st.container(border=True):
+with st.container(border=True, key="student-comments"):
     st.subheader("Student comments by campus location")
     st.caption(
         "The three most common comments are shown for the chosen location (or fewer if unavailable). "

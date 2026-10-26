@@ -305,3 +305,10 @@ repository creation onward.
 - Preserved filters, location bubbles, plain comment text, and missing handling.
 - Verification: Streamlit AppTest matched the displayed top three against
   source-data counts for every location.
+
+## October 25, 2026 - Pale yellow comments backdrop
+
+- Added a pale yellow background scoped to the comments section, with dark
+  purple captions/comment text for contrast and existing purple location badges.
+- Verification: Streamlit AppTest rendered the three comment summaries without
+  exceptions. Chart styling and data unchanged.
