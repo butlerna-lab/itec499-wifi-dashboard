@@ -478,3 +478,9 @@ repository creation onward.
 - Applied deep `#211452`, rich `#7371FC`, and pale `#E0DFFE` periwinkle as
   heatmap color stops from low to high ratings; kept the 1-5 scale and data.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Extra-dark low heatmap ratings
+
+- Darkened low and lower-middle heatmap ratings to near-black periwinkle,
+  keeping rich/pale periwinkle for higher ratings and the fixed 1-5 scale.
+- Verification: Python syntax checked; rating data unchanged.
