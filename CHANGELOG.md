@@ -389,3 +389,10 @@ repository creation onward.
   percentage represents its frequency among comments for the selected location
   and filters. Calculations unchanged.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Playful comment location badges
+
+- Restyled location names as rounded purple speech bubbles with lavender
+  outlines, small yellow pixel stars, and speech tails.
+- Preserved location text, data, filters, and comment summaries.
+- Verification: checked scoped badge styles and decorative pseudo-elements.

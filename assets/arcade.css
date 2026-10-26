@@ -215,3 +215,35 @@
 @media (max-width: 640px) {
     .comments-hero {padding: 22px 20px;}
 }
+
+/* Playful speech-bubble badges for comment locations. */
+.comment-location-bubble {
+    position: relative;
+    padding: 9px 19px 9px 35px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #6840a4, #493078);
+    border: 2px solid #cdc1ff;
+    border-radius: 16px 16px 16px 4px;
+    box-shadow: 3px 4px 0 #211741, 0 0 12px #a594f926;
+    font-size: 1.15rem;
+    letter-spacing: .055em;
+}
+.comment-location-bubble::before {
+    content: "";
+    position: absolute;
+    left: 13px; top: 50%;
+    width: 12px; height: 12px;
+    transform: translateY(-50%);
+    background: #f2cf66;
+    clip-path: polygon(40% 0,60% 0,60% 30%,70% 40%,100% 40%,100% 60%,70% 60%,60% 70%,60% 100%,40% 100%,40% 70%,30% 60%,0 60%,0 40%,30% 40%,40% 30%);
+}
+.comment-location-bubble::after {
+    content: "";
+    position: absolute;
+    left: 13px; bottom: -8px;
+    width: 10px; height: 10px;
+    background: #493078;
+    border-right: 2px solid #cdc1ff;
+    border-bottom: 2px solid #cdc1ff;
+    transform: skewY(30deg);
+}
