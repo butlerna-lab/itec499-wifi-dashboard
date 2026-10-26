@@ -1,0 +1,42 @@
+GENERATED SURVEY DATA - DEMONSTRATION ANALYSIS
+These associations describe generated records, not actual campus conditions.
+Correlations are Pearson correlations of numeric ordinal ratings; they do not establish causation.
+
+SATISFACTION BY LOCATION
+                responses  avg_satisfaction  avg_reliability
+location
+Cuvilly               222              2.67             2.71
+Kerby                 149              3.01             3.13
+Main                  229              3.61             3.58
+Paden                 211              2.93             2.93
+Trinity Center        189              3.84             3.83
+
+CORRELATIONS
+                     speed_rating  reliability_rating  satisfaction_rating
+speed_rating                1.000               0.601                0.711
+reliability_rating          0.601               1.000                0.736
+satisfaction_rating         0.711               0.736                1.000
+
+Frequent issues (Often or Always, among known frequencies): 30.6%
+
+SATISFACTION BY DEVICE
+             mean  count
+device_type
+Laptop       3.17    561
+Phone        3.22    363
+Tablet       3.45     76
+
+ISSUE TYPES BY LOCATION (%)
+issue_type      Dropped connection  None  Slow connection  Unable to connect  Weak signal
+location
+Cuvilly                       22.1   8.6             24.8               23.4         21.2
+Kerby                         27.5  11.4             24.2               20.1         16.8
+Main                          21.8  24.0             21.4               14.8         17.9
+Paden                         23.7  14.2             19.9               18.5         23.7
+Trinity Center                16.4  30.7             14.8               15.9         22.2
+
+METHOD NOTES
+Missing ratings are not imputed; means/correlations use available ratings.
+Device counts count available satisfaction ratings; location counts count response IDs.
+Issue percentages use responses with a known location and issue type, including the literal None category.
+Percentages may not sum to 100 after rounding.

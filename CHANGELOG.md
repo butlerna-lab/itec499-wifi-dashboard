@@ -542,3 +542,12 @@ repository creation onward.
 - Clarified generated-data provenance in the hero subtitle/badge; section
   titles, chart values, source data, and filtering remain unchanged.
 - Verification: Streamlit AppTest rendered all four charts and three comments.
+
+## October 25, 2026 - Descriptive survey analysis
+
+- Added the supplied location, correlation, frequent-issue, device, and issue-type
+  analyses as a reusable script and saved a demonstration analysis report.
+- Preserved literal None issue categories and documented missing-value
+  denominators and Pearson correlation limitations for generated ordinal data.
+- Verification: counts total 1,000; issue shares sum to 100% before rounding;
+  None category retained; frequent-issue share is 30.6%. Source data unchanged.
