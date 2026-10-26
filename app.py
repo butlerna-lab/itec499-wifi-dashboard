@@ -13,7 +13,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 DATA_PATH = PROJECT_ROOT / "data" / "wifi_survey_synthetic.csv"
 
 CHART_COLORS = ["#e5d9f2", "#f5efff", "#cdc1ff", "#a594f9", "#7371fc"]
-RATING_COLORS = ["#10051f", "#2d104f", "#6840a4", "#b59aea", "#f0e6ff"]
+RATING_COLORS = ["#211452", "#7371FC", "#E0DFFE"]
 
 st.set_page_config(
     page_title="Campus Wi-Fi Reliability Analytics",

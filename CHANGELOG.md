@@ -472,3 +472,9 @@ repository creation onward.
 - Shifted Tablet to deep periwinkle (`#211452`) and Laptop to pale periwinkle
   (`#E0DFFE`), preserving their dark/light tones. Phone remains `#7371FC`.
 - Verification: Python syntax checked; device counts unchanged.
+
+## October 25, 2026 - Match heatmap to device periwinkles
+
+- Applied deep `#211452`, rich `#7371FC`, and pale `#E0DFFE` periwinkle as
+  heatmap color stops from low to high ratings; kept the 1-5 scale and data.
+- Verification: Python syntax checked.
