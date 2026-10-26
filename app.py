@@ -248,15 +248,15 @@ metric_columns = st.columns(4)
 metric_columns[0].metric("Survey responses", f"{len(filtered):,}")
 metric_columns[1].metric(
     "Average speed rating",
-    f"{filtered['speed_rating'].mean():.2f} out of 5",
+    f"{filtered['speed_rating'].mean():.2f} / 5",
 )
 metric_columns[2].metric(
     "Average reliability rating",
-    f"{filtered['reliability_rating'].mean():.2f} out of 5",
+    f"{filtered['reliability_rating'].mean():.2f} / 5",
 )
 metric_columns[3].metric(
     "Average satisfaction rating",
-    f"{filtered['satisfaction_rating'].mean():.2f} out of 5",
+    f"{filtered['satisfaction_rating'].mean():.2f} / 5",
 )
 
 left_chart, right_chart = st.columns(2)

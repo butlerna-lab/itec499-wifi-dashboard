@@ -441,3 +441,8 @@ repository creation onward.
 - Changed the three top average values from "/ 5" to "out of 5" for speed,
   reliability, and satisfaction. Calculations unchanged.
 - Verification: Python syntax checked; confirmed all three metric formats updated.
+
+## October 25, 2026 - Revert top average wording
+
+- Restored the three top averages to the previous "/ 5" format.
+- Verification: Python syntax checked; calculations unchanged.
