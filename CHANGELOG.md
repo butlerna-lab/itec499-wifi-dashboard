@@ -451,3 +451,8 @@ repository creation onward.
 
 - Hid the Streamlit top navigation/header bar. Dashboard hero and filters retained.
 - Verification: checked the header selector and display rule.
+
+## October 25, 2026 - Periwinkle average speed bars
+
+- Changed average speed bars to Periwinkle (`#CDC1FF`) from the chosen palette.
+- Verification: Python syntax checked; ratings and reliability color unchanged.

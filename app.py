@@ -283,7 +283,7 @@ with left_chart, st.container(border=True):
             y="average_rating",
             color="measure",
             color_discrete_map={
-                "average_speed": "#7371fc",
+                "average_speed": "#cdc1ff",
                 "average_reliability": "#F6DE95",
             },
             barmode="group",
