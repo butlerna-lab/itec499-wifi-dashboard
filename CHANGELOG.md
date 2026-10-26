@@ -318,3 +318,10 @@ repository creation onward.
 - Set comments backgrounds to yellow at 20% opacity; restored white text for
   contrast against the resulting dark background and kept text fully opaque.
 - Removed opaque individual comment fills. Verified CSS alpha value.
+
+## October 25, 2026 - Yellow comment margins only
+
+- Restored the comments section's original purple backdrop and controls.
+- Confined translucent yellow to a narrow margin around each comment, keeping
+  purple comment fills and white text.
+- Verification: checked that section-wide yellow background rules were removed.
