@@ -374,7 +374,7 @@ with time_chart, st.container(border=True):
 with st.container(border=True):
     st.subheader("Student comments by campus location")
     st.caption(
-        "The most frequently submitted comment is shown for the chosen location, with ties included. "
+        "The three most common comments are shown for the chosen location (or fewer if unavailable). "
         "Dashboard filters still apply; blank comments are omitted. This is a frequency summary, not an average sentiment."
     )
     comment_location = st.selectbox(
@@ -392,20 +392,18 @@ with st.container(border=True):
     else:
         for location, location_comments in comments.groupby("location", sort=True):
             counts = location_comments["comment"].value_counts()
-            highest_count = int(counts.max())
-            leaders = sorted(counts[counts.eq(highest_count)].index)
+            top_comments = sorted(counts.items(), key=lambda item: (-item[1], item[0]))[:3]
             with st.container(border=True):
                 st.markdown(
                     f'<span class="comment-location-bubble">{escape(str(location))}</span>',
                     unsafe_allow_html=True,
                 )
-                for comment in leaders:
+                for comment, count in top_comments:
                     st.text(comment)
-                st.caption(
-                    f"{highest_count:,} of {len(location_comments):,} comments "
-                    f"({highest_count / len(location_comments):.1%}) for each comment shown."
-                    + (" Tied for most common." if len(leaders) > 1 else "")
-                )
+                    st.caption(
+                        f"{count:,} of {len(location_comments):,} comments "
+                        f"({count / len(location_comments):.1%})."
+                    )
 
 with st.expander("Preview survey fields (comments are not shown)"):
     st.dataframe(

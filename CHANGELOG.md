@@ -297,3 +297,11 @@ repository creation onward.
 - Replaced the speed/reliability caption with a brief explanation of the
   average student ratings represented by the bars and their 1-5 scale.
 - Verification: Python syntax checked; chart data unchanged.
+
+## October 25, 2026 - Three most common comments
+
+- Show up to three distinct comments for the selected location, ranked by
+  frequency with alphabetical tie-breaking. Each has its own count/percentage.
+- Preserved filters, location bubbles, plain comment text, and missing handling.
+- Verification: Streamlit AppTest matched the displayed top three against
+  source-data counts for every location.
