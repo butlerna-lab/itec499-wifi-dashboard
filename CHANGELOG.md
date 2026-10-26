@@ -533,3 +533,12 @@ repository creation onward.
   so statistics remain available. Source comment content unchanged.
 - Verification: Streamlit AppTest rendered without exceptions and checked
   captions/expander labels contain no parentheses.
+
+## October 25, 2026 - Distinct, approachable section descriptions
+
+- Rewrote each section's description to explain its unique purpose in concise,
+  conversational language. Removed repeated filter explanations and combined
+  redundant generated-data footer sentences.
+- Clarified generated-data provenance in the hero subtitle/badge; section
+  titles, chart values, source data, and filtering remain unchanged.
+- Verification: Streamlit AppTest rendered all four charts and three comments.

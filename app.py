@@ -79,8 +79,8 @@ st.markdown(
     <div class="dashboard-hero">
         <div class="eyebrow">Trinity Washington University / ITEC 499</div>
         <h1>Campus Wi-Fi Reliability<br>Analytics Dashboard</h1>
-        <p>Explore student perspectives on speed, reliability, and satisfaction.</p>
-        <span class="badge">Survey-reported experiences</span>
+        <p>A campus-wide look at Wi-Fi experiences, brought to life with generated survey data.</p>
+        <span class="badge">Generated survey data</span>
     </div>
     """,
     unsafe_allow_html=True,
@@ -275,7 +275,7 @@ location_summary = (
 )
 with left_chart, st.container(border=True, key="speed-panel"):
     st.subheader("Speed and reliability by location")
-    st.caption("Average student ratings of Wi-Fi speed and reliability at each campus location.")
+    st.caption("See how Wi-Fi speed and reliability compare from one campus location to another, using average ratings.")
     render_chart(
         px.bar(
             location_summary,
@@ -303,7 +303,7 @@ with left_chart, st.container(border=True, key="speed-panel"):
 
 with right_chart, st.container(border=True, key="satisfaction-panel"):
     st.subheader("Satisfaction spread by location")
-    st.caption("Boxes show the middle half of ratings; the center line is the median.")
+    st.caption("See how closely satisfaction ratings agree at each location. Each box holds the middle half; its center line marks the median.")
     render_chart(
         px.box(
             filtered,
@@ -330,7 +330,7 @@ device_counts = (
 )
 with device_chart, st.container(border=True, key="device-panel"):
     st.subheader("Share of responses by device type")
-    st.caption("Each slice shows the percentage of survey responses for a device type. Percentages reflect the currently selected filters.")
+    st.caption("Laptops, phones, or tablets? Each slice shows how much of the selected response group uses that device.")
     render_chart(
         px.pie(
             device_counts,
@@ -351,7 +351,7 @@ with device_chart, st.container(border=True, key="device-panel"):
 
 with time_chart, st.container(border=True, key="heatmap-panel"):
     st.subheader("Satisfaction by location and time period")
-    st.caption("Each cell shows the average rating. Lighter purple indicates higher satisfaction; deeper purple indicates lower satisfaction. Blank cells have no valid ratings.")
+    st.caption("Explore how satisfaction varies through the day. Lighter cells show higher average ratings; darker cells show lower ones. Empty cells have no ratings.")
     satisfaction_grid = filtered.pivot_table(
         index="location",
         columns="time_period",
@@ -385,8 +385,8 @@ with st.container(border=True, key="student-comments"):
         unsafe_allow_html=True,
     )
     st.caption(
-        "The three most common comments are shown for the chosen location. "
-        "Percentages show how often each comment appears among the submitted comments for the selected location and filters."
+        "Find the three comments that come up most often at your chosen location. "
+        "Each percentage shows its share of the comments in your current selection."
     )
     comment_location = st.selectbox(
         "Comment location",
@@ -425,9 +425,8 @@ with st.expander("Preview survey fields"):
 
 st.markdown(
     '<p style="color: #ffffff; font-size: 0.85rem;">'
-    'For data privacy reasons, data was generated. '
-    'This dashboard uses generated survey data for demonstration only. '
-    'Results do not represent actual student reports or measured campus Wi-Fi performance '
+    'For data privacy reasons, this dashboard uses generated survey data for demonstration only. '
+    'It does not represent actual student reports or measured campus Wi-Fi performance '
     'and cannot establish causation.</p>',
     unsafe_allow_html=True,
 )
