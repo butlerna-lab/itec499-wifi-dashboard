@@ -461,3 +461,8 @@ repository creation onward.
 
 - Deepened average speed bars from `#CDC1FF` to `#A594F9`.
 - Verification: Python syntax checked; chart values unchanged.
+
+## October 25, 2026 - Rich periwinkle Phone slice
+
+- Changed the Phone donut slice to rich periwinkle (`#7371FC`).
+- Verification: Python syntax checked; other device colors and values unchanged.

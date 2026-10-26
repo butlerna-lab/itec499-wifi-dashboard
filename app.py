@@ -340,7 +340,7 @@ with device_chart, st.container(border=True):
             hole=0.5,
             color_discrete_map={
                 "Tablet": "#330A52",
-                "Phone": "#B665F4",
+                "Phone": "#7371FC",
                 "Laptop": "#EFDAFE",
             },
             labels={"device_type": "Device type", "responses": "Responses"},
