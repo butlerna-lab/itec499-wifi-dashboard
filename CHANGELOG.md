@@ -338,3 +338,8 @@ repository creation onward.
 - Preserved chart values, filters, labels, and colors.
 - Verification: Streamlit AppTest rendered all four charts and checked that
   hover mode and each trace's tooltip template are enabled.
+
+## October 25, 2026 - Revert interactive hovering
+
+- Reversed the last hover update, disabling hover labels on all graphs again.
+- Verification: Python syntax checked; restored the previous shared hover settings.
