@@ -596,3 +596,23 @@ repository creation onward.
 - Verification: eight unit tests passed; Streamlit AppTest rendered ten charts,
   checked combined filters, and handled a two-row and empty selection. Verified
   both original CSV copies match committed contents after newline normalization.
+
+## October 25, 2026 - Unique keys for deeper analysis charts
+
+- Updated render_deeper_chart to accept a required key and pass it directly
+  to st.plotly_chart; assigned six unique, stable keys to its callers.
+- Finished visual Rating relationships and Device satisfaction tabs with
+  sample-size tables, preserving existing styling and calculations.
+- Verification: Streamlit AppTest rendered twelve charts and combined filters
+  without exceptions or duplicate chart element IDs.
+
+## October 25, 2026 - Prevent duplicate Plotly element IDs
+
+- Audited every st.plotly_chart call and both rendering helpers. Both helpers
+  now require a key and forward it explicitly; all twelve chart instances
+  supply distinct stable names independent of filtered data.
+- Kept all existing visualizations, styling, filtering, and calculations.
+- Added regression tests checking all chart call sites, unique keys, twelve
+  rendered charts, repeat renders, and combined filter changes.
+- Verification: all ten tests passed, including Streamlit AppTest with no
+  duplicate element IDs or rendering exceptions.

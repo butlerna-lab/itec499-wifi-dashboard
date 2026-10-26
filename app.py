@@ -118,7 +118,7 @@ pio.templates["campus"] = go.layout.Template(
 px.defaults.template = "campus"
 
 
-def render_chart(figure, **kwargs):
+def render_chart(figure, *, key, **kwargs):
     """Keep labels readable against framed, dark purple chart backgrounds."""
     light = "#ffffff"
     background = "#242344"
@@ -181,7 +181,7 @@ def render_chart(figure, **kwargs):
                          hovertemplate="<b>%{y}</b><br>%{x}<br>%{z:.2f} / 5<extra></extra>")
     figure.update_traces(hovertemplate=None, hoverinfo="skip")
     figure.update_layout(hovermode=False)
-    st.plotly_chart(figure, **kwargs)
+    st.plotly_chart(figure, key=key, **kwargs)
 
 try:
     survey = load_survey(DATA_PATH)
@@ -305,7 +305,7 @@ with left_chart, st.container(border=True, key="speed-panel"):
         ),
         width="stretch",
         theme=None,
-    )
+     key="speed_reliability_by_location")
 
 with right_chart, st.container(border=True, key="satisfaction-panel"):
     st.subheader("Satisfaction spread by location")
@@ -325,7 +325,7 @@ with right_chart, st.container(border=True, key="satisfaction-panel"):
         ).update_xaxes(title_text=None),
         width="stretch",
         theme=None,
-    )
+     key="satisfaction_box_by_location")
 
 device_chart, time_chart = st.columns(2)
 device_counts = (
@@ -353,7 +353,7 @@ with device_chart, st.container(border=True, key="device-panel"):
         ).update_traces(textinfo="percent+label"),
         width="stretch",
         theme=None,
-    )
+     key="device_response_share")
 
 with time_chart, st.container(border=True, key="heatmap-panel"):
     st.subheader("Satisfaction by location and time period")
@@ -383,7 +383,29 @@ with time_chart, st.container(border=True, key="heatmap-panel"):
             ).update_xaxes(title_text=None, side="top").update_yaxes(title_text=None),
             width="stretch",
             theme=None,
-        )
+         key="satisfaction_location_time")
+
+def render_deeper_chart(figure, *, key):
+    """Style added analyses without changing the existing charts or scales."""
+    figure.update_layout(
+        template="campus", paper_bgcolor="#242344", plot_bgcolor="#242344",
+        font=dict(family="Space Mono, monospace", color="#ffffff", size=12),
+        height=440, margin=dict(l=45, r=30, t=80, b=50),
+        legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.03, x=0,
+                    font=dict(color="#ffffff")),
+        coloraxis_colorbar=dict(tickfont=dict(color="#ffffff"), title_font_color="#ffffff"),
+        hovermode=False,
+    )
+    figure.update_xaxes(showgrid=False, zeroline=False, tickfont_color="#ffffff", title_font_color="#ffffff")
+    figure.update_yaxes(showgrid=False, zeroline=False, tickfont_color="#ffffff", title_font_color="#ffffff")
+    figure.update_traces(hoverinfo="skip", hovertemplate=None)
+    st.plotly_chart(
+        figure,
+        width="stretch",
+        theme=None,
+        key=key,
+    )
+
 
 with st.container(border=True, key="analysis-panel"):
     st.subheader("Explore the survey results")
@@ -417,7 +439,7 @@ with st.container(border=True, key="analysis-panel"):
         )
         location_chart.update_yaxes(title_text="Response count", rangemode="tozero", secondary_y=False)
         location_chart.update_yaxes(title_text="Average satisfaction", range=[1, 5], dtick=1, secondary_y=True)
-        render_chart(location_chart, width="stretch", theme=None)
+        render_chart(location_chart, width="stretch", theme=None, key="location_responses_satisfaction")
         st.caption("Compare satisfaction and reliability alongside the number of responses behind each location.")
         st.dataframe(
             locations.rename(columns={
@@ -438,22 +460,38 @@ with st.container(border=True, key="analysis-panel"):
             "reliability_rating": "Reliability",
             "satisfaction_rating": "Satisfaction",
         }
-        st.dataframe(
-            correlations.rename(index=rating_names, columns=rating_names).style.format(
-                "{:.3f}", na_rep="Unavailable"
-            ),
-            width="stretch",
-        )
-        st.caption("Relationships are unavailable when there are too few paired ratings or a rating has no variation.")
+        relationship_matrix, relationship_counts = correlation_analysis(filtered)
+        if relationship_matrix.notna().any().any():
+            render_deeper_chart(px.imshow(
+                relationship_matrix.rename(index=rating_names, columns=rating_names),
+                text_auto=".2f", aspect="auto", zmin=-1, zmax=1,
+                color_continuous_scale=["#030311", "#7371fc", "#e0dffe"],
+                labels={"color": "Pearson r"},
+            ).update_traces(textfont=dict(color="#ffffff", shadow="auto")), key="rating_relationships_heatmap")
+        else:
+            st.info("At least three paired ratings with variation are needed to show relationships.")
+        st.caption("Lighter cells show stronger positive relationships. Blank cells cannot be estimated; relationships do not prove causation.")
+        with st.expander("Sample sizes for rating pairs"):
+            st.dataframe(relationship_counts.rename(index=rating_names, columns=rating_names), width="stretch")
     with device_tab:
         st.caption("See average satisfaction for each device, with the number of available ratings to give it context.")
-        st.dataframe(
-            devices.rename(columns={"mean": "Average satisfaction", "count": "Ratings"})
-            .rename_axis("Device type").style.format(
-                {"Average satisfaction": "{:.2f}", "Ratings": "{:,.0f}"}, na_rep="Unavailable"
-            ),
-            width="stretch",
-        )
+        device_plot = devices.reset_index().dropna(subset=["mean"])
+        if device_plot.empty:
+            st.info("No valid satisfaction ratings are available for this selection.")
+        else:
+            render_deeper_chart(px.bar(
+                device_plot, x="mean", y="device_type", color="device_type", orientation="h",
+                color_discrete_map={"Laptop": "#e0dffe", "Phone": "#7371fc", "Tablet": "#151452"},
+                text="mean", custom_data=["count"], range_x=[0, 5],
+                labels={"mean": "Average satisfaction", "device_type": ""},
+            ).update_traces(
+                texttemplate="%{text:.2f} / 5 | n=%{customdata[0]}",
+                textposition="auto", textfont=dict(color="#ffffff", shadow="auto"),
+            ).update_layout(showlegend=False), key="device_satisfaction_comparison")
+        st.caption("Longer bars mean higher average satisfaction in this generated sample. Counts show how many ratings support each bar.")
+        with st.expander("Device rating counts"):
+            st.dataframe(devices.rename(columns={"mean": "Average satisfaction", "count": "Ratings"})
+                         .rename_axis("Device type"), width="stretch")
     with issue_tab:
         known_frequencies = filtered["issue_frequency"].dropna()
         frequent_count = int(known_frequencies.isin(["Often", "Always"]).sum())
@@ -480,26 +518,9 @@ with st.container(border=True, key="analysis-panel"):
                     margin=dict(t=90),
                 ).update_xaxes(title_text=None),
                 width="stretch", theme=None,
-            )
+             key="issue_types_by_location")
             st.caption("Each location totals 100% of responses with a known issue type. None means no issue; blank issue types are excluded.")
         st.caption("Missing ratings are left unfilled. Averages use available ratings; correlation pairs may use different numbers of responses.")
-
-def render_deeper_chart(figure):
-    """Style added analyses without changing the existing charts or scales."""
-    figure.update_layout(
-        template="campus", paper_bgcolor="#242344", plot_bgcolor="#242344",
-        font=dict(family="Space Mono, monospace", color="#ffffff", size=12),
-        height=440, margin=dict(l=45, r=30, t=80, b=50),
-        legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.03, x=0,
-                    font=dict(color="#ffffff")),
-        coloraxis_colorbar=dict(tickfont=dict(color="#ffffff"), title_font_color="#ffffff"),
-        hovermode=False,
-    )
-    figure.update_xaxes(showgrid=False, zeroline=False, tickfont_color="#ffffff", title_font_color="#ffffff")
-    figure.update_yaxes(showgrid=False, zeroline=False, tickfont_color="#ffffff", title_font_color="#ffffff")
-    figure.update_traces(hoverinfo="skip", hovertemplate=None)
-    st.plotly_chart(figure, width="stretch", theme=None)
-
 
 with st.container(border=True, key="deeper-analysis"):
     st.subheader("A deeper look at Wi-Fi experiences")
@@ -520,7 +541,7 @@ with st.container(border=True, key="deeper-analysis"):
                 readable, text_auto=".2f", aspect="auto", zmin=-1, zmax=1,
                 color_continuous_scale=["#030311", "#7371fc", "#e0dffe"],
                 labels={"color": "Pearson r"},
-            ).update_traces(textfont=dict(color="#ffffff", shadow="auto")))
+            ).update_traces(textfont=dict(color="#ffffff", shadow="auto")), key="deeper_correlation_heatmap")
         else:
             st.info("There are too few paired ratings or no variation to show correlations. Each pair needs at least three valid responses.")
         st.caption("Near +1 means ratings tend to rise together; near -1 means they move in opposite directions. Near zero means little straight-line relationship. Blank cells cannot be estimated.")
@@ -541,7 +562,7 @@ with st.container(border=True, key="deeper-analysis"):
                 category_orders={"frequency": FREQUENCIES},
                 color_discrete_map=dict(zip(FREQUENCIES, ["#e0dffe", "#9694f9", "#7371fc", "#313078", "#F6DE95"])),
                 range_y=[0, 100], labels={"location": "", "percentage": "%", "frequency": ""},
-            ))
+            ), key="location_issue_frequency")
             frequent_by_location = usable.loc[usable["frequency"].isin(["Often", "Always"])].groupby("location")["percentage"].sum()
             leader = frequent_by_location.idxmax()
             st.caption(f"{leader} has the highest share of Often or Always responses in this selection: {frequent_by_location[leader]:.1f}%. Small groups can shift this comparison considerably.")
@@ -560,7 +581,7 @@ with st.container(border=True, key="deeper-analysis"):
                 color_discrete_map={"Laptop": "#e0dffe", "Phone": "#7371fc", "Tablet": "#151452"},
                 range_y=[0, 5], labels={"device_type": "", "mean": "Average satisfaction"},
             ).update_traces(texttemplate="n=%{text}", textposition="outside", cliponaxis=False,
-                            textfont_color="#ffffff"))
+                            textfont_color="#ffffff"), key="deeper_device_satisfaction")
             best = usable_devices.loc[usable_devices["mean"].idxmax()]
             st.caption(f"{best['device_type']} has the highest average here: {best['mean']:.2f} out of 5, from {int(best['n']):,} ratings. Device groups differ in size, so this does not show that the device caused the rating.")
         st.dataframe(device_summary.rename(columns={"device_type": "Device", "responses": "Responses", "n": "Valid ratings", "mean": "Average satisfaction"}), hide_index=True, width="stretch")
@@ -578,7 +599,7 @@ with st.container(border=True, key="deeper-analysis"):
                 color_discrete_sequence=["#9694f9"], opacity=0.35,
                 labels={"satisfaction_rating": "Recorded satisfaction", "fitted_satisfaction": "Fitted satisfaction"},
             ).add_shape(type="line", x0=1, x1=5, y0=1, y1=5,
-                        line=dict(color="#F6DE95", dash="dash")))
+                        line=dict(color="#F6DE95", dash="dash")), key="regression_fitted_satisfaction")
             for predictor in ["Speed", "Reliability"]:
                 value = coefficients[predictor]
                 direction = "higher" if value >= 0 else "lower"
