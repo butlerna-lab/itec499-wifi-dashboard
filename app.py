@@ -425,7 +425,7 @@ with st.expander("Preview survey fields (comments are not shown)"):
 
 st.markdown(
     '<p style="color: #ffffff; font-size: 0.85rem;">'
-    'This dashboard uses fabricated (synthetic) survey data for demonstration only. '
+    'This dashboard uses generated survey data for demonstration only. '
     'Results do not represent actual student reports or measured campus Wi-Fi performance '
     'and cannot establish causation.</p>',
     unsafe_allow_html=True,

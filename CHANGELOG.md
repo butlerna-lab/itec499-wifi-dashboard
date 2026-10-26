@@ -403,3 +403,8 @@ repository creation onward.
   the data is fabricated/synthetic and used for demonstration only, representing
   neither actual student reports nor measured campus Wi-Fi performance.
 - Verification: Python syntax checked; dataset unchanged.
+
+## October 25, 2026 - Generated-data wording
+
+- Changed the footer wording to "generated survey data" while retaining the
+  demonstration-only disclosure. Verification: Python syntax checked.
