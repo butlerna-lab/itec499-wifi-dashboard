@@ -377,3 +377,8 @@ repository creation onward.
   main hero's purple gradient, yellow border, pixel accent, and retro type.
 - Preserved heading wording, summaries, data, and location selection.
 - Verification: Streamlit AppTest rendered the new banner without exceptions.
+
+## October 25, 2026 - Shorten comments description
+
+- Removed the final sentence from the comments description.
+- Verification: Python syntax checked; comment calculations unchanged.

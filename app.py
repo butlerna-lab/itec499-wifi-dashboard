@@ -386,7 +386,7 @@ with st.container(border=True, key="student-comments"):
     )
     st.caption(
         "The three most common comments are shown for the chosen location (or fewer if unavailable). "
-        "Dashboard filters still apply; blank comments are omitted. This is a frequency summary, not an average sentiment."
+        "Dashboard filters still apply; blank comments are omitted."
     )
     comment_location = st.selectbox(
         "Comment location",
