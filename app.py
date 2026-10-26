@@ -294,7 +294,7 @@ with left_chart, st.container(border=True):
                 "measure": "Measure",
             },
         ).update_xaxes(title_text=None).update_layout(
-            legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
+            legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
             margin=dict(t=70),
         ),
         width="stretch",

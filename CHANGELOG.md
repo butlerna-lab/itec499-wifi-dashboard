@@ -365,3 +365,8 @@ repository creation onward.
 - Moved the speed/reliability measure legend above the grouped bar chart in
   a horizontal row with space reserved above the plotting area.
 - Verification: Streamlit AppTest confirmed the legend placement/orientation.
+
+## October 25, 2026 - Remove measure legend title
+
+- Removed the Measure title from the bar chart legend, retaining both entries.
+- Verification: Python syntax checked.
