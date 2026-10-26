@@ -91,6 +91,11 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+st.html(
+    (PROJECT_ROOT / "assets" / "star_trail.html").read_text(encoding="utf-8"),
+    unsafe_allow_javascript=True,
+)
+
 pio.templates["campus"] = go.layout.Template(
     layout=go.Layout(
         paper_bgcolor="#f5efff",

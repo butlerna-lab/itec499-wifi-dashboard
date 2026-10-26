@@ -349,3 +349,13 @@ repository creation onward.
 - Added a soft white frame glow when hovering over any chart.
 - Kept data hover labels disabled; respected reduced-motion preferences.
 - Verification: checked the shared chart hover selector and CSS declarations.
+
+## October 25, 2026 - Mouse-following pixel star trail
+
+- Added small, translucent purple/yellow stars that follow mouse movement,
+  fade after 600 ms, and ignore pointer input. Limited particle count/rate.
+- Disabled the effect for reduced-motion preferences and touch pointers;
+  cleans up previous listeners on reruns to avoid duplicate trails.
+- Required Streamlit 1.66+ for supported inline JavaScript rendering.
+- Verification: Streamlit AppTest rendered all four charts without exceptions.
+  Mouse animation requires browser interaction; it was not visually automated.

@@ -1,0 +1,46 @@
+<script>
+(() => {
+  const key = '__wifiDashboardStarTrail';
+  window[key]?.();
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = matchMedia('(pointer: fine)');
+  const stars = new Set();
+  let last = 0;
+  let step = 0;
+  function removeStars() {
+    stars.forEach(star => star.remove());
+    stars.clear();
+  }
+  function move(event) {
+    if (reduced.matches || !fine.matches || event.pointerType === 'touch') return;
+    const now = performance.now();
+    if (now - last < 45 || stars.size >= 20) return;
+    last = now;
+    const star = document.createElement('span');
+    star.setAttribute('aria-hidden', 'true');
+    const color = ['#cdc1ff', '#f2cf66', '#a594f9'][step++ % 3];
+    Object.assign(star.style, {
+      position: 'fixed', left: `${event.clientX}px`, top: `${event.clientY}px`,
+      width: '9px', height: '9px', background: color,
+      clipPath: 'polygon(40% 0,60% 0,60% 30%,70% 40%,100% 40%,100% 60%,70% 60%,60% 70%,60% 100%,40% 100%,40% 70%,30% 60%,0 60%,0 40%,30% 40%,40% 30%)',
+      pointerEvents: 'none', zIndex: '999990', opacity: '.65'
+    });
+    document.body.appendChild(star);
+    stars.add(star);
+    const animation = star.animate([
+      {transform: 'translate(-50%, -50%) scale(1)', opacity: .65},
+      {transform: `translate(${(step % 2 ? -1 : 1) * 14}px, 24px) scale(.1)`, opacity: 0}
+    ], {duration: 600, easing: 'ease-out'});
+    animation.onfinish = () => { star.remove(); stars.delete(star); };
+  }
+  document.addEventListener('pointermove', move, {passive: true});
+  reduced.addEventListener('change', removeStars);
+  fine.addEventListener('change', removeStars);
+  window[key] = () => {
+    document.removeEventListener('pointermove', move);
+    reduced.removeEventListener('change', removeStars);
+    fine.removeEventListener('change', removeStars);
+    removeStars();
+  };
+})();
+</script>
