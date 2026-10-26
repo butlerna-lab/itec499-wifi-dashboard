@@ -186,12 +186,3 @@
     letter-spacing: .04em;
     box-shadow: 2px 3px 0 #211741;
 }
-
-/* Keep yellow confined to the margins around individual comments. */
-.st-key-student-comments [data-testid="stText"] {
-    background: #211741;
-    color: #ffffff;
-    border: none;
-    margin: 8px 6px;
-    box-shadow: 0 0 0 6px rgba(242, 207, 102, 0.2);
-}

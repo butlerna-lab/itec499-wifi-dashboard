@@ -325,3 +325,9 @@ repository creation onward.
 - Confined translucent yellow to a narrow margin around each comment, keeping
   purple comment fills and white text.
 - Verification: checked that section-wide yellow background rules were removed.
+
+## October 25, 2026 - Restore original comment styling
+
+- Removed yellow comment-margin accents and restored the original purple
+  comment cards. Existing location badges and general section borders retained.
+- Verification: confirmed the yellow comment-margin CSS override was removed.
