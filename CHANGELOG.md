@@ -413,3 +413,9 @@ repository creation onward.
 
 - Added the requested statement: "For data privacy reasons, data was generated."
 - Retained the demonstration-only disclosure. Python syntax verified.
+
+## October 25, 2026 - Simplify remaining rating axis titles
+
+- Removed parenthesized 1-5 ranges from Average rating and Satisfaction rating
+  axis titles. Kept numeric scales and chart descriptions unchanged.
+- Verification: Python syntax checked.

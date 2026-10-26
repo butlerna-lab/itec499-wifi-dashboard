@@ -290,7 +290,7 @@ with left_chart, st.container(border=True):
             range_y=[0, 5],
             labels={
                 "location": "Campus location",
-                "average_rating": "Average rating (1–5)",
+                "average_rating": "Average rating",
                 "measure": "Measure",
             },
         ).update_xaxes(title_text=None).update_layout(
@@ -314,7 +314,7 @@ with right_chart, st.container(border=True):
             range_y=[0.5, 5.5],
             labels={
                 "location": "Campus location",
-                "satisfaction_rating": "Satisfaction rating (1-5)",
+                "satisfaction_rating": "Satisfaction rating",
             },
         ),
         width="stretch",
