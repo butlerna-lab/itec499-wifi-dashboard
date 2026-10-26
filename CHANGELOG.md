@@ -419,3 +419,8 @@ repository creation onward.
 - Removed parenthesized 1-5 ranges from Average rating and Satisfaction rating
   axis titles. Kept numeric scales and chart descriptions unchanged.
 - Verification: Python syntax checked.
+
+## October 25, 2026 - Remove satisfaction location axis title
+
+- Removed Campus location beneath the satisfaction box plot; location tick
+  labels and data remain unchanged. Python syntax verified.

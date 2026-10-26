@@ -316,7 +316,7 @@ with right_chart, st.container(border=True):
                 "location": "Campus location",
                 "satisfaction_rating": "Satisfaction rating",
             },
-        ),
+        ).update_xaxes(title_text=None),
         width="stretch",
         theme=None,
     )
