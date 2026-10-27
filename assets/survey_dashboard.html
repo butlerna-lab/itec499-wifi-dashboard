@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trinity Washington University Wi-Fi Satisfaction</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#172033;font:15px system-ui,sans-serif}
+header{background:#16213e;color:white;padding:28px max(24px,calc((100% - 1180px)/2))}h1{margin:0;font-size:clamp(24px,4vw,34px)}header p{color:#d2ddf2;line-height:1.6}
+main{max-width:1230px;margin:auto;padding:24px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:white;border:1px solid #dde4ef;border-radius:12px;padding:20px;min-width:0}.metric{font-size:29px;font-weight:750;color:#215bb5}.label,.note{color:#53627a;font-size:13px;line-height:1.6}h2{font-size:18px;margin:0 0 14px}.section{margin-top:20px}.charts,.summaries{grid-template-columns:repeat(2,minmax(0,1fr))}
+.filters{display:flex;align-items:end;gap:16px;flex-wrap:wrap}label{display:grid;gap:6px;font-weight:600}select,button{font:inherit;padding:10px 14px;border:1px solid #aabbd3;border-radius:7px;background:white;color:#172033}button{background:#215bb5;color:white;cursor:pointer}select:focus-visible,button:focus-visible{outline:3px solid #78b8f0;outline-offset:3px}
+.bar-row{display:grid;grid-template-columns:140px minmax(0,1fr) 92px;gap:10px;align-items:center;margin:12px 0;font-size:13px}.track{height:22px;background:#edf1f7;border-radius:5px}.bar{height:100%;border-radius:5px;background:#2874c7}.bar-value{text-align:right;font-variant-numeric:tabular-nums}.sample{display:block;color:#53627a;font-size:11px}
+.table{overflow:auto;max-height:480px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:11px;text-align:left;border-bottom:1px solid #e1e7f0;white-space:nowrap}th{position:sticky;top:0;background:#eaf1fa;color:#233d66}tbody tr:nth-child(even){background:#f6f9fd}caption{text-align:left;padding-bottom:12px;color:#53627a}ul{padding-left:20px;line-height:1.9}.empty{color:#53627a;padding:12px 0}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.charts,.summaries{grid-template-columns:1fr}}
+@media(max-width:460px){main{padding:14px}.grid{grid-template-columns:1fr}.bar-row{grid-template-columns:110px minmax(0,1fr) 78px;gap:6px}.card{padding:16px}select{max-width:100%}}
+</style></head><body>
+<header><h1>Trinity Washington University</h1><p>Wi-Fi Satisfaction Dashboard · ITEC 499 Capstone<br>Synthetic survey data for demonstration — ratings describe perceptions, not measured network performance.</p></header>
+<main>
+<h2>Full survey overview</h2><p class="note">These four cards always summarize the entire dataset. Ratings range from 1 (lowest) to 5 (highest); unavailable ratings are excluded from averages.</p>
+<div class="grid" id="overall-metrics"></div>
+<section class="card section" aria-label="Survey filters"><div class="filters"><label>Campus building<select id="building"><option value="">All buildings</option></select></label><label>Device type<select id="device"><option value="">All devices</option></select></label><button id="reset" type="button">Reset filters</button></div><p id="selection" role="status" aria-live="polite"></p><p class="note">The charts, selected-results cards, summaries, and table below follow both filters.</p></section>
+<section class="section"><h2>Selected results</h2><div class="grid" id="selected-metrics"></div></section>
+<div class="grid charts section">
+<section class="card"><h2>Average Wi-Fi satisfaction by campus building</h2><p class="note">Average satisfaction rating · scale 1–5</p><div id="satisfaction-chart"></div></section>
+<section class="card"><h2>Average Wi-Fi speed rating by building</h2><p class="note">Perceived speed rating · scale 1–5, not Mbps</p><div id="speed-chart"></div></section>
+<section class="card"><h2>Average Wi-Fi reliability rating by building</h2><p class="note">Average reliability rating · scale 1–5</p><div id="reliability-chart"></div></section>
+<section class="card"><h2>Most common Wi-Fi issues</h2><p class="note">Number of responses by reported issue; “None” means no issue.</p><div id="issues-chart"></div></section>
+<section class="card"><h2>Frequency of Wi-Fi problems</h2><p class="note">Number of responses by how often problems occur</p><div id="frequency-chart"></div></section>
+<section class="card"><h2>Wi-Fi satisfaction by device type</h2><p class="note">Average satisfaction rating · scale 1–5</p><div id="device-chart"></div></section>
+<section class="card"><h2>Wi-Fi satisfaction by time of day</h2><p class="note">Average satisfaction rating · scale 1–5</p><div id="time-chart"></div></section>
+</div>
+<div class="grid summaries section"><section class="card"><h2>Buildings with lowest average satisfaction</h2><p class="note">Up to three buildings in the selection, lowest average first. Counts provide context; these results do not establish causes.</p><div id="lowest"></div></section><section class="card"><h2>Most common Wi-Fi complaints</h2><p class="note">Top issue types excluding “None.” Percentages use all selected responses with a known issue type.</p><div id="complaints"></div></section></div>
+<section class="card section"><h2>Survey response data</h2><div class="table"><table><caption id="table-caption"></caption><thead><tr><th scope="col">Response ID</th><th scope="col">Location</th><th scope="col">Device type</th><th scope="col">Speed rating</th><th scope="col">Reliability rating</th><th scope="col">Satisfaction rating</th><th scope="col">Issue frequency</th><th scope="col">Issue type</th></tr></thead><tbody id="survey-table"></tbody></table></div></section>
+<p class="note">Missing or invalid ratings appear as “Unavailable,” never zero. Counts include every CSV response. Synthetic findings do not represent actual student feedback or measured campus network performance.</p>
+<noscript><p>Enable JavaScript to display the embedded survey data and filters.</p></noscript>
+</main>
+<script id="survey-data" type="application/json">__SURVEY_DATA__</script>
+<script>
+'use strict';
+const rows=JSON.parse(document.getElementById('survey-data').textContent);
+const buildings=['Paden','Main','Cuvilly','Trinity Center','Kerby'];
+const fields=['response_id','location','device_type','speed_rating','reliability_rating','satisfaction_rating','issue_frequency','issue_type'];
+const $=id=>document.getElementById(id);
+// All CSV text enters the DOM as text, never executable HTML.
+const element=(tag,text,className)=>{const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;};
+const known=value=>value!==null&&value!==undefined&&value!=='';
+const average=(data,key)=>{const values=data.map(row=>row[key]).filter(value=>typeof value==='number'&&Number.isFinite(value));return values.length?values.reduce((a,b)=>a+b,0)/values.length:null;};
+const score=value=>value===null?'Unavailable':value.toFixed(2);
+function metrics(id,data){
+ const cards=[['Total survey responses',data.length.toLocaleString()],['Average Wi-Fi satisfaction rating (1–5)',score(average(data,'satisfaction_rating'))],['Average speed rating (1–5)',score(average(data,'speed_rating'))],['Average reliability rating (1–5)',score(average(data,'reliability_rating'))]];
+ $(id).replaceChildren(...cards.map(([label,value])=>{const card=element('div',undefined,'card');card.append(element('div',value,'metric'),element('div',label,'label'));return card;}));
+}
+function groups(data,key,preferred=[]){return [...new Set([...preferred,...data.map(row=>row[key]||'Unknown')])].map(label=>[label,data.filter(row=>(row[key]||'Unknown')===label)]).filter(([,items])=>items.length);}
+function averages(data,key,rating,preferred=[]){return groups(data,key,preferred).map(([label,items])=>({label,value:average(items,rating),n:items.filter(row=>row[rating]!==null).length}));}
+function counts(data,key,preferred=[]){return groups(data,key,preferred).map(([label,items])=>({label,value:items.length}));}
+function bars(id,items,rating=false){
+ const peak=rating?5:Math.max(1,...items.map(item=>item.value||0));$(id).replaceChildren();
+ if(!items.length){$(id).append(element('p','No responses match these filters.','empty'));return;}
+ items.forEach(item=>{const row=element('div',undefined,'bar-row'),label=element('span',item.label),track=element('div',undefined,'track'),bar=element('div',undefined,'bar'),value=element('span',rating?score(item.value):item.value.toLocaleString(),'bar-value');bar.style.width=`${100*(item.value||0)/peak}%`;track.append(bar);if(rating)value.append(element('span',`n=${item.n}`,'sample'));row.append(label,track,value);$(id).append(row);});
+}
+function list(id,items){const ul=element('ul');items.forEach(text=>ul.append(element('li',text)));$(id).replaceChildren(items.length?ul:element('p','No available data for this selection.','empty'));}
+// One render function keeps every filtered view synchronized.
+function render(){
+ const data=rows.filter(row=>(!$('building').value||row.location===$('building').value)&&(!$('device').value||row.device_type===$('device').value));
+ $('selection').textContent=`Showing ${data.length.toLocaleString()} of ${rows.length.toLocaleString()} responses · ${$('building').value||'All buildings'} · ${$('device').value||'All devices'}`;
+ metrics('selected-metrics',data);
+ const satisfaction=averages(data,'location','satisfaction_rating',buildings);
+ bars('satisfaction-chart',satisfaction,true);bars('speed-chart',averages(data,'location','speed_rating',buildings),true);bars('reliability-chart',averages(data,'location','reliability_rating',buildings),true);
+ bars('issues-chart',counts(data,'issue_type').sort((a,b)=>b.value-a.value));bars('frequency-chart',counts(data,'issue_frequency',['Never','Rarely','Sometimes','Often','Always']));
+ bars('device-chart',averages(data,'device_type','satisfaction_rating'),true);bars('time-chart',averages(data,'time_period','satisfaction_rating',['Morning','Afternoon','Evening','Night']),true);
+ list('lowest',satisfaction.filter(item=>item.value!==null).sort((a,b)=>a.value-b.value||a.label.localeCompare(b.label)).slice(0,3).map(item=>`${item.label}: ${score(item.value)} / 5 (${item.n} ratings)`));
+ const knownIssues=data.filter(row=>known(row.issue_type));
+ list('complaints',counts(knownIssues,'issue_type').filter(item=>item.label.toLowerCase()!=='none').sort((a,b)=>b.value-a.value||a.label.localeCompare(b.label)).slice(0,3).map(item=>`${item.label}: ${item.value} responses (${(100*item.value/knownIssues.length).toFixed(1)}%)`));
+ const fragment=document.createDocumentFragment();data.forEach(row=>{const tr=element('tr');fields.forEach(key=>tr.append(element('td',known(row[key])?String(row[key]):'Unavailable')));fragment.append(tr);});
+ if(!data.length){const tr=element('tr'),td=element('td','No responses match these filters.');td.colSpan=8;tr.append(td);fragment.append(tr);}
+ $('survey-table').replaceChildren(fragment);$('table-caption').textContent=`${data.length.toLocaleString()} responses · Scroll to view all rows. Ratings use a 1–5 scale.`;
+}
+for(const [id,key,preferred] of [['building','location',buildings],['device','device_type',[]]]){
+ const options=[...new Set([...preferred,...rows.map(row=>row[key]).filter(known)])];options.forEach(value=>{const option=element('option',value);option.value=value;$(id).append(option);});$(id).addEventListener('change',render);
+}
+$('reset').addEventListener('click',()=>{$('building').value='';$('device').value='';render();});
+metrics('overall-metrics',rows);render();
+</script></body></html>

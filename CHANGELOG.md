@@ -1,5 +1,31 @@
 # Dashboard change history
 
+## October 27, 2026 - Compatible standalone HTML capstone dashboard
+
+- Requested behavior: explicitly update the original HTML generator to use the
+  actual survey CSV, retain its blue-and-white design, add seven survey charts,
+  correct full-dataset metrics, table, filters, summaries, and run instructions.
+- Inspected all 11 CSV headers and confirmed 1,000 responses across the five
+  specified buildings. Replaced nonexistent network/signal/band requirements and
+  the original top-25 calculations with survey fields and valid-rating averages.
+- `wifi sat.capstone` now calls the readable standard-library generator in
+  `survey_dashboard.py`; `assets/survey_dashboard.html` contains the responsive
+  template and plain JavaScript. Both entry points generate the same offline HTML.
+- Added building/device filters, reset, selected-result cards, seven horizontal
+  charts, lowest-satisfaction buildings, complaint counts/shares, and the full
+  eight-column table. Overall cards continue to use the entire dataset.
+- Invalid ratings are excluded from averages without dropping responses; unknown
+  categories and empty selections are handled. Embedded JSON and DOM text prevent
+  CSV content from being interpreted as HTML. Original CSV files and the separate
+  Streamlit `app.py` are unchanged.
+- Verification: both generator commands ran successfully; all 14 unit/AppTest
+  tests passed. Edge browser checks passed for all 24 building/device combinations,
+  independently checked selected counts/averages, reset, seven charts, mobile
+  layout, missing/invalid data, no-match and empty datasets, with no JS errors.
+  Full-data means: satisfaction 3.212, speed 3.234, reliability 3.229.
+- Updated README with VS Code commands, calculation rules, test commands, and a
+  timed five-minute demonstration outline. Generated HTML stays excluded from Git.
+
 ## October 27, 2026 - Horizontal connection issue bars
 
 - Requested behavior: make the Connection issues bar chart horizontal.
