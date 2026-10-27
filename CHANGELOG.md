@@ -1,5 +1,13 @@
 # Dashboard change history
 
+## October 27, 2026 - Remove rating relationships
+
+- Requested behavior: remove the rating relationship section from the dashboard.
+- Removed the Rating relationships tab, heatmap, sample-size table, and related
+  captions/import from `app.py`. Updated chart-count expectations to eight.
+- Verification: all 10 tests passed, including Streamlit rendering, reruns,
+  filtered chart rendering, and unique chart keys. Legacy script unchanged.
+
 ## October 27, 2026 - SQL Server connection test
 
 - Requested behavior: create a test SQL Server database connection.

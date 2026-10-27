@@ -10,7 +10,7 @@ import streamlit as st
 from utils.data_loader import load_survey
 from analysis.survey_analysis import analyze_frame
 from utils.analysis import (
-    correlation_analysis, regression_analysis,
+    regression_analysis,
 )
 
 
@@ -418,9 +418,9 @@ def render_deeper_chart(figure, *, key):
 with st.container(border=True, key="analysis-panel"):
     st.subheader("Explore the survey results")
     st.caption("A closer look at the generated responses in your current selection.")
-    locations, correlations, frequent_issues, devices, issues = analyze_frame(filtered)
-    location_tab, correlation_tab, device_tab, issue_tab, regression_tab = st.tabs(
-        ["Location averages", "Rating relationships", "Device satisfaction", "Connection issues", "Regression analysis"]
+    locations, _, frequent_issues, devices, issues = analyze_frame(filtered)
+    location_tab, device_tab, issue_tab, regression_tab = st.tabs(
+        ["Location averages", "Device satisfaction", "Connection issues", "Regression analysis"]
     )
     with location_tab:
         st.subheader("Responses and satisfaction by location")
@@ -461,26 +461,6 @@ with st.container(border=True, key="analysis-panel"):
             }, na_rep="Unavailable"),
             width="stretch",
         )
-    with correlation_tab:
-        st.caption("Values closer to 1 indicate ratings that tend to rise together. Pearson correlations of generated ratings do not establish cause and effect.")
-        rating_names = {
-            "speed_rating": "Speed",
-            "reliability_rating": "Reliability",
-            "satisfaction_rating": "Satisfaction",
-        }
-        relationship_matrix, relationship_counts = correlation_analysis(filtered)
-        if relationship_matrix.notna().any().any():
-            render_deeper_chart(px.imshow(
-                relationship_matrix.rename(index=rating_names, columns=rating_names),
-                text_auto=".2f", aspect="auto", zmin=-1, zmax=1,
-                color_continuous_scale=["#030311", "#7371fc", "#e0dffe"],
-                labels={"color": "Pearson r"},
-            ).update_traces(textfont=dict(color="#ffffff", shadow="auto")), key="rating_relationships_heatmap")
-        else:
-            st.info("At least three paired ratings with variation are needed to show relationships.")
-        st.caption("Lighter cells show stronger positive relationships. Blank cells cannot be estimated; relationships do not prove causation.")
-        with st.expander("Sample sizes for rating pairs"):
-            st.dataframe(relationship_counts.rename(index=rating_names, columns=rating_names), width="stretch")
     with device_tab:
         st.caption("See average satisfaction for each device, with the number of available ratings to give it context.")
         device_plot = devices.reset_index().dropna(subset=["mean"])
@@ -528,7 +508,7 @@ with st.container(border=True, key="analysis-panel"):
                 width="stretch", theme=None,
              key="issue_types_by_location")
             st.caption("Each location totals 100% of responses with a known issue type. None means no issue; blank issue types are excluded.")
-        st.caption("Missing ratings are left unfilled. Averages use available ratings; correlation pairs may use different numbers of responses.")
+        st.caption("Missing ratings are left unfilled. Averages use available ratings.")
 
     with regression_tab:
         st.caption("This model uses synthetic, generated survey data. Relationships do not prove causation.")
