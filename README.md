@@ -2,6 +2,10 @@
 
 ## Standalone HTML dashboard (capstone demonstration)
 
+The complete Python, HTML, CSS, and JavaScript implementation is in
+`wifi sat.capstone`. `survey_dashboard.py` is a convenience entry point that loads
+that same implementation. Edit `wifi sat.capstone` to change the HTML dashboard.
+
 The original HTML generator now uses the actual survey fields instead of network
 names, signal strength, bands, or measured Mbps. It preserves the blue-and-white
 cards and horizontal bar charts and needs only Python's standard library.
@@ -121,8 +125,6 @@ app.py
 survey_dashboard.py
 wifi sat.capstone
 requirements.txt
-assets/
-  survey_dashboard.html
 data/
   wifi_survey_synthetic.csv
 database/

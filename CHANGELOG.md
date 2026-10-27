@@ -1,5 +1,14 @@
 # Dashboard change history
 
+## October 27, 2026 - Full code in original file
+
+- Requested behavior: show the complete dashboard code in `wifi sat.capstone`.
+- Moved the Python generator and embedded HTML/CSS/JavaScript into that file.
+  `survey_dashboard.py` loads the same implementation as a convenience command;
+  removed the separate template to keep one source of truth. Updated README.
+- Verification: both commands processed 1,000 responses with unchanged averages;
+  all 14 tests and Edge browser checks for all 24 filter combinations passed.
+
 ## October 27, 2026 - Compatible standalone HTML capstone dashboard
 
 - Requested behavior: explicitly update the original HTML generator to use the
