@@ -493,18 +493,18 @@ with st.container(border=True, key="analysis-panel"):
             )
             render_chart(
                 px.bar(
-                    issue_shares, x="location", y="percentage", color="issue_type",
+                    issue_shares, x="percentage", y="location", color="issue_type", orientation="h",
                     color_discrete_map={
                         "None": "#e0dffe", "Dropped connection": "#7371fc",
                         "Slow connection": "#9694f9", "Unable to connect": "#313078",
                         "Weak signal": "#F6DE95",
                     },
                     labels={"location": "Campus location", "percentage": "%", "issue_type": "Issue type"},
-                    range_y=[0, 100], barmode="stack",
+                    range_x=[0, 100], barmode="stack",
                 ).update_layout(
                     legend=dict(title_text="", orientation="h", yanchor="bottom", y=1.02, x=0),
                     margin=dict(t=90),
-                ).update_xaxes(title_text=None),
+                ).update_yaxes(title_text=None),
                 width="stretch", theme=None,
              key="issue_types_by_location")
             st.caption("Each location totals 100% of responses with a known issue type. None means no issue; blank issue types are excluded.")

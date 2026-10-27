@@ -1,5 +1,14 @@
 # Dashboard change history
 
+## October 27, 2026 - Horizontal connection issue bars
+
+- Requested behavior: make the Connection issues bar chart horizontal.
+- Swapped the chart axes, set horizontal orientation, and moved the 0–100%
+  range to the horizontal axis. Locations label the rows; issue types remain
+  stacked with their existing colors.
+- Verification: all 10 tests passed, including dashboard rendering, reruns,
+  filtered chart rendering, and chart identity checks; reviewed the focused diff.
+
 ## October 27, 2026 - Remove rating relationships
 
 - Requested behavior: remove the rating relationship section from the dashboard.
