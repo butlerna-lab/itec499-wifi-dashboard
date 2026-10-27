@@ -27,6 +27,25 @@ utils/
   database.py
 ```
 
+## Test a SQL Server connection
+
+Copy `.env.example` to `.env` and set `MSSQL_SERVER` and `MSSQL_DATABASE`
+to your existing SQL Server instance and database. For a named SQL Express
+instance, the server may be `localhost\SQLEXPRESS`. The default uses Windows
+authentication; SQL authentication settings are described in `.env.example`.
+Keep `.env` private; Git ignores it.
+
+Run from PowerShell in the project folder:
+
+```powershell
+.\.venv\Scripts\python.exe test_connection.py
+```
+
+The test opens a connection, executes the read-only query `SELECT 1`, and closes
+the connection. It returns exit code 0 on success or 1 on failure. It does not
+create a database or load survey data. Connection attempts use a five-second
+login timeout. Failure output hides driver details to avoid exposing credentials.
+
 ## Project scope and responsible use
 
 - Treat results as voluntary, self-reported student feedback, not measured

@@ -1,5 +1,19 @@
 # Dashboard change history
 
+## October 27, 2026 - SQL Server connection test
+
+- Requested behavior: create a test SQL Server database connection.
+- Added `test_connection.py` to run read-only `SELECT 1`, report success or
+  configuration/connection failure, return a meaningful exit code, and dispose
+  the engine without exposing driver errors or credentials.
+- Resolve `.env` from the project directory and use a five-second login timeout.
+  Documented configuration and execution in README.md.
+- Verification: mocked success, missing configuration, and connection failure
+  checks passed, including cleanup and sensitive-error suppression. Running the
+  actual script reports missing configuration because no `.env` exists. Read-only
+  probes of the three running local SQL Express instances failed with ODBC
+  SSL/security-package errors; a live database connection remains unverified.
+
 ## Current baseline - October 25, 2026
 
 This project began before Git was initialized. The entries below are a

@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 
 from dotenv import load_dotenv
 from sqlalchemy import Engine, create_engine
@@ -7,7 +8,7 @@ from sqlalchemy.engine import URL
 
 def get_database_engine() -> Engine:
     """Create a SQLAlchemy engine using the project's local environment settings."""
-    load_dotenv()
+    load_dotenv(dotenv_path=Path(__file__).resolve().parents[1] / ".env")
     server = os.getenv("MSSQL_SERVER")
     database = os.getenv("MSSQL_DATABASE")
     if not server or not database:
@@ -44,4 +45,4 @@ def get_database_engine() -> Engine:
         database=database,
         query=query,
     )
-    return create_engine(connection_url)
+    return create_engine(connection_url, connect_args={"timeout": 5})
