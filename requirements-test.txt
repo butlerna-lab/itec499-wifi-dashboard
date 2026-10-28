@@ -1,0 +1,2 @@
+# Only needed for browser acceptance test AC-08; dashboard runtime is unchanged.
+playwright>=1.64,<2

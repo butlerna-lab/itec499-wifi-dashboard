@@ -1,5 +1,23 @@
 # Dashboard change history
 
+## October 27, 2026 - CP-4 Sprint 1 acceptance evidence
+
+- Requested behavior: add and run unittest acceptance tests for AC-01 through
+  AC-10, browser-verify filters, document results and Sprint 1 progress.
+- Added `tests/test_dashboard.py` with ten numbered acceptance tests using the
+  existing functions and CLI. Real Edge checks compare every filtered metric,
+  table ID, and all seven charts against independently read CSV calculations for
+  all 24 filter combinations. Added test-only Playwright requirements.
+- Initial run had a test-cleanup error (browser closed after Playwright stopped);
+  corrected cleanup order without changing assertions or application behavior.
+  The inaccessible Windows Store alias was bypassed with the existing `.venv`.
+- Final verification: `python -m unittest discover -s tests -v` ran 24 tests in
+  16.045 seconds: all passed, no failures/errors/skips. Default HTML generated
+  successfully; 1,000 records and source CSV hash preserved. No application code
+  or design changes were needed; existing user edits were left untouched.
+- Added `Sprint1_Test_Results.md`, `Sprint1_Progress_Log.md`, and README testing
+  commands and 8–10 minute presentation guidance.
+
 ## October 27, 2026 - Full code in original file
 
 - Requested behavior: show the complete dashboard code in `wifi sat.capstone`.

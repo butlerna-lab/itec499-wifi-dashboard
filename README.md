@@ -62,6 +62,48 @@ changing the CSV. Generated HTML is a local artifact excluded from Git.
 
 ### Verification
 
+The CP-4 Sprint 1 acceptance suite is `tests/test_dashboard.py` (AC-01 through
+AC-10). Results and the progress log are in [Sprint1_Test_Results.md](Sprint1_Test_Results.md)
+and [Sprint1_Progress_Log.md](Sprint1_Progress_Log.md).
+
+In the VS Code PowerShell terminal, select the project's `.venv` interpreter.
+To prepare and run the full suite, including real browser verification:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-test.txt
+.\.venv\Scripts\Activate.ps1
+python -m unittest discover -s tests -v
+```
+
+AC-08 uses installed Microsoft Edge in headless mode through Playwright. No
+separate browser download is needed. Playwright is a test-only dependency; the
+HTML dashboard remains standard-library Python with plain HTML/CSS/JavaScript.
+If Playwright is unavailable, AC-08 is explicitly skipped, not passed; Edge
+launch failures fail the test. Confirm the final output contains no skips before
+claiming complete browser verification.
+
+If PowerShell prevents virtual-environment activation or `python` points to the
+Windows Store alias, use the explicit interpreter instead:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+The final Sprint 1 run executed **24 tests: 24 passed, 0 failed, 0 skipped**.
+The suite checks Python calculations and error handling, launches the actual
+generator, confirms CSV integrity, and executes the JavaScript in Edge across all
+24 building/device filter combinations. Temporary test inputs/outputs are cleaned
+up; AC-10 deliberately regenerates the normal `wifi_survey_dashboard.html` file.
+
+For an **8–10 minute midpoint presentation**:
+
+1. **0–1 minute:** Introduce the capstone, actual CSV headers, and synthetic-data limitation.
+2. **1–2 minutes:** Run `python "wifi sat.capstone"`, show 1,000 responses and the three averages, then open the HTML.
+3. **2–4 minutes:** Explain the full-dataset metrics, seven charts, complaints, and building comparisons.
+4. **4–6 minutes:** Select a building and device, show synchronized selected metrics/charts/table, and reset.
+5. **6–8 minutes:** Run `python -m unittest discover -s tests -v`, show AC-01 through AC-10 and the final `Ran 24 tests ... OK` result. Explain that AC-08 operates a real browser.
+6. **8–10 minutes:** Show the acceptance-results table and progress log. Explain invalid-rating handling, unchanged CSV, corrected test cleanup, environment requirements, and next project steps.
+
 For the supplied CSV, the expected results are **1,000 responses**, satisfaction
 **3.212**, speed **3.234**, and reliability **3.229** (cards round to two decimals).
 Building counts: Paden 211, Main 229, Cuvilly 222, Trinity Center 189, Kerby 149.
@@ -114,9 +156,9 @@ uses the supplied survey CSV to summarize student-reported speed, reliability,
 satisfaction, and device type. It does not perform network scans, packet
 capture, real-time monitoring, or machine learning.
 
-The project charter describes Tableau as the planned visualization tool. This
-setup uses Streamlit instead, as requested, while keeping the charter's survey
-analytics scope, privacy principles, SQL Server storage, and limitations.
+The current project uses Python, HTML, CSS, and JavaScript for its standalone
+capstone dashboard, with a separate Streamlit application also retained. The
+survey analytics scope, privacy principles, and dataset limitations still apply.
 
 ## Project contents
 
