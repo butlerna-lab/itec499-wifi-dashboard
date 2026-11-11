@@ -1,5 +1,17 @@
 # Dashboard change history
 
+## November 11, 2026 - Refresh GitHub README
+
+- Requested behavior: update the README on GitHub.
+- Made the running Streamlit `app.py` dashboard the primary entry point, added
+  installation/run commands, and documented current features, data paths,
+  project structure, optional SQL Server setup, and synthetic-data limitations.
+- Retained legacy HTML generation instructions and clarified that Sprint 1 test
+  results are historical evidence. No application code changed in this update.
+- Verification: checked commands, paths, and feature descriptions against source;
+  checked local README links and ran `git diff --check`. Application tests were
+  not rerun because this change only updates documentation.
+
 ## October 27, 2026 - CP-4 Sprint 1 acceptance evidence
 
 - Requested behavior: add and run unittest acceptance tests for AC-01 through
@@ -16,7 +28,7 @@
   successfully; 1,000 records and source CSV hash preserved. No application code
   or design changes were needed; existing user edits were left untouched.
 - Added `Sprint1_Test_Results.md`, `Sprint1_Progress_Log.md`, and README testing
-  commands and 8–10 minute presentation guidance.
+  commands and 8â€“10 minute presentation guidance.
 
 ## October 27, 2026 - Full code in original file
 
@@ -56,7 +68,7 @@
 ## October 27, 2026 - Horizontal connection issue bars
 
 - Requested behavior: make the Connection issues bar chart horizontal.
-- Swapped the chart axes, set horizontal orientation, and moved the 0–100%
+- Swapped the chart axes, set horizontal orientation, and moved the 0â€“100%
   range to the horizontal axis. Locations label the rows; issue types remain
   stacked with their existing colors.
 - Verification: all 10 tests passed, including dashboard rendering, reruns,
